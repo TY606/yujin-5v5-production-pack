@@ -1,0 +1,129 @@
+{
+  "01_Foundation": {
+    "Carbon": 9,
+    "Alloy": 34,
+    "Plate": 34,
+    "Nickel": 14,
+    "Safety": 7,
+    "Ember": 10,
+    "HeatShield": 13,
+    "Machined": 34
+  },
+  "02_Armature": {
+    "Carbon": 9,
+    "Alloy": 9,
+    "Plate": 9,
+    "Nickel": 14,
+    "Ember": 10,
+    "HeatShield": 13,
+    "Weave": 34,
+    "Machined": 14,
+    "Coal": 9
+  },
+  "03_Ribs": {
+    "Carbon": 9,
+    "Alloy": 9,
+    "Plate": 9,
+    "Nickel": 14,
+    "HeatShield": 13,
+    "Weave": 34,
+    "Machined": 14
+  },
+  "04_Pipework": {
+    "Alloy": 9,
+    "Plate": 34,
+    "Nickel": 14,
+    "Oxide": 13,
+    "HeatShield": 13,
+    "Machined": 14
+  },
+  "05_Containment": {
+    "HeatShield": 13,
+    "Alloy": 9
+  },
+  "06_Flux": {
+    "Ember": 10,
+    "PlasmaCloud": 21
+  },
+  "11_Deck": {
+    "Carbon": 9,
+    "Alloy": 1,
+    "Plate": 1,
+    "Nickel": 2,
+    "Safety": 7,
+    "Ember": 10,
+    "HeatShield": 13,
+    "OiledTile": 3,
+    "Machined": 14,
+    "Coal": 9
+  },
+  "12_FoundryWall": {
+    "Carbon": 9,
+    "Alloy": 4,
+    "Plate": 4,
+    "Nickel": 1,
+    "Onyx": 5,
+    "Ember": 10,
+    "Cold": 20,
+    "HeatShield": 13,
+    "Weave": 4,
+    "Machined": 14
+  },
+  "13_Pylons": {
+    "Carbon": 9,
+    "Alloy": 1,
+    "Plate": 1,
+    "Nickel": 2,
+    "Ember": 10,
+    "HeatShield": 13,
+    "Machined": 14
+  },
+  "14_UpperTrusses": {
+    "Ember": 10,
+    "Alloy": 1,
+    "Plate": 1,
+    "Machined": 14
+  },
+  "15_Oculus": {
+    "Alloy": 32,
+    "Nickel": 32,
+    "Ember": 10,
+    "Cold": 20,
+    "HeatShield": 13,
+    "Weave": 4,
+    "Machined": 14,
+    "Coal": 9
+  },
+  "16_Service": {
+    "Alloy": 33,
+    "Plate": 18,
+    "Nickel": 2,
+    "Safety": 7
+  },
+  "17_BridgeSockets": {
+    "Alloy": 1,
+    "Plate": 1,
+    "Nickel": 2,
+    "HeatShield": 13,
+    "Machined": 14
+  },
+  "18_RoofDrum": {
+    "Alloy": 32,
+    "Plate": 32,
+    "Nickel": 32,
+    "HeatShield": 13,
+    "Machined": 14
+  },
+  "19_Utilities": {
+    "Carbon": 9,
+    "Alloy": 1,
+    "Plate": 1,
+    "Nickel": 2,
+    "Oxide": 13,
+    "Safety": 7,
+    "Ember": 10,
+    "HeatShield": 13,
+    "Weave": 4,
+    "Machined": 14
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "SM_L1_Slab_Intact": {
+    "Carbon": 9,
+    "Alloy": 1,
+    "Plate": 1,
+    "Deck": 3
+  },
+  "SM_L1_Perimeter_Intact": {
+    "Carbon": 9,
+    "Alloy": 1,
+    "Plate": 4,
+    "Nickel": 2,
+    "Oxide": 13,
+    "Safety": 7,
+    "Ember": 10,
+    "Signal": 11
+  },
+  "SM_L1_Hall_30_Intact": {
+    "Carbon": 9,
+    "Alloy": 1,
+    "Plate": 1,
+    "Nickel": 2,
+    "Oxide": 13,
+    "Safety": 7,
+    "Ember": 10,
+    "Cold": 20
+  },
+  "SM_L1_Signs_30_Intact": {
+    "Carbon": 9,
+    "Ember": 10,
+    "Onyx": 5
+  },
+  "SM_L1_Hall_130_Intact": {
+    "Carbon": 9,
+    "Alloy": 1,
+    "Plate": 1,
+    "Nickel": 2,
+    "Oxide": 13,
+    "Safety": 7,
+    "Ember": 10,
+    "Signal": 11,
+    "Cold": 20
+  },
+  "SM_L1_Signs_130_Intact": {
+    "Carbon": 9,
+    "Signal": 11,
+    "Onyx": 5
+  },
+  "SM_L1_A_Valves_Intact": {
+    "Alloy": 9,
+    "Nickel": 14,
+    "Oxide": 13,
+    "Safety": 7
+  },
+  "SM_L1_B_DataTower_Intact": {
+    "Carbon": 28,
+    "Alloy": 1,
+    "Plate": 23,
+    "Nickel": 2,
+    "Onyx": 11,
+    "Signal": 11
+  },
+  "SM_L1_Station_Intact": {
+    "Carbon": 9,
+    "Alloy": 1,
+    "Plate": 3,
+    "Nickel": 24,
+    "Safety": 7,
+    "Onyx": 5,
+    "Ember": 10,
+    "Signal": 11
+  },
+  "SM_L1_Maglev_68_Intact": {
+    "Carbon": 9,
+    "Alloy": 17,
+    "Plate": 17,
+    "Nickel": 14,
+    "Safety": 7,
+    "Onyx": 27,
+    "Ember": 10,
+    "Signal": 11,
+    "Cold": 20
+  },
+  "SM_L1_Maglev_48_Intact": {
+    "Carbon": 9,
+    "Alloy": 17,
+    "Plate": 17,
+    "Nickel": 14,
+    "Safety": 7,
+    "Onyx": 27,
+    "Ember": 10,
+    "Signal": 11,
+    "Cold": 20
+  },
+  "SM_L1_Maglev_28_Intact": {
+    "Carbon": 9,
+    "Alloy": 17,
+    "Plate": 17,
+    "Nickel": 14,
+    "Safety": 7,
+    "Onyx": 27,
+    "Ember": 10,
+    "Signal": 11,
+    "Cold": 20
+  },
+  "SM_L1_Spawn_10_Intact": {
+    "Carbon": 9,
+    "Alloy": 1,
+    "Plate": 23,
+    "Nickel": 2,
+    "Onyx": 22,
+    "Ember": 10,
+    "Signal": 11
+  },
+  "SM_L1_Spawn_110_Intact": {
+    "Carbon": 9,
+    "Alloy": 1,
+    "Plate": 23,
+    "Nickel": 2,
+    "Onyx": 22,
+    "Ember": 10,
+    "Signal": 11
+  },
+  "SM_L1_Energy_Intact": {
+    "Carbon": 9,
+    "Alloy": 1,
+    "Plate": 25,
+    "Oxide": 29,
+    "Ember": 10,
+    "Signal": 11
+  },
+  "SM_L1_Freight_Intact": {
+    "Carbon": 9,
+    "Alloy": 33,
+    "Plate": 18,
+    "Nickel": 2,
+    "Oxide": 18,
+    "Safety": 7
+  },
+  "SM_L1_Lift_44_Intact": {
+    "Signal": 11,
+    "Plate": 1,
+    "Nickel": 2,
+    "Alloy": 1
+  },
+  "SM_L1_Lift_116_Intact": {
+    "Signal": 11,
+    "Plate": 1,
+    "Nickel": 2,
+    "Alloy": 1
+  },
+  "SM_L1_Lift_80_Intact": {
+    "Signal": 11,
+    "Plate": 1,
+    "Nickel": 2,
+    "Alloy": 1
+  },
+  "SM_L1_Stairs_Intact": {
+    "Alloy": 1,
+    "Plate": 38,
+    "Nickel": 2,
+    "Safety": 7
+  },
+  "SM_L1_Guidance_30_Intact": {
+    "Ember": 10,
+    "Alloy": 1,
+    "Safety": 7
+  },
+  "SM_L1_Guidance_130_Intact": {
+    "Alloy": 1,
+    "Safety": 7,
+    "Signal": 11
+  },
+  "SM_L1_TrackLamps_Intact": {
+    "Ember": 10
+  },
+  "SM_A2_01_Foundation": {
+    "Carbon": 9,
+    "Alloy": 34,
+    "Plate": 34,
+    "Nickel": 14,
+    "Safety": 7,
+    "Ember": 10,
+    "HeatShield": 13,
+    "Machined": 34
+  },
+  "SM_A2_02_Armature": {
+    "Carbon": 9,
+    "Alloy": 9,
+    "Plate": 9,
+    "Nickel": 14,
+    "Ember": 10,
+    "HeatShield": 13,
+    "Weave": 34,
+    "Machined": 14,
+    "Coal": 9
+  },
+  "SM_A2_03_Ribs": {
+    "Carbon": 9,
+    "Alloy": 9,
+    "Plate": 9,
+    "Nickel": 14,
+    "HeatShield": 13,
+    "Weave": 34,
+    "Machined": 14
+  },
+  "SM_A2_04_Pipework": {
+    "Alloy": 9,
+    "Plate": 34,
+    "Nickel": 14,
+    "Oxide": 13,
+    "HeatShield": 13,
+    "Machined": 14
+  },
+  "SM_A2_05_Containment": {
+    "HeatShield": 13,
+    "Alloy": 9
+  },
+  "SM_A2_06_Flux": {
+    "Ember": 10,
+    "PlasmaCloud": 21
+  },
+  "SM_L2_Catwalk_30_Intact": {
+    "Ember": 10,
+    "Alloy": 1,
+    "Plate": 3,
+    "Nickel": 2
+  },
+  "SM_L2_Catwalk_130_Intact": {
+    "Signal": 11,
+    "Plate": 3,
+    "Nickel": 2,
+    "Alloy": 1
+  },
+  "SM_L2_Galleries_Intact": {
+    "Alloy": 1,
+    "Plate": 1,
+    "Nickel": 2,
+    "Deck": 3,
+    "Oxide": 13,
+    "Signal": 11,
+    "Cold": 20
+  },
+  "SM_L2_LiftDock_Intact": {
+    "Alloy": 1,
+    "Plate": 1,
+    "Nickel": 2,
+    "Deck": 3,
+    "Signal": 11
+  },
+  "SM_L2_Stairway_Intact": {
+    "Alloy": 1,
+    "Plate": 38,
+    "Nickel": 2,
+    "Deck": 3,
+    "Safety": 7,
+    "Signal": 11
+  },
+  "SM_L2_Landing_64_Intact": {
+    "Alloy": 1,
+    "Plate": 1,
+    "Nickel": 2,
+    "Deck": 3,
+    "Signal": 11
+  },
+  "SM_L2_Landing_96_Intact": {
+    "Alloy": 1,
+    "Plate": 1,
+    "Nickel": 2,
+    "Deck": 3,
+    "Signal": 11
+  },
+  "SM_L2_StationRoof_Intact": {
+    "Alloy": 1,
+    "Plate": 33,
+    "Nickel": 2,
+    "Safety": 7,
+    "Cold": 20
+  },
+  "SM_L3_Crown_30_Intact": {
+    "Alloy": 1,
+    "Plate": 1,
+    "Nickel": 2,
+    "Ember": 10,
+    "Cold": 20
+  },
+  "SM_L3_Crown_130_Intact": {
+    "Alloy": 1,
+    "Plate": 1,
+    "Nickel": 2,
+    "Signal": 11,
+    "Cold": 20
+  },
+  "SM_L3_Skyway_Intact": {
+    "Alloy": 1,
+    "Plate": 3,
+    "Nickel": 2,
+    "Deck": 3,
+    "Oxide": 13,
+    "Signal": 11,
+    "Cold": 20
+  },
+  "SM_L3_LiftDock_44_Intact": {
+    "Alloy": 1,
+    "Plate": 1,
+    "Nickel": 2,
+    "Deck": 3,
+    "Signal": 11
+  },
+  "SM_L3_LiftDock_116_Intact": {
+    "Alloy": 1,
+    "Plate": 1,
+    "Nickel": 2,
+    "Deck": 3,
+    "Signal": 11
+  },
+  "SM_L3_Clerestory_30_Intact": {
+    "Alloy": 4,
+    "Plate": 4,
+    "Nickel": 1,
+    "Oxide": 13,
+    "Onyx": 5,
+    "Ember": 10,
+    "Cold": 20
+  },
+  "SM_L3_Clerestory_130_Intact": {
+    "Alloy": 4,
+    "Plate": 4,
+    "Nickel": 1,
+    "Oxide": 13,
+    "Onyx": 5,
+    "Signal": 11,
+    "Cold": 20
+  }
+}
