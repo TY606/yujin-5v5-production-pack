@@ -1,0 +1,13 @@
+OBJ A-15_Armature_53 ARMATURE 53  vgroups 
+OBJ A-15_Runner MESH 1500218 ['A15_Muscle_48', 'A15_Mycelium_48', 'A15_BoneClaw_45', 'A15_Vein_08', 'A15_Eye_08', 'A15_Head_48'] vgroups 26
+06:46:26 | INFO: Starting glTF 2.0 export
+06:46:33 | INFO: Extracting primitive: geometry_0
+06:47:23 | INFO: Primitives created: 6
+06:47:27 | INFO: Finished glTF 2.0 export in 61.18668246269226 s
+INFO Draco mesh compression is available, use library at /home/hatch/workspace/obelisk-camp-doc/blender-4.2.3-linux-x64/4.2/python/lib/python3.11/site-packages/libextern_draco.so
+
+EXPORTED /home/hatch/workspace/proactivity/yujin-characters/A15-绑骨成品/A-15-绑骨成品.glb 167927924
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Read blend: "/home/hatch/workspace/proactivity/yujin-characters/A15-绑骨成品/A-15-绑骨成品.blend"
+
+Blender quit

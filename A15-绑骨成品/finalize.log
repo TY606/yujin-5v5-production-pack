@@ -1,0 +1,13 @@
+VEIN segs 210
+REGIONS {0: 681314, 1: 619775, 2: 75337, 3: 34228, 4: 1198, 5: 88366}
+VERTEX COLORS done
+FACE MATS {0: 913028, 1: 808199, 2: 100005, 3: 45361, 4: 1687, 5: 121062}
+TEXTURES copied
+Info: Saved "A-15-绑骨成品.blend"
+SAVED /home/hatch/workspace/proactivity/yujin-characters/A15-绑骨成品/A-15-绑骨成品.blend 353556324
+GLB export via export_a15.py
+FINALIZE_DONE
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Read blend: "/home/hatch/workspace/proactivity/yujin-characters/A15-绑骨成品/A-15-绑骨成品.blend"
+
+Blender quit

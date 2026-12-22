@@ -1,0 +1,44 @@
+06:44:41 | INFO: Data are loaded, start creating Blender stuff
+06:44:41 | INFO: Blender create Mesh node geometry_0
+06:44:59 | INFO: glTF import finished in 18.11s
+MESH scaled bbox [-0.45113032 -0.35246159  0.        ] [0.45113032 0.35246159 1.76      ] verts 1500218 polys 1989342
+06:45:02 | INFO: Data are loaded, start creating Blender stuff
+06:45:02 | INFO: Blender create Mesh node base.001
+06:45:03 | INFO: Blender create Mesh node Sphere
+06:45:03 | INFO: Blender create Mesh node Sphere.001
+06:45:03 | INFO: glTF import finished in 1.72s
+BONES 53 ['Root', 'pelvis', 'spine_01', 'spine_02', 'spine_03', 'clavicle_l', 'upperarm_l', 'lowerarm_l', 'hand_l', 'index_01_l', 'index_02_l', 'index_03_l', 'middle_01_l', 'middle_02_l', 'middle_03_l', 'pinky_01_l', 'pinky_02_l', 'pinky_03_l', 'ring_01_l', 'ring_02_l', 'ring_03_l', 'thumb_01_l', 'thumb_02_l', 'thumb_03_l', 'clavicle_r', 'upperarm_r', 'lowerarm_r', 'hand_r', 'index_01_r', 'index_02_r', 'index_03_r', 'middle_01_r', 'middle_02_r', 'middle_03_r', 'pinky_01_r', 'pinky_02_r', 'pinky_03_r', 'ring_01_r', 'ring_02_r', 'ring_03_r', 'thumb_01_r', 'thumb_02_r', 'thumb_03_r', 'neck_01', 'head', 'thigh_l', 'calf_l', 'foot_l', 'ball_l', 'thigh_r', 'calf_r', 'foot_r', 'ball_r']
+WEIGHTS bones used {'pelvis': 395730, 'spine_01': 289114, 'spine_02': 325913, 'spine_03': 670615, 'neck_01': 299114, 'head': 178672, 'clavicle_l': 170038, 'clavicle_r': 168575, 'upperarm_l': 97543, 'lowerarm_l': 80693, 'hand_l': 39213, 'middle_01_l': 15141, 'ring_01_l': 14555, 'upperarm_r': 97140, 'lowerarm_r': 81048, 'hand_r': 41069, 'middle_01_r': 15816, 'ring_01_r': 15178, 'thigh_l': 179539, 'calf_l': 72515, 'foot_l': 29287, 'ball_l': 6871, 'thigh_r': 182569, 'calf_r': 73750, 'foot_r': 29190, 'ball_r': 7115}
+GROUP pelvis 399847
+GROUP spine_01 292360
+GROUP spine_02 328515
+GROUP spine_03 674254
+GROUP neck_01 301602
+GROUP head 179459
+GROUP clavicle_l 171234
+GROUP clavicle_r 169759
+GROUP upperarm_l 98334
+GROUP lowerarm_l 80846
+GROUP hand_l 39276
+GROUP middle_01_l 15328
+GROUP ring_01_l 14786
+GROUP upperarm_r 98006
+GROUP lowerarm_r 81211
+GROUP hand_r 41136
+GROUP middle_01_r 15992
+GROUP ring_01_r 15397
+GROUP thigh_l 179847
+GROUP calf_l 72722
+GROUP foot_l 29347
+GROUP ball_l 6941
+GROUP thigh_r 182879
+GROUP calf_r 73970
+GROUP foot_r 29244
+GROUP ball_r 7174
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Info: Total files 0 | Changed 0 | Failed 0
+Info: Saved "A-15-绑骨成品.blend"
+SAVED /home/hatch/workspace/proactivity/yujin-characters/A15-绑骨成品/A-15-绑骨成品.blend 329276913
+RIG_DONE bones 53
+
+Blender quit
