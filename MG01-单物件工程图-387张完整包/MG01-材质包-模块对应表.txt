@@ -1,0 +1,26 @@
+MG01 材质包资产 - 模块对应表
+
+8种材质: DeepRed_OrganicArmor深红甲 / PearlWhite珍珠白 / BlackLiner黑内衬 / PlatinumHair铂金发 / Skin皮肤 / DarkMetal_Joint暗金属关节 / GlowRed发光红 / SilverTrim银边
+33张2048贴图: 每材质 BaseColor/Normal/Roughness/Metallic, GlowRed另Emissive
+
+模块对应:
+00-whole: DeepRed_OrganicArmor, PearlWhite, BlackLiner, PlatinumHair, Skin, DarkMetal_Joint, GlowRed, SilverTrim
+01-head-face: Skin
+02-hair: PlatinumHair
+03-collar: DeepRed_OrganicArmor
+04-pauldron: DeepRed_OrganicArmor, SilverTrim
+05-chest-shell: DeepRed_OrganicArmor
+06-chest-blocks: PearlWhite
+07-abdomen: DeepRed_OrganicArmor, BlackLiner
+08-upper-arm: DeepRed_OrganicArmor
+09-forearm: DeepRed_OrganicArmor
+10-hand: DeepRed_OrganicArmor, Skin
+11-hip: DeepRed_OrganicArmor, BlackLiner
+12-thigh: DeepRed_OrganicArmor, BlackLiner
+13-knee: PearlWhite
+14-boot-shaft: DeepRed_OrganicArmor
+15-heel-boot: DeepRed_OrganicArmor, DarkMetal_Joint
+16-liner: BlackLiner
+
+用法: 打开 MG01-materials.blend 拖材质球; 或在Blender运行 scripts/apply_materials.py 自动赋材质; textures/ 进Unity/Unreal (BaseColor/Emissive sRGB, 其余Linear, 法线OpenGL).
+如实: 程序化2048贴图非原画抠图, 皮肤无五官.

@@ -1,0 +1,285 @@
+{
+ "00-whole": {
+  "materials": [
+   "DeepRed_OrganicArmor",
+   "PearlWhite",
+   "BlackLiner",
+   "PlatinumHair",
+   "Skin",
+   "DarkMetal_Joint",
+   "GlowRed",
+   "SilverTrim"
+  ],
+  "files": [
+   "DeepRed_OrganicArmor-ball.webp",
+   "DeepRed_OrganicArmor_BaseColor.png",
+   "DeepRed_OrganicArmor_Metallic.png",
+   "DeepRed_OrganicArmor_Normal.png",
+   "DeepRed_OrganicArmor_Roughness.png",
+   "PearlWhite-ball.webp",
+   "PearlWhite_BaseColor.png",
+   "PearlWhite_Metallic.png",
+   "PearlWhite_Normal.png",
+   "PearlWhite_Roughness.png",
+   "BlackLiner-ball.webp",
+   "BlackLiner_BaseColor.png",
+   "BlackLiner_Metallic.png",
+   "BlackLiner_Normal.png",
+   "BlackLiner_Roughness.png",
+   "PlatinumHair-ball.webp",
+   "PlatinumHair_BaseColor.png",
+   "PlatinumHair_Metallic.png",
+   "PlatinumHair_Normal.png",
+   "PlatinumHair_Roughness.png",
+   "Skin-ball.webp",
+   "Skin_BaseColor.png",
+   "Skin_Metallic.png",
+   "Skin_Normal.png",
+   "Skin_Roughness.png",
+   "DarkMetal_Joint-ball.webp",
+   "DarkMetal_Joint_BaseColor.png",
+   "DarkMetal_Joint_Metallic.png",
+   "DarkMetal_Joint_Normal.png",
+   "DarkMetal_Joint_Roughness.png",
+   "GlowRed-ball.webp",
+   "GlowRed_BaseColor.png",
+   "GlowRed_Emissive.png",
+   "GlowRed_Metallic.png",
+   "GlowRed_Normal.png",
+   "GlowRed_Roughness.png",
+   "SilverTrim-ball.webp",
+   "SilverTrim_BaseColor.png",
+   "SilverTrim_Metallic.png",
+   "SilverTrim_Normal.png",
+   "SilverTrim_Roughness.png"
+  ]
+ },
+ "01-head-face": {
+  "materials": [
+   "Skin"
+  ],
+  "files": [
+   "Skin-ball.webp",
+   "Skin_BaseColor.png",
+   "Skin_Metallic.png",
+   "Skin_Normal.png",
+   "Skin_Roughness.png"
+  ]
+ },
+ "02-hair": {
+  "materials": [
+   "PlatinumHair"
+  ],
+  "files": [
+   "PlatinumHair-ball.webp",
+   "PlatinumHair_BaseColor.png",
+   "PlatinumHair_Metallic.png",
+   "PlatinumHair_Normal.png",
+   "PlatinumHair_Roughness.png"
+  ]
+ },
+ "03-collar": {
+  "materials": [
+   "DeepRed_OrganicArmor"
+  ],
+  "files": [
+   "DeepRed_OrganicArmor-ball.webp",
+   "DeepRed_OrganicArmor_BaseColor.png",
+   "DeepRed_OrganicArmor_Metallic.png",
+   "DeepRed_OrganicArmor_Normal.png",
+   "DeepRed_OrganicArmor_Roughness.png"
+  ]
+ },
+ "04-pauldron": {
+  "materials": [
+   "DeepRed_OrganicArmor",
+   "SilverTrim"
+  ],
+  "files": [
+   "DeepRed_OrganicArmor-ball.webp",
+   "DeepRed_OrganicArmor_BaseColor.png",
+   "DeepRed_OrganicArmor_Metallic.png",
+   "DeepRed_OrganicArmor_Normal.png",
+   "DeepRed_OrganicArmor_Roughness.png",
+   "SilverTrim-ball.webp",
+   "SilverTrim_BaseColor.png",
+   "SilverTrim_Metallic.png",
+   "SilverTrim_Normal.png",
+   "SilverTrim_Roughness.png"
+  ]
+ },
+ "05-chest-shell": {
+  "materials": [
+   "DeepRed_OrganicArmor"
+  ],
+  "files": [
+   "DeepRed_OrganicArmor-ball.webp",
+   "DeepRed_OrganicArmor_BaseColor.png",
+   "DeepRed_OrganicArmor_Metallic.png",
+   "DeepRed_OrganicArmor_Normal.png",
+   "DeepRed_OrganicArmor_Roughness.png"
+  ]
+ },
+ "06-chest-blocks": {
+  "materials": [
+   "PearlWhite"
+  ],
+  "files": [
+   "PearlWhite-ball.webp",
+   "PearlWhite_BaseColor.png",
+   "PearlWhite_Metallic.png",
+   "PearlWhite_Normal.png",
+   "PearlWhite_Roughness.png"
+  ]
+ },
+ "07-abdomen": {
+  "materials": [
+   "DeepRed_OrganicArmor",
+   "BlackLiner"
+  ],
+  "files": [
+   "DeepRed_OrganicArmor-ball.webp",
+   "DeepRed_OrganicArmor_BaseColor.png",
+   "DeepRed_OrganicArmor_Metallic.png",
+   "DeepRed_OrganicArmor_Normal.png",
+   "DeepRed_OrganicArmor_Roughness.png",
+   "BlackLiner-ball.webp",
+   "BlackLiner_BaseColor.png",
+   "BlackLiner_Metallic.png",
+   "BlackLiner_Normal.png",
+   "BlackLiner_Roughness.png"
+  ]
+ },
+ "08-upper-arm": {
+  "materials": [
+   "DeepRed_OrganicArmor"
+  ],
+  "files": [
+   "DeepRed_OrganicArmor-ball.webp",
+   "DeepRed_OrganicArmor_BaseColor.png",
+   "DeepRed_OrganicArmor_Metallic.png",
+   "DeepRed_OrganicArmor_Normal.png",
+   "DeepRed_OrganicArmor_Roughness.png"
+  ]
+ },
+ "09-forearm": {
+  "materials": [
+   "DeepRed_OrganicArmor"
+  ],
+  "files": [
+   "DeepRed_OrganicArmor-ball.webp",
+   "DeepRed_OrganicArmor_BaseColor.png",
+   "DeepRed_OrganicArmor_Metallic.png",
+   "DeepRed_OrganicArmor_Normal.png",
+   "DeepRed_OrganicArmor_Roughness.png"
+  ]
+ },
+ "10-hand": {
+  "materials": [
+   "DeepRed_OrganicArmor",
+   "Skin"
+  ],
+  "files": [
+   "DeepRed_OrganicArmor-ball.webp",
+   "DeepRed_OrganicArmor_BaseColor.png",
+   "DeepRed_OrganicArmor_Metallic.png",
+   "DeepRed_OrganicArmor_Normal.png",
+   "DeepRed_OrganicArmor_Roughness.png",
+   "Skin-ball.webp",
+   "Skin_BaseColor.png",
+   "Skin_Metallic.png",
+   "Skin_Normal.png",
+   "Skin_Roughness.png"
+  ]
+ },
+ "11-hip": {
+  "materials": [
+   "DeepRed_OrganicArmor",
+   "BlackLiner"
+  ],
+  "files": [
+   "DeepRed_OrganicArmor-ball.webp",
+   "DeepRed_OrganicArmor_BaseColor.png",
+   "DeepRed_OrganicArmor_Metallic.png",
+   "DeepRed_OrganicArmor_Normal.png",
+   "DeepRed_OrganicArmor_Roughness.png",
+   "BlackLiner-ball.webp",
+   "BlackLiner_BaseColor.png",
+   "BlackLiner_Metallic.png",
+   "BlackLiner_Normal.png",
+   "BlackLiner_Roughness.png"
+  ]
+ },
+ "12-thigh": {
+  "materials": [
+   "DeepRed_OrganicArmor",
+   "BlackLiner"
+  ],
+  "files": [
+   "DeepRed_OrganicArmor-ball.webp",
+   "DeepRed_OrganicArmor_BaseColor.png",
+   "DeepRed_OrganicArmor_Metallic.png",
+   "DeepRed_OrganicArmor_Normal.png",
+   "DeepRed_OrganicArmor_Roughness.png",
+   "BlackLiner-ball.webp",
+   "BlackLiner_BaseColor.png",
+   "BlackLiner_Metallic.png",
+   "BlackLiner_Normal.png",
+   "BlackLiner_Roughness.png"
+  ]
+ },
+ "13-knee": {
+  "materials": [
+   "PearlWhite"
+  ],
+  "files": [
+   "PearlWhite-ball.webp",
+   "PearlWhite_BaseColor.png",
+   "PearlWhite_Metallic.png",
+   "PearlWhite_Normal.png",
+   "PearlWhite_Roughness.png"
+  ]
+ },
+ "14-boot-shaft": {
+  "materials": [
+   "DeepRed_OrganicArmor"
+  ],
+  "files": [
+   "DeepRed_OrganicArmor-ball.webp",
+   "DeepRed_OrganicArmor_BaseColor.png",
+   "DeepRed_OrganicArmor_Metallic.png",
+   "DeepRed_OrganicArmor_Normal.png",
+   "DeepRed_OrganicArmor_Roughness.png"
+  ]
+ },
+ "15-heel-boot": {
+  "materials": [
+   "DeepRed_OrganicArmor",
+   "DarkMetal_Joint"
+  ],
+  "files": [
+   "DeepRed_OrganicArmor-ball.webp",
+   "DeepRed_OrganicArmor_BaseColor.png",
+   "DeepRed_OrganicArmor_Metallic.png",
+   "DeepRed_OrganicArmor_Normal.png",
+   "DeepRed_OrganicArmor_Roughness.png",
+   "DarkMetal_Joint-ball.webp",
+   "DarkMetal_Joint_BaseColor.png",
+   "DarkMetal_Joint_Metallic.png",
+   "DarkMetal_Joint_Normal.png",
+   "DarkMetal_Joint_Roughness.png"
+  ]
+ },
+ "16-liner": {
+  "materials": [
+   "BlackLiner"
+  ],
+  "files": [
+   "BlackLiner-ball.webp",
+   "BlackLiner_BaseColor.png",
+   "BlackLiner_Metallic.png",
+   "BlackLiner_Normal.png",
+   "BlackLiner_Roughness.png"
+  ]
+ }
+}
