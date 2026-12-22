@@ -1,0 +1,9 @@
+{
+ "material": "Skin",
+ "cn": "皮肤",
+ "baseColor": "#F3D9C8",
+ "metallic": 0.0,
+ "roughness": 0.6,
+ "textureSize": 2048,
+ "note": "程序化贴图非原画抠图"
+}

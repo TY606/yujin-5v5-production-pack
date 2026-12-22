@@ -1,0 +1,9 @@
+{
+ "material": "DarkMetal",
+ "cn": "深色金属",
+ "baseColor": "#3A3F47",
+ "metallic": 0.9,
+ "roughness": 0.42,
+ "textureSize": 2048,
+ "note": "程序化贴图非原画抠图"
+}

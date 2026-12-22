@@ -1,0 +1,9 @@
+{
+ "material": "RedSatin",
+ "cn": "红缎蝴蝶结",
+ "baseColor": "#D71920",
+ "metallic": 0.0,
+ "roughness": 0.55,
+ "textureSize": 2048,
+ "note": "程序化贴图非原画抠图"
+}

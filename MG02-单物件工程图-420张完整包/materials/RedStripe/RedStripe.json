@@ -1,0 +1,9 @@
+{
+ "material": "RedStripe",
+ "cn": "红条纹漆面",
+ "baseColor": "#D71920",
+ "metallic": 0.15,
+ "roughness": 0.3,
+ "textureSize": 2048,
+ "note": "程序化贴图非原画抠图"
+}

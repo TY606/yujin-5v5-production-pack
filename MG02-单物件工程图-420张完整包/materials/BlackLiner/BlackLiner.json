@@ -1,0 +1,9 @@
+{
+ "material": "BlackLiner",
+ "cn": "黑内衬蕾丝",
+ "baseColor": "#111318",
+ "metallic": 0.0,
+ "roughness": 0.85,
+ "textureSize": 2048,
+ "note": "程序化贴图非原画抠图"
+}

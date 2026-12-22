@@ -1,0 +1,9 @@
+{
+ "material": "WhiteArmor",
+ "cn": "白甲漆面",
+ "baseColor": "#F2F3F5",
+ "metallic": 0.15,
+ "roughness": 0.32,
+ "textureSize": 2048,
+ "note": "程序化贴图非原画抠图"
+}
