@@ -1,0 +1,43 @@
+00:48:20 | INFO: Data are loaded, start creating Blender stuff
+00:48:20 | INFO: Blender create Mesh node geometry_0
+00:48:51 | INFO: glTF import finished in 30.83s
+MESH scaled bbox [-0.26089134 -0.21218825  0.        ] [0.26089134 0.21218825 1.7       ] verts 1625143 polys 1891533
+00:48:54 | INFO: Data are loaded, start creating Blender stuff
+00:48:54 | INFO: Blender create Mesh node base.001
+00:48:58 | INFO: Blender create Mesh node Sphere
+00:48:58 | INFO: Blender create Mesh node Sphere.001
+00:48:58 | INFO: glTF import finished in 3.52s
+BONES 53
+SPECIAL claw_l 59188
+SPECIAL coat 63914
+SPECIAL horns 7279
+WEIGHTS bones used {'pelvis': 507835, 'spine_01': 356831, 'spine_02': 338089, 'spine_03': 390351, 'neck_01': 212280, 'head': 272840, 'clavicle_l': 79274, 'clavicle_r': 80910, 'hand_l': 83487, 'lowerarm_l': 104195, 'thigh_l': 328942, 'thigh_r': 286833, 'upperarm_l': 37326, 'upperarm_r': 34786, 'lowerarm_r': 33018, 'hand_r': 7506, 'calf_l': 173163, 'foot_l': 54846, 'ball_l': 6178, 'calf_r': 152242, 'foot_r': 57417, 'ball_r': 9808}
+GROUP pelvis 512019
+GROUP spine_01 358668
+GROUP spine_02 339457
+GROUP spine_03 392021
+GROUP neck_01 212982
+GROUP head 273487
+GROUP clavicle_l 80350
+GROUP clavicle_r 81976
+GROUP hand_l 84024
+GROUP lowerarm_l 104428
+GROUP thigh_l 331712
+GROUP thigh_r 289585
+GROUP upperarm_l 37392
+GROUP upperarm_r 34916
+GROUP lowerarm_r 33214
+GROUP hand_r 8642
+GROUP calf_l 173467
+GROUP foot_l 54987
+GROUP ball_l 6226
+GROUP calf_r 152624
+GROUP foot_r 57535
+GROUP ball_r 9854
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Info: Total files 0 | Changed 0 | Failed 0
+Info: Saved "F3-01-绑骨成品.blend"
+SAVED /home/hatch/workspace/proactivity/yujin-characters/F301-绑骨成品/F3-01-绑骨成品.blend 308297861
+RIG_DONE bones 53
+
+Blender quit

@@ -1,0 +1,393 @@
+POSE applied
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Read blend: "/home/hatch/workspace/proactivity/yujin-characters/F301-绑骨成品/F3-01-绑骨成品.blend"
+Fra:1 Mem:340.82M (Peak 340.82M) | Time:00:00.30 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | F3-01_HiveInfected
+Fra:1 Mem:680.91M (Peak 1024.35M) | Time:00:26.66 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:623.95M (Peak 1024.35M) | Time:00:26.67 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:623.95M (Peak 1024.35M) | Time:00:26.67 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:623.95M (Peak 1024.35M) | Time:00:26.67 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:623.95M (Peak 1024.35M) | Time:00:26.67 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:26.67 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:26.67 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:26.67 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:26.67 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:26.67 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:26.67 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:26.67 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:26.67 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:26.67 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:26.67 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:652.90M (Peak 1024.35M) | Time:00:26.97 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:27.49 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:27.56 | Mem:173.29M, Peak:173.29M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:27.56 | Mem:173.29M, Peak:173.29M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:27.56 | Mem:231.01M, Peak:231.01M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:28.36 | Mem:251.01M, Peak:251.01M | Scene, ViewLayer | Updating Scene BVH | Building BVH 14%
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:28.66 | Mem:269.01M, Peak:269.01M | Scene, ViewLayer | Updating Scene BVH | Building BVH 29%
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:28.96 | Mem:285.01M, Peak:285.01M | Scene, ViewLayer | Updating Scene BVH | Building BVH 43%
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:29.26 | Mem:299.01M, Peak:299.01M | Scene, ViewLayer | Updating Scene BVH | Building BVH 55%
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:29.56 | Mem:315.01M, Peak:315.01M | Scene, ViewLayer | Updating Scene BVH | Building BVH 69%
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:29.86 | Mem:331.01M, Peak:331.01M | Scene, ViewLayer | Updating Scene BVH | Building BVH 81%
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:30.16 | Mem:337.01M, Peak:337.01M | Scene, ViewLayer | Updating Scene BVH | Building BVH 85%
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:30.46 | Mem:343.01M, Peak:343.01M | Scene, ViewLayer | Updating Scene BVH | Building BVH 90%
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:30.77 | Mem:297.29M, Peak:355.01M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:30.77 | Mem:297.29M, Peak:355.01M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:911.85M (Peak 1024.35M) | Time:00:31.97 | Mem:297.29M, Peak:355.01M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:911.85M (Peak 1024.35M) | Time:00:31.97 | Mem:382.96M, Peak:382.96M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:911.85M (Peak 1024.35M) | Time:00:31.97 | Mem:382.96M, Peak:382.96M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:911.85M (Peak 1024.35M) | Time:00:31.97 | Mem:382.96M, Peak:382.96M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:911.85M (Peak 1024.35M) | Time:00:31.97 | Mem:382.96M, Peak:382.96M | Scene, ViewLayer | Updating Images | Loading 52-迷彩织物_N.png
+Fra:1 Mem:911.85M (Peak 1024.35M) | Time:00:31.97 | Mem:382.96M, Peak:382.96M | Scene, ViewLayer | Updating Images | Loading 44-织物座椅面_D.png
+Fra:1 Mem:911.85M (Peak 1024.35M) | Time:00:31.97 | Mem:382.96M, Peak:382.96M | Scene, ViewLayer | Updating Images | Loading 52-迷彩织物_D.png
+Fra:1 Mem:959.85M (Peak 1024.35M) | Time:00:31.98 | Mem:382.96M, Peak:382.96M | Scene, ViewLayer | Updating Images | Loading 44-织物座椅面_R.png
+Fra:1 Mem:963.86M (Peak 1024.35M) | Time:00:32.49 | Mem:386.96M, Peak:386.96M | Scene, ViewLayer | Updating Images | Loading 44-织物座椅面_N.png
+Fra:1 Mem:979.86M (Peak 1024.35M) | Time:00:33.38 | Mem:402.96M, Peak:402.96M | Scene, ViewLayer | Updating Images | Loading 53-污渍锈痕叠加面_N.png
+Fra:1 Mem:995.86M (Peak 1024.35M) | Time:00:33.58 | Mem:418.96M, Peak:418.96M | Scene, ViewLayer | Updating Images | Loading 31-绿色指示灯面_D.png
+Fra:1 Mem:1011.86M (Peak 1024.35M) | Time:00:33.66 | Mem:434.96M, Peak:434.96M | Scene, ViewLayer | Updating Images | Loading 31-绿色指示灯面_R.png
+Fra:1 Mem:1015.86M (Peak 1024.35M) | Time:00:33.98 | Mem:450.96M, Peak:450.96M | Scene, ViewLayer | Updating Images | Loading 31-绿色指示灯面_N.png
+Fra:1 Mem:1031.86M (Peak 1031.86M) | Time:00:34.18 | Mem:454.96M, Peak:454.96M | Scene, ViewLayer | Updating Images | Loading 45-皮革面_D.png
+Fra:1 Mem:1047.86M (Peak 1047.86M) | Time:00:34.38 | Mem:470.96M, Peak:470.96M | Scene, ViewLayer | Updating Images | Loading 45-皮革面_R.png
+Fra:1 Mem:1051.86M (Peak 1051.86M) | Time:00:34.56 | Mem:486.96M, Peak:486.96M | Scene, ViewLayer | Updating Images | Loading 52-迷彩织物_R.png
+Fra:1 Mem:1055.86M (Peak 1055.86M) | Time:00:34.59 | Mem:490.96M, Peak:490.96M | Scene, ViewLayer | Updating Images | Loading 45-皮革面_N.png
+Fra:1 Mem:1071.86M (Peak 1071.86M) | Time:00:35.19 | Mem:494.96M, Peak:494.96M | Scene, ViewLayer | Updating Images | Loading 53-污渍锈痕叠加面_R.png
+Fra:1 Mem:1075.86M (Peak 1075.86M) | Time:00:35.28 | Mem:510.96M, Peak:510.96M | Scene, ViewLayer | Updating Images | Loading 53-污渍锈痕叠加面_D.png
+Fra:1 Mem:1091.86M (Peak 1091.86M) | Time:00:36.39 | Mem:562.96M, Peak:562.96M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:1091.86M (Peak 1091.86M) | Time:00:36.39 | Mem:562.96M, Peak:562.96M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:1091.86M (Peak 1091.86M) | Time:00:36.39 | Mem:563.04M, Peak:563.04M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:1091.86M (Peak 1091.86M) | Time:00:36.39 | Mem:563.04M, Peak:563.04M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:1104.01M (Peak 1334.91M) | Time:00:36.87 | Mem:575.18M, Peak:575.18M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:1104.01M (Peak 1334.91M) | Time:00:36.87 | Mem:575.18M, Peak:575.18M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:1104.01M (Peak 1334.91M) | Time:00:36.87 | Mem:575.10M, Peak:575.18M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:1104.01M (Peak 1334.91M) | Time:00:36.87 | Mem:575.19M, Peak:575.19M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:1104.01M (Peak 1334.91M) | Time:00:36.87 | Mem:575.19M, Peak:575.19M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:1104.01M (Peak 1334.91M) | Time:00:36.87 | Mem:575.19M, Peak:575.19M | Scene, ViewLayer | Rendered 0/10 Tiles, Sample 0/24
+Fra:1 Mem:1113.16M (Peak 1334.91M) | Time:00:37.20 | Remaining:00:52.51 | Mem:584.34M, Peak:584.34M | Scene, ViewLayer | Rendered 0/10 Tiles, Sample 1/24
+Fra:1 Mem:1113.16M (Peak 1334.91M) | Time:00:39.16 | Remaining:00:13.41 | Mem:584.34M, Peak:584.34M | Scene, ViewLayer | Rendered 0/10 Tiles, Sample 24/24
+Fra:1 Mem:1113.16M (Peak 1334.91M) | Time:00:39.16 | Remaining:00:13.41 | Mem:584.34M, Peak:584.34M | Scene, ViewLayer | Rendered 1/10 Tiles, Sample 24/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:00:39.49 | Remaining:00:14.60 | Mem:584.41M, Peak:584.41M | Scene, ViewLayer | Rendered 1/10 Tiles, Sample 1/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:00:45.38 | Remaining:00:20.69 | Mem:584.41M, Peak:584.41M | Scene, ViewLayer | Rendered 1/10 Tiles, Sample 24/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:00:45.38 | Remaining:00:20.69 | Mem:584.41M, Peak:584.41M | Scene, ViewLayer | Rendered 2/10 Tiles, Sample 24/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:00:46.69 | Remaining:00:23.20 | Mem:584.41M, Peak:584.41M | Scene, ViewLayer | Rendered 2/10 Tiles, Sample 1/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:01:00.47 | Remaining:00:36.22 | Mem:584.41M, Peak:584.41M | Scene, ViewLayer | Rendered 2/10 Tiles, Sample 17/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:01:08.08 | Remaining:00:40.22 | Mem:584.41M, Peak:584.41M | Scene, ViewLayer | Rendered 2/10 Tiles, Sample 24/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:01:08.08 | Remaining:00:40.22 | Mem:584.41M, Peak:584.41M | Scene, ViewLayer | Rendered 3/10 Tiles, Sample 24/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:01:08.17 | Remaining:00:39.35 | Mem:584.41M, Peak:584.41M | Scene, ViewLayer | Rendered 3/10 Tiles, Sample 1/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:01:10.11 | Remaining:00:23.81 | Mem:584.41M, Peak:584.41M | Scene, ViewLayer | Rendered 3/10 Tiles, Sample 24/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:01:10.11 | Remaining:00:23.81 | Mem:584.41M, Peak:584.41M | Scene, ViewLayer | Rendered 4/10 Tiles, Sample 24/24
+Fra:1 Mem:1110.33M (Peak 1334.91M) | Time:01:10.16 | Remaining:00:23.44 | Mem:581.51M, Peak:584.41M | Scene, ViewLayer | Rendered 4/10 Tiles, Sample 1/24
+Fra:1 Mem:1110.33M (Peak 1334.91M) | Time:01:11.37 | Remaining:00:16.03 | Mem:581.51M, Peak:584.41M | Scene, ViewLayer | Rendered 4/10 Tiles, Sample 24/24
+Fra:1 Mem:1110.33M (Peak 1334.91M) | Time:01:11.37 | Remaining:00:16.03 | Mem:581.51M, Peak:584.41M | Scene, ViewLayer | Rendered 5/10 Tiles, Sample 24/24
+Fra:1 Mem:1108.31M (Peak 1334.91M) | Time:01:11.38 | Remaining:00:15.83 | Mem:579.49M, Peak:584.41M | Scene, ViewLayer | Rendered 5/10 Tiles, Sample 1/24
+Fra:1 Mem:1108.31M (Peak 1334.91M) | Time:01:12.10 | Remaining:00:11.72 | Mem:579.49M, Peak:584.41M | Scene, ViewLayer | Rendered 5/10 Tiles, Sample 24/24
+Fra:1 Mem:1108.31M (Peak 1334.91M) | Time:01:12.10 | Remaining:00:11.72 | Mem:579.49M, Peak:584.41M | Scene, ViewLayer | Rendered 6/10 Tiles, Sample 24/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:01:12.29 | Remaining:00:11.60 | Mem:579.52M, Peak:584.41M | Scene, ViewLayer | Rendered 6/10 Tiles, Sample 1/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:01:16.19 | Remaining:00:08.74 | Mem:579.52M, Peak:584.41M | Scene, ViewLayer | Rendered 6/10 Tiles, Sample 24/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:01:16.19 | Remaining:00:08.74 | Mem:579.52M, Peak:584.41M | Scene, ViewLayer | Rendered 7/10 Tiles, Sample 24/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:01:16.80 | Remaining:00:08.71 | Mem:579.52M, Peak:584.41M | Scene, ViewLayer | Rendered 7/10 Tiles, Sample 1/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:01:32.26 | Remaining:00:07.14 | Mem:579.52M, Peak:584.41M | Scene, ViewLayer | Rendered 7/10 Tiles, Sample 24/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:01:32.26 | Remaining:00:07.14 | Mem:579.52M, Peak:584.41M | Scene, ViewLayer | Rendered 8/10 Tiles, Sample 24/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:01:32.28 | Remaining:00:06.94 | Mem:579.52M, Peak:584.41M | Scene, ViewLayer | Rendered 8/10 Tiles, Sample 1/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:01:32.99 | Remaining:00:02.73 | Mem:579.52M, Peak:584.41M | Scene, ViewLayer | Rendered 8/10 Tiles, Sample 24/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:01:32.99 | Remaining:00:02.73 | Mem:579.52M, Peak:584.41M | Scene, ViewLayer | Rendered 9/10 Tiles, Sample 24/24
+Fra:1 Mem:1106.98M (Peak 1334.91M) | Time:01:33.06 | Remaining:00:02.62 | Mem:578.16M, Peak:584.41M | Scene, ViewLayer | Rendered 9/10 Tiles, Sample 1/24
+Fra:1 Mem:1106.98M (Peak 1334.91M) | Time:01:33.87 | Mem:578.16M, Peak:584.41M | Scene, ViewLayer | Rendered 9/10 Tiles, Sample 24/24
+Fra:1 Mem:1106.98M (Peak 1334.91M) | Time:01:33.87 | Mem:578.16M, Peak:584.41M | Scene, ViewLayer | Rendered 9/10 Tiles, Sample 0/24
+Fra:1 Mem:1106.98M (Peak 1334.91M) | Time:01:33.87 | Mem:578.16M, Peak:584.41M | Scene, ViewLayer | Finished
+Fra:1 Mem:522.58M (Peak 1334.91M) | Time:01:33.90 | Mem:180.01M, Peak:584.41M | Scene | Reading full buffer from disk
+Fra:1 Mem:584.38M (Peak 1334.91M) | Time:01:34.91 | Mem:180.01M, Peak:584.41M | Scene | ViewLayer | Finishing
+Saved: '/home/hatch/workspace/proactivity/yujin-characters/F301-绑骨成品/.strip-pose-0.png'
+Time: 01:36.19 (Saving: 00:01.19)
+
+STRIP pose 0 done
+Fra:1 Mem:399.53M (Peak 418.13M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | F3-01_HiveInfected
+Fra:1 Mem:680.91M (Peak 1024.35M) | Time:00:10.50 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:623.95M (Peak 1024.35M) | Time:00:10.50 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:623.95M (Peak 1024.35M) | Time:00:10.50 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:623.95M (Peak 1024.35M) | Time:00:10.50 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:623.95M (Peak 1024.35M) | Time:00:10.51 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:10.51 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:10.51 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:10.51 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:10.51 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:10.51 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:10.51 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:10.51 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:10.51 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:10.51 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:10.51 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:652.90M (Peak 1024.35M) | Time:00:10.60 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:10.67 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:10.67 | Mem:173.29M, Peak:173.29M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:10.67 | Mem:173.29M, Peak:173.29M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:10.67 | Mem:231.01M, Peak:231.01M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:11.17 | Mem:261.01M, Peak:261.01M | Scene, ViewLayer | Updating Scene BVH | Building BVH 23%
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:11.46 | Mem:289.01M, Peak:289.01M | Scene, ViewLayer | Updating Scene BVH | Building BVH 46%
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:11.76 | Mem:313.01M, Peak:313.01M | Scene, ViewLayer | Updating Scene BVH | Building BVH 65%
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:12.06 | Mem:335.01M, Peak:335.01M | Scene, ViewLayer | Updating Scene BVH | Building BVH 84%
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:12.28 | Mem:295.29M, Peak:353.01M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:12.28 | Mem:295.29M, Peak:353.01M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:911.85M (Peak 1024.35M) | Time:00:12.31 | Mem:295.29M, Peak:353.01M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:911.85M (Peak 1024.35M) | Time:00:12.31 | Mem:380.96M, Peak:380.96M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:911.85M (Peak 1024.35M) | Time:00:12.31 | Mem:380.96M, Peak:380.96M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:911.85M (Peak 1024.35M) | Time:00:12.31 | Mem:380.96M, Peak:380.96M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:911.85M (Peak 1024.35M) | Time:00:12.31 | Mem:380.96M, Peak:380.96M | Scene, ViewLayer | Updating Images | Loading 44-织物座椅面_D.png
+Fra:1 Mem:927.85M (Peak 1024.35M) | Time:00:12.32 | Mem:380.96M, Peak:380.96M | Scene, ViewLayer | Updating Images | Loading 31-绿色指示灯面_N.png
+Fra:1 Mem:943.85M (Peak 1024.35M) | Time:00:12.32 | Mem:380.96M, Peak:380.96M | Scene, ViewLayer | Updating Images | Loading 52-迷彩织物_D.png
+Fra:1 Mem:959.85M (Peak 1024.35M) | Time:00:12.37 | Mem:380.96M, Peak:380.96M | Scene, ViewLayer | Updating Images | Loading 53-污渍锈痕叠加面_D.png
+Fra:1 Mem:975.86M (Peak 1024.35M) | Time:00:12.98 | Mem:396.96M, Peak:396.96M | Scene, ViewLayer | Updating Images | Loading 44-织物座椅面_R.png
+Fra:1 Mem:979.86M (Peak 1024.35M) | Time:00:12.99 | Mem:412.96M, Peak:412.96M | Scene, ViewLayer | Updating Images | Loading 45-皮革面_N.png
+Fra:1 Mem:995.86M (Peak 1024.35M) | Time:00:13.29 | Mem:428.96M, Peak:428.96M | Scene, ViewLayer | Updating Images | Loading 53-污渍锈痕叠加面_R.png
+Fra:1 Mem:999.86M (Peak 1024.35M) | Time:00:13.30 | Mem:432.96M, Peak:432.96M | Scene, ViewLayer | Updating Images | Loading 52-迷彩织物_R.png
+Fra:1 Mem:1003.86M (Peak 1024.35M) | Time:00:13.40 | Mem:448.96M, Peak:448.96M | Scene, ViewLayer | Updating Images | Loading 44-织物座椅面_N.png
+Fra:1 Mem:1019.86M (Peak 1024.35M) | Time:00:13.60 | Mem:452.96M, Peak:452.96M | Scene, ViewLayer | Updating Images | Loading 53-污渍锈痕叠加面_N.png
+Fra:1 Mem:1035.86M (Peak 1035.86M) | Time:00:13.70 | Mem:456.96M, Peak:456.96M | Scene, ViewLayer | Updating Images | Loading 52-迷彩织物_N.png
+Fra:1 Mem:1051.86M (Peak 1051.86M) | Time:00:13.70 | Mem:472.96M, Peak:472.96M | Scene, ViewLayer | Updating Images | Loading 31-绿色指示灯面_R.png
+Fra:1 Mem:1055.86M (Peak 1055.86M) | Time:00:14.00 | Mem:476.96M, Peak:476.96M | Scene, ViewLayer | Updating Images | Loading 45-皮革面_R.png
+Fra:1 Mem:1059.86M (Peak 1059.86M) | Time:00:14.29 | Mem:480.96M, Peak:480.96M | Scene, ViewLayer | Updating Images | Loading 45-皮革面_D.png
+Fra:1 Mem:1075.86M (Peak 1075.86M) | Time:00:14.47 | Mem:496.96M, Peak:496.96M | Scene, ViewLayer | Updating Images | Loading 31-绿色指示灯面_D.png
+Fra:1 Mem:1091.86M (Peak 1091.86M) | Time:00:15.20 | Mem:560.96M, Peak:560.96M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:1091.86M (Peak 1091.86M) | Time:00:15.20 | Mem:560.96M, Peak:560.96M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:1091.86M (Peak 1091.86M) | Time:00:15.20 | Mem:561.04M, Peak:561.04M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:1091.86M (Peak 1091.86M) | Time:00:15.20 | Mem:561.04M, Peak:561.04M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:1104.01M (Peak 1334.91M) | Time:00:15.60 | Mem:573.18M, Peak:573.18M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:1104.01M (Peak 1334.91M) | Time:00:15.60 | Mem:573.18M, Peak:573.18M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:1104.01M (Peak 1334.91M) | Time:00:15.60 | Mem:573.10M, Peak:573.18M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:1104.01M (Peak 1334.91M) | Time:00:15.60 | Mem:573.19M, Peak:573.19M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:1104.01M (Peak 1334.91M) | Time:00:15.60 | Mem:573.19M, Peak:573.19M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:1104.01M (Peak 1334.91M) | Time:00:15.60 | Mem:573.19M, Peak:573.19M | Scene, ViewLayer | Rendered 0/10 Tiles, Sample 0/24
+Fra:1 Mem:1113.16M (Peak 1334.91M) | Time:00:15.69 | Remaining:00:14.68 | Mem:582.34M, Peak:582.34M | Scene, ViewLayer | Rendered 0/10 Tiles, Sample 1/24
+Fra:1 Mem:1113.16M (Peak 1334.91M) | Time:00:17.69 | Remaining:00:12.26 | Mem:582.34M, Peak:582.34M | Scene, ViewLayer | Rendered 0/10 Tiles, Sample 24/24
+Fra:1 Mem:1113.16M (Peak 1334.91M) | Time:00:17.69 | Remaining:00:12.27 | Mem:582.34M, Peak:582.34M | Scene, ViewLayer | Rendered 1/10 Tiles, Sample 24/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:00:18.27 | Remaining:00:14.93 | Mem:582.41M, Peak:582.41M | Scene, ViewLayer | Rendered 1/10 Tiles, Sample 1/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:00:26.30 | Remaining:00:26.04 | Mem:582.41M, Peak:582.41M | Scene, ViewLayer | Rendered 1/10 Tiles, Sample 24/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:00:26.30 | Remaining:00:26.04 | Mem:582.41M, Peak:582.41M | Scene, ViewLayer | Rendered 2/10 Tiles, Sample 24/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:00:27.90 | Remaining:00:29.05 | Mem:582.41M, Peak:582.41M | Scene, ViewLayer | Rendered 2/10 Tiles, Sample 1/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:00:54.39 | Remaining:00:59.54 | Mem:582.41M, Peak:582.41M | Scene, ViewLayer | Rendered 2/10 Tiles, Sample 17/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:01:04.98 | Remaining:01:03.63 | Mem:582.41M, Peak:582.41M | Scene, ViewLayer | Rendered 2/10 Tiles, Sample 24/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:01:04.98 | Remaining:01:03.63 | Mem:582.41M, Peak:582.41M | Scene, ViewLayer | Rendered 3/10 Tiles, Sample 24/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:01:04.99 | Remaining:01:02.10 | Mem:582.41M, Peak:582.41M | Scene, ViewLayer | Rendered 3/10 Tiles, Sample 1/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:01:06.60 | Remaining:00:36.54 | Mem:582.41M, Peak:582.41M | Scene, ViewLayer | Rendered 3/10 Tiles, Sample 24/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:01:06.60 | Remaining:00:36.54 | Mem:582.41M, Peak:582.41M | Scene, ViewLayer | Rendered 4/10 Tiles, Sample 24/24
+Fra:1 Mem:1110.33M (Peak 1334.91M) | Time:01:06.68 | Remaining:00:35.98 | Mem:579.51M, Peak:582.41M | Scene, ViewLayer | Rendered 4/10 Tiles, Sample 1/24
+Fra:1 Mem:1110.33M (Peak 1334.91M) | Time:01:07.90 | Remaining:00:24.31 | Mem:579.51M, Peak:582.41M | Scene, ViewLayer | Rendered 4/10 Tiles, Sample 24/24
+Fra:1 Mem:1110.33M (Peak 1334.91M) | Time:01:07.90 | Remaining:00:24.31 | Mem:579.51M, Peak:582.41M | Scene, ViewLayer | Rendered 5/10 Tiles, Sample 24/24
+Fra:1 Mem:1108.31M (Peak 1334.91M) | Time:01:07.97 | Remaining:00:24.02 | Mem:577.49M, Peak:582.41M | Scene, ViewLayer | Rendered 5/10 Tiles, Sample 1/24
+Fra:1 Mem:1108.31M (Peak 1334.91M) | Time:01:08.79 | Remaining:00:17.69 | Mem:577.49M, Peak:582.41M | Scene, ViewLayer | Rendered 5/10 Tiles, Sample 24/24
+Fra:1 Mem:1108.31M (Peak 1334.91M) | Time:01:08.79 | Remaining:00:17.69 | Mem:577.49M, Peak:582.41M | Scene, ViewLayer | Rendered 6/10 Tiles, Sample 24/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:01:09.17 | Remaining:00:17.55 | Mem:577.52M, Peak:582.41M | Scene, ViewLayer | Rendered 6/10 Tiles, Sample 1/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:01:18.18 | Remaining:00:13.91 | Mem:577.52M, Peak:582.41M | Scene, ViewLayer | Rendered 6/10 Tiles, Sample 24/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:01:18.18 | Remaining:00:13.91 | Mem:577.52M, Peak:582.41M | Scene, ViewLayer | Rendered 7/10 Tiles, Sample 24/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:01:19.47 | Remaining:00:13.93 | Mem:577.52M, Peak:582.41M | Scene, ViewLayer | Rendered 7/10 Tiles, Sample 1/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:01:38.48 | Remaining:00:12.82 | Mem:577.52M, Peak:582.41M | Scene, ViewLayer | Rendered 7/10 Tiles, Sample 17/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:01:46.58 | Remaining:00:11.73 | Mem:577.52M, Peak:582.41M | Scene, ViewLayer | Rendered 7/10 Tiles, Sample 24/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:01:46.58 | Remaining:00:11.73 | Mem:577.52M, Peak:582.41M | Scene, ViewLayer | Rendered 8/10 Tiles, Sample 24/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:01:46.59 | Remaining:00:11.40 | Mem:577.52M, Peak:582.41M | Scene, ViewLayer | Rendered 8/10 Tiles, Sample 1/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:01:47.49 | Remaining:00:04.48 | Mem:577.52M, Peak:582.41M | Scene, ViewLayer | Rendered 8/10 Tiles, Sample 24/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:01:47.49 | Remaining:00:04.48 | Mem:577.52M, Peak:582.41M | Scene, ViewLayer | Rendered 9/10 Tiles, Sample 24/24
+Fra:1 Mem:1106.98M (Peak 1334.91M) | Time:01:47.50 | Remaining:00:04.29 | Mem:576.16M, Peak:582.41M | Scene, ViewLayer | Rendered 9/10 Tiles, Sample 1/24
+Fra:1 Mem:1106.98M (Peak 1334.91M) | Time:01:48.19 | Mem:576.16M, Peak:582.41M | Scene, ViewLayer | Rendered 9/10 Tiles, Sample 24/24
+Fra:1 Mem:1106.98M (Peak 1334.91M) | Time:01:48.19 | Mem:576.16M, Peak:582.41M | Scene, ViewLayer | Rendered 9/10 Tiles, Sample 0/24
+Fra:1 Mem:1106.98M (Peak 1334.91M) | Time:01:48.20 | Mem:576.16M, Peak:582.41M | Scene, ViewLayer | Finished
+Fra:1 Mem:522.58M (Peak 1334.91M) | Time:01:48.21 | Mem:180.01M, Peak:582.41M | Scene | Reading full buffer from disk
+Fra:1 Mem:584.38M (Peak 1334.91M) | Time:01:49.17 | Mem:180.01M, Peak:582.41M | Scene | ViewLayer | Finishing
+Saved: '/home/hatch/workspace/proactivity/yujin-characters/F301-绑骨成品/.strip-pose-1.png'
+Time: 01:50.28 (Saving: 00:01.09)
+
+STRIP pose 1 done
+Fra:1 Mem:399.53M (Peak 418.13M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | F3-01_HiveInfected
+Fra:1 Mem:680.91M (Peak 1024.35M) | Time:00:12.19 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:623.95M (Peak 1024.35M) | Time:00:12.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:623.95M (Peak 1024.35M) | Time:00:12.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:623.95M (Peak 1024.35M) | Time:00:12.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:623.95M (Peak 1024.35M) | Time:00:12.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:12.40 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:12.40 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:12.40 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:12.40 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:12.40 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:12.40 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:12.40 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:12.40 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:12.40 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:12.40 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:652.90M (Peak 1024.35M) | Time:00:12.53 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:12.68 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:12.68 | Mem:173.29M, Peak:173.29M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:12.68 | Mem:173.29M, Peak:173.29M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:12.70 | Mem:231.01M, Peak:231.01M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:13.38 | Mem:241.01M, Peak:241.01M | Scene, ViewLayer | Updating Scene BVH | Building BVH 5%
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:13.68 | Mem:255.01M, Peak:255.01M | Scene, ViewLayer | Updating Scene BVH | Building BVH 18%
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:13.98 | Mem:277.01M, Peak:277.01M | Scene, ViewLayer | Updating Scene BVH | Building BVH 35%
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:14.28 | Mem:299.01M, Peak:299.01M | Scene, ViewLayer | Updating Scene BVH | Building BVH 55%
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:14.58 | Mem:319.01M, Peak:319.01M | Scene, ViewLayer | Updating Scene BVH | Building BVH 71%
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:14.88 | Mem:337.01M, Peak:337.01M | Scene, ViewLayer | Updating Scene BVH | Building BVH 88%
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:15.10 | Mem:297.29M, Peak:355.01M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:15.10 | Mem:297.29M, Peak:355.01M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:911.85M (Peak 1024.35M) | Time:00:15.29 | Mem:297.29M, Peak:355.01M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:911.85M (Peak 1024.35M) | Time:00:15.29 | Mem:382.96M, Peak:382.96M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:911.85M (Peak 1024.35M) | Time:00:15.29 | Mem:382.96M, Peak:382.96M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:911.85M (Peak 1024.35M) | Time:00:15.29 | Mem:382.96M, Peak:382.96M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:911.85M (Peak 1024.35M) | Time:00:15.29 | Mem:382.96M, Peak:382.96M | Scene, ViewLayer | Updating Images | Loading 31-绿色指示灯面_N.png
+Fra:1 Mem:911.85M (Peak 1024.35M) | Time:00:15.29 | Mem:382.96M, Peak:382.96M | Scene, ViewLayer | Updating Images | Loading 44-织物座椅面_D.png
+Fra:1 Mem:911.85M (Peak 1024.35M) | Time:00:15.29 | Mem:382.96M, Peak:382.96M | Scene, ViewLayer | Updating Images | Loading 52-迷彩织物_D.png
+Fra:1 Mem:911.85M (Peak 1024.35M) | Time:00:15.29 | Mem:382.96M, Peak:382.96M | Scene, ViewLayer | Updating Images | Loading 53-污渍锈痕叠加面_D.png
+Fra:1 Mem:975.86M (Peak 1024.35M) | Time:00:16.19 | Mem:398.96M, Peak:398.96M | Scene, ViewLayer | Updating Images | Loading 52-迷彩织物_R.png
+Fra:1 Mem:979.86M (Peak 1024.35M) | Time:00:16.59 | Mem:414.96M, Peak:414.96M | Scene, ViewLayer | Updating Images | Loading 45-皮革面_N.png
+Fra:1 Mem:995.86M (Peak 1024.35M) | Time:00:16.59 | Mem:430.96M, Peak:430.96M | Scene, ViewLayer | Updating Images | Loading 53-污渍锈痕叠加面_R.png
+Fra:1 Mem:999.86M (Peak 1024.35M) | Time:00:16.60 | Mem:450.96M, Peak:450.96M | Scene, ViewLayer | Updating Images | Loading 52-迷彩织物_N.png
+Fra:1 Mem:1019.86M (Peak 1024.35M) | Time:00:17.01 | Mem:454.96M, Peak:454.96M | Scene, ViewLayer | Updating Images | Loading 45-皮革面_D.png
+Fra:1 Mem:1035.86M (Peak 1035.86M) | Time:00:17.08 | Mem:458.96M, Peak:458.96M | Scene, ViewLayer | Updating Images | Loading 53-污渍锈痕叠加面_N.png
+Fra:1 Mem:1051.86M (Peak 1051.86M) | Time:00:17.60 | Mem:474.96M, Peak:474.96M | Scene, ViewLayer | Updating Images | Loading 31-绿色指示灯面_R.png
+Fra:1 Mem:1055.86M (Peak 1055.86M) | Time:00:17.60 | Mem:490.96M, Peak:490.96M | Scene, ViewLayer | Updating Images | Loading 31-绿色指示灯面_D.png
+Fra:1 Mem:1071.86M (Peak 1071.86M) | Time:00:17.79 | Mem:494.96M, Peak:494.96M | Scene, ViewLayer | Updating Images | Loading 45-皮革面_R.png
+Fra:1 Mem:1075.86M (Peak 1075.86M) | Time:00:17.92 | Mem:510.96M, Peak:510.96M | Scene, ViewLayer | Updating Images | Loading 44-织物座椅面_N.png
+Fra:1 Mem:1091.86M (Peak 1091.86M) | Time:00:18.79 | Mem:562.96M, Peak:562.96M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:1091.86M (Peak 1091.86M) | Time:00:18.79 | Mem:562.96M, Peak:562.96M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:1091.86M (Peak 1091.86M) | Time:00:18.79 | Mem:563.04M, Peak:563.04M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:1091.86M (Peak 1091.86M) | Time:00:18.79 | Mem:563.04M, Peak:563.04M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:1104.00M (Peak 1334.91M) | Time:00:19.31 | Mem:575.18M, Peak:575.18M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:1104.00M (Peak 1334.91M) | Time:00:19.31 | Mem:575.18M, Peak:575.18M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:1104.01M (Peak 1334.91M) | Time:00:19.31 | Mem:575.10M, Peak:575.18M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:1104.01M (Peak 1334.91M) | Time:00:19.31 | Mem:575.19M, Peak:575.19M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:1104.01M (Peak 1334.91M) | Time:00:19.31 | Mem:575.19M, Peak:575.19M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:1104.01M (Peak 1334.91M) | Time:00:19.31 | Mem:575.19M, Peak:575.19M | Scene, ViewLayer | Rendered 0/10 Tiles, Sample 0/24
+Fra:1 Mem:1113.16M (Peak 1334.91M) | Time:00:19.42 | Remaining:00:16.59 | Mem:584.34M, Peak:584.34M | Scene, ViewLayer | Rendered 0/10 Tiles, Sample 1/24
+Fra:1 Mem:1113.16M (Peak 1334.91M) | Time:00:22.42 | Remaining:00:18.22 | Mem:584.34M, Peak:584.34M | Scene, ViewLayer | Rendered 0/10 Tiles, Sample 24/24
+Fra:1 Mem:1113.16M (Peak 1334.91M) | Time:00:22.42 | Remaining:00:18.22 | Mem:584.34M, Peak:584.34M | Scene, ViewLayer | Rendered 1/10 Tiles, Sample 24/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:00:23.62 | Remaining:00:24.06 | Mem:584.41M, Peak:584.41M | Scene, ViewLayer | Rendered 1/10 Tiles, Sample 1/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:00:46.62 | Remaining:01:06.43 | Mem:584.41M, Peak:584.41M | Scene, ViewLayer | Rendered 1/10 Tiles, Sample 24/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:00:46.62 | Remaining:01:06.43 | Mem:584.41M, Peak:584.41M | Scene, ViewLayer | Rendered 2/10 Tiles, Sample 24/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:00:49.80 | Remaining:01:12.03 | Mem:584.41M, Peak:584.41M | Scene, ViewLayer | Rendered 2/10 Tiles, Sample 1/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:01:18.88 | Remaining:01:52.65 | Mem:584.41M, Peak:584.41M | Scene, ViewLayer | Rendered 2/10 Tiles, Sample 9/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:01:54.19 | Remaining:02:25.66 | Mem:584.41M, Peak:584.41M | Scene, ViewLayer | Rendered 2/10 Tiles, Sample 17/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:02:24.69 | Remaining:02:41.58 | Mem:584.41M, Peak:584.41M | Scene, ViewLayer | Rendered 2/10 Tiles, Sample 24/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:02:24.69 | Remaining:02:41.58 | Mem:584.41M, Peak:584.41M | Scene, ViewLayer | Rendered 3/10 Tiles, Sample 24/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:02:25.00 | Remaining:02:38.04 | Mem:584.41M, Peak:584.41M | Scene, ViewLayer | Rendered 3/10 Tiles, Sample 1/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:02:33.41 | Remaining:01:36.09 | Mem:584.41M, Peak:584.41M | Scene, ViewLayer | Rendered 3/10 Tiles, Sample 24/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:02:33.41 | Remaining:01:36.09 | Mem:584.41M, Peak:584.41M | Scene, ViewLayer | Rendered 4/10 Tiles, Sample 24/24
+Fra:1 Mem:1110.33M (Peak 1334.91M) | Time:02:33.58 | Remaining:01:34.57 | Mem:581.51M, Peak:584.41M | Scene, ViewLayer | Rendered 4/10 Tiles, Sample 1/24
+Fra:1 Mem:1110.33M (Peak 1334.91M) | Time:02:35.53 | Remaining:01:03.31 | Mem:581.51M, Peak:584.41M | Scene, ViewLayer | Rendered 4/10 Tiles, Sample 24/24
+Fra:1 Mem:1110.33M (Peak 1334.91M) | Time:02:35.53 | Remaining:01:03.31 | Mem:581.51M, Peak:584.41M | Scene, ViewLayer | Rendered 5/10 Tiles, Sample 24/24
+Fra:1 Mem:1108.31M (Peak 1334.91M) | Time:02:35.60 | Remaining:01:02.52 | Mem:579.49M, Peak:584.41M | Scene, ViewLayer | Rendered 5/10 Tiles, Sample 1/24
+Fra:1 Mem:1108.31M (Peak 1334.91M) | Time:02:37.10 | Remaining:00:45.83 | Mem:579.49M, Peak:584.41M | Scene, ViewLayer | Rendered 5/10 Tiles, Sample 24/24
+Fra:1 Mem:1108.31M (Peak 1334.91M) | Time:02:37.10 | Remaining:00:45.83 | Mem:579.49M, Peak:584.41M | Scene, ViewLayer | Rendered 6/10 Tiles, Sample 24/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:02:37.80 | Remaining:00:45.38 | Mem:579.52M, Peak:584.41M | Scene, ViewLayer | Rendered 6/10 Tiles, Sample 1/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:02:45.70 | Remaining:00:32.55 | Mem:579.52M, Peak:584.41M | Scene, ViewLayer | Rendered 6/10 Tiles, Sample 24/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:02:45.70 | Remaining:00:32.55 | Mem:579.52M, Peak:584.41M | Scene, ViewLayer | Rendered 7/10 Tiles, Sample 24/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:02:47.22 | Remaining:00:32.27 | Mem:579.52M, Peak:584.41M | Scene, ViewLayer | Rendered 7/10 Tiles, Sample 1/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:03:07.90 | Remaining:00:26.08 | Mem:579.52M, Peak:584.41M | Scene, ViewLayer | Rendered 7/10 Tiles, Sample 17/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:03:17.49 | Remaining:00:22.98 | Mem:579.52M, Peak:584.41M | Scene, ViewLayer | Rendered 7/10 Tiles, Sample 24/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:03:17.49 | Remaining:00:22.98 | Mem:579.52M, Peak:584.41M | Scene, ViewLayer | Rendered 8/10 Tiles, Sample 24/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:03:17.51 | Remaining:00:22.34 | Mem:579.52M, Peak:584.41M | Scene, ViewLayer | Rendered 8/10 Tiles, Sample 1/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:03:18.80 | Remaining:00:08.76 | Mem:579.52M, Peak:584.41M | Scene, ViewLayer | Rendered 8/10 Tiles, Sample 24/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:03:18.80 | Remaining:00:08.76 | Mem:579.52M, Peak:584.41M | Scene, ViewLayer | Rendered 9/10 Tiles, Sample 24/24
+Fra:1 Mem:1106.98M (Peak 1334.91M) | Time:03:18.88 | Remaining:00:08.38 | Mem:578.16M, Peak:584.41M | Scene, ViewLayer | Rendered 9/10 Tiles, Sample 1/24
+Fra:1 Mem:1106.98M (Peak 1334.91M) | Time:03:19.79 | Mem:578.16M, Peak:584.41M | Scene, ViewLayer | Rendered 9/10 Tiles, Sample 24/24
+Fra:1 Mem:1106.98M (Peak 1334.91M) | Time:03:19.79 | Mem:578.16M, Peak:584.41M | Scene, ViewLayer | Rendered 9/10 Tiles, Sample 0/24
+Fra:1 Mem:1106.98M (Peak 1334.91M) | Time:03:19.79 | Mem:578.16M, Peak:584.41M | Scene, ViewLayer | Finished
+Fra:1 Mem:522.58M (Peak 1334.91M) | Time:03:19.88 | Mem:180.01M, Peak:584.41M | Scene | Reading full buffer from disk
+Fra:1 Mem:584.38M (Peak 1334.91M) | Time:03:21.70 | Mem:180.01M, Peak:584.41M | Scene | ViewLayer | Finishing
+Saved: '/home/hatch/workspace/proactivity/yujin-characters/F301-绑骨成品/.strip-pose-2.png'
+Time: 03:23.90 (Saving: 00:02.09)
+
+STRIP pose 2 done
+Fra:1 Mem:399.53M (Peak 418.13M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | F3-01_HiveInfected
+Fra:1 Mem:680.91M (Peak 1024.35M) | Time:00:20.79 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:623.95M (Peak 1024.35M) | Time:00:20.80 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:623.95M (Peak 1024.35M) | Time:00:20.80 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:623.95M (Peak 1024.35M) | Time:00:20.80 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:623.95M (Peak 1024.35M) | Time:00:20.80 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:20.88 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:20.88 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:20.88 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:20.88 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:20.88 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:20.88 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:20.88 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:20.88 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:20.88 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:624.04M (Peak 1024.35M) | Time:00:20.88 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:652.90M (Peak 1024.35M) | Time:00:21.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:21.18 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:21.18 | Mem:173.29M, Peak:173.29M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:21.18 | Mem:173.29M, Peak:173.29M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:21.18 | Mem:231.01M, Peak:231.01M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:21.47 | Mem:235.01M, Peak:235.01M | Scene, ViewLayer | Updating Scene BVH | Building BVH 1%
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:21.73 | Mem:259.01M, Peak:259.01M | Scene, ViewLayer | Updating Scene BVH | Building BVH 23%
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:21.98 | Mem:279.01M, Peak:279.01M | Scene, ViewLayer | Updating Scene BVH | Building BVH 39%
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:22.27 | Mem:301.01M, Peak:301.01M | Scene, ViewLayer | Updating Scene BVH | Building BVH 57%
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:22.57 | Mem:317.01M, Peak:317.01M | Scene, ViewLayer | Updating Scene BVH | Building BVH 70%
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:22.87 | Mem:339.01M, Peak:339.01M | Scene, ViewLayer | Updating Scene BVH | Building BVH 88%
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:23.09 | Mem:297.29M, Peak:355.01M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:826.18M (Peak 1024.35M) | Time:00:23.09 | Mem:297.29M, Peak:355.01M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:911.85M (Peak 1024.35M) | Time:00:23.28 | Mem:297.29M, Peak:355.01M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:911.85M (Peak 1024.35M) | Time:00:23.28 | Mem:382.96M, Peak:382.96M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:911.85M (Peak 1024.35M) | Time:00:23.28 | Mem:382.96M, Peak:382.96M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:911.85M (Peak 1024.35M) | Time:00:23.28 | Mem:382.96M, Peak:382.96M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:911.85M (Peak 1024.35M) | Time:00:23.28 | Mem:382.96M, Peak:382.96M | Scene, ViewLayer | Updating Images | Loading 31-绿色指示灯面_N.png
+Fra:1 Mem:927.85M (Peak 1024.35M) | Time:00:23.28 | Mem:382.96M, Peak:382.96M | Scene, ViewLayer | Updating Images | Loading 44-织物座椅面_D.png
+Fra:1 Mem:943.85M (Peak 1024.35M) | Time:00:23.28 | Mem:382.96M, Peak:382.96M | Scene, ViewLayer | Updating Images | Loading 44-织物座椅面_R.png
+Fra:1 Mem:947.85M (Peak 1024.35M) | Time:00:23.29 | Mem:382.96M, Peak:382.96M | Scene, ViewLayer | Updating Images | Loading 44-织物座椅面_N.png
+Fra:1 Mem:963.86M (Peak 1024.35M) | Time:00:23.88 | Mem:386.96M, Peak:386.96M | Scene, ViewLayer | Updating Images | Loading 52-迷彩织物_D.png
+Fra:1 Mem:979.86M (Peak 1024.35M) | Time:00:25.29 | Mem:402.96M, Peak:402.96M | Scene, ViewLayer | Updating Images | Loading 53-污渍锈痕叠加面_N.png
+Fra:1 Mem:995.86M (Peak 1024.35M) | Time:00:25.29 | Mem:418.96M, Peak:418.96M | Scene, ViewLayer | Updating Images | Loading 31-绿色指示灯面_D.png
+Fra:1 Mem:1011.86M (Peak 1024.35M) | Time:00:25.30 | Mem:434.96M, Peak:434.96M | Scene, ViewLayer | Updating Images | Loading 53-污渍锈痕叠加面_D.png
+Fra:1 Mem:1027.86M (Peak 1027.86M) | Time:00:25.48 | Mem:450.96M, Peak:450.96M | Scene, ViewLayer | Updating Images | Loading 52-迷彩织物_R.png
+Fra:1 Mem:1031.86M (Peak 1031.86M) | Time:00:26.08 | Mem:454.96M, Peak:454.96M | Scene, ViewLayer | Updating Images | Loading 52-迷彩织物_N.png
+Fra:1 Mem:1047.86M (Peak 1047.86M) | Time:00:26.39 | Mem:470.96M, Peak:470.96M | Scene, ViewLayer | Updating Images | Loading 45-皮革面_D.png
+Fra:1 Mem:1063.86M (Peak 1063.86M) | Time:00:26.59 | Mem:486.96M, Peak:486.96M | Scene, ViewLayer | Updating Images | Loading 31-绿色指示灯面_R.png
+Fra:1 Mem:1067.86M (Peak 1067.86M) | Time:00:27.00 | Mem:502.96M, Peak:502.96M | Scene, ViewLayer | Updating Images | Loading 45-皮革面_R.png
+Fra:1 Mem:1071.86M (Peak 1071.86M) | Time:00:27.19 | Mem:506.96M, Peak:506.96M | Scene, ViewLayer | Updating Images | Loading 53-污渍锈痕叠加面_R.png
+Fra:1 Mem:1075.86M (Peak 1075.86M) | Time:00:27.57 | Mem:522.96M, Peak:522.96M | Scene, ViewLayer | Updating Images | Loading 45-皮革面_N.png
+Fra:1 Mem:1091.86M (Peak 1091.86M) | Time:00:29.49 | Mem:562.96M, Peak:562.96M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:1091.86M (Peak 1091.86M) | Time:00:29.49 | Mem:562.96M, Peak:562.96M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:1091.86M (Peak 1091.86M) | Time:00:29.49 | Mem:563.04M, Peak:563.04M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:1091.86M (Peak 1091.86M) | Time:00:29.49 | Mem:563.04M, Peak:563.04M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:1104.00M (Peak 1334.91M) | Time:00:30.50 | Mem:575.18M, Peak:575.18M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:1104.00M (Peak 1334.91M) | Time:00:30.50 | Mem:575.18M, Peak:575.18M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:1104.01M (Peak 1334.91M) | Time:00:30.50 | Mem:575.10M, Peak:575.18M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:1104.01M (Peak 1334.91M) | Time:00:30.50 | Mem:575.19M, Peak:575.19M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:1104.01M (Peak 1334.91M) | Time:00:30.50 | Mem:575.19M, Peak:575.19M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:1104.01M (Peak 1334.91M) | Time:00:30.50 | Mem:575.19M, Peak:575.19M | Scene, ViewLayer | Rendered 0/10 Tiles, Sample 0/24
+Fra:1 Mem:1113.16M (Peak 1334.91M) | Time:00:30.69 | Remaining:00:31.67 | Mem:584.34M, Peak:584.34M | Scene, ViewLayer | Rendered 0/10 Tiles, Sample 1/24
+Fra:1 Mem:1113.16M (Peak 1334.91M) | Time:00:34.70 | Remaining:00:24.64 | Mem:584.34M, Peak:584.34M | Scene, ViewLayer | Rendered 0/10 Tiles, Sample 24/24
+Fra:1 Mem:1113.16M (Peak 1334.91M) | Time:00:34.70 | Remaining:00:24.64 | Mem:584.34M, Peak:584.34M | Scene, ViewLayer | Rendered 1/10 Tiles, Sample 24/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:00:35.70 | Remaining:00:29.12 | Mem:584.41M, Peak:584.41M | Scene, ViewLayer | Rendered 1/10 Tiles, Sample 1/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:00:49.39 | Remaining:00:45.97 | Mem:584.41M, Peak:584.41M | Scene, ViewLayer | Rendered 1/10 Tiles, Sample 24/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:00:49.39 | Remaining:00:45.97 | Mem:584.41M, Peak:584.41M | Scene, ViewLayer | Rendered 2/10 Tiles, Sample 24/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:00:52.80 | Remaining:00:52.70 | Mem:584.41M, Peak:584.41M | Scene, ViewLayer | Rendered 2/10 Tiles, Sample 1/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:01:14.20 | Remaining:01:22.65 | Mem:584.41M, Peak:584.41M | Scene, ViewLayer | Rendered 2/10 Tiles, Sample 9/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:01:34.18 | Remaining:01:37.78 | Mem:584.41M, Peak:584.41M | Scene, ViewLayer | Rendered 2/10 Tiles, Sample 17/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:01:53.29 | Remaining:01:46.70 | Mem:584.41M, Peak:584.41M | Scene, ViewLayer | Rendered 2/10 Tiles, Sample 24/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:01:53.29 | Remaining:01:46.70 | Mem:584.41M, Peak:584.41M | Scene, ViewLayer | Rendered 3/10 Tiles, Sample 24/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:01:53.40 | Remaining:01:44.25 | Mem:584.41M, Peak:584.41M | Scene, ViewLayer | Rendered 3/10 Tiles, Sample 1/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:01:56.01 | Remaining:01:01.28 | Mem:584.41M, Peak:584.41M | Scene, ViewLayer | Rendered 3/10 Tiles, Sample 24/24
+Fra:1 Mem:1113.24M (Peak 1334.91M) | Time:01:56.01 | Remaining:01:01.28 | Mem:584.41M, Peak:584.41M | Scene, ViewLayer | Rendered 4/10 Tiles, Sample 24/24
+Fra:1 Mem:1110.33M (Peak 1334.91M) | Time:01:56.48 | Remaining:01:00.56 | Mem:581.51M, Peak:584.41M | Scene, ViewLayer | Rendered 4/10 Tiles, Sample 1/24
+Fra:1 Mem:1110.33M (Peak 1334.91M) | Time:01:59.58 | Remaining:00:41.41 | Mem:581.51M, Peak:584.41M | Scene, ViewLayer | Rendered 4/10 Tiles, Sample 24/24
+Fra:1 Mem:1110.33M (Peak 1334.91M) | Time:01:59.58 | Remaining:00:41.41 | Mem:581.51M, Peak:584.41M | Scene, ViewLayer | Rendered 5/10 Tiles, Sample 24/24
+Fra:1 Mem:1108.31M (Peak 1334.91M) | Time:01:59.60 | Remaining:00:40.88 | Mem:579.49M, Peak:584.41M | Scene, ViewLayer | Rendered 5/10 Tiles, Sample 1/24
+Fra:1 Mem:1108.31M (Peak 1334.91M) | Time:02:01.71 | Remaining:00:30.34 | Mem:579.49M, Peak:584.41M | Scene, ViewLayer | Rendered 5/10 Tiles, Sample 24/24
+Fra:1 Mem:1108.31M (Peak 1334.91M) | Time:02:01.71 | Remaining:00:30.34 | Mem:579.49M, Peak:584.41M | Scene, ViewLayer | Rendered 6/10 Tiles, Sample 24/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:02:01.79 | Remaining:00:29.91 | Mem:579.52M, Peak:584.41M | Scene, ViewLayer | Rendered 6/10 Tiles, Sample 1/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:02:03.50 | Remaining:00:20.68 | Mem:579.52M, Peak:584.41M | Scene, ViewLayer | Rendered 6/10 Tiles, Sample 24/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:02:03.50 | Remaining:00:20.68 | Mem:579.52M, Peak:584.41M | Scene, ViewLayer | Rendered 7/10 Tiles, Sample 24/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:02:03.61 | Remaining:00:20.31 | Mem:579.52M, Peak:584.41M | Scene, ViewLayer | Rendered 7/10 Tiles, Sample 1/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:02:05.61 | Remaining:00:12.26 | Mem:579.52M, Peak:584.41M | Scene, ViewLayer | Rendered 7/10 Tiles, Sample 24/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:02:05.61 | Remaining:00:12.26 | Mem:579.52M, Peak:584.41M | Scene, ViewLayer | Rendered 8/10 Tiles, Sample 24/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:02:05.69 | Remaining:00:11.93 | Mem:579.52M, Peak:584.41M | Scene, ViewLayer | Rendered 8/10 Tiles, Sample 1/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:02:07.39 | Remaining:00:04.72 | Mem:579.52M, Peak:584.41M | Scene, ViewLayer | Rendered 8/10 Tiles, Sample 24/24
+Fra:1 Mem:1108.34M (Peak 1334.91M) | Time:02:07.39 | Remaining:00:04.72 | Mem:579.52M, Peak:584.41M | Scene, ViewLayer | Rendered 9/10 Tiles, Sample 24/24
+Fra:1 Mem:1106.98M (Peak 1334.91M) | Time:02:07.40 | Remaining:00:04.52 | Mem:578.16M, Peak:584.41M | Scene, ViewLayer | Rendered 9/10 Tiles, Sample 1/24
+Fra:1 Mem:1106.98M (Peak 1334.91M) | Time:02:08.78 | Mem:578.16M, Peak:584.41M | Scene, ViewLayer | Rendered 9/10 Tiles, Sample 24/24
+Fra:1 Mem:1106.98M (Peak 1334.91M) | Time:02:08.78 | Mem:578.16M, Peak:584.41M | Scene, ViewLayer | Rendered 9/10 Tiles, Sample 0/24
+Fra:1 Mem:1106.98M (Peak 1334.91M) | Time:02:08.78 | Mem:578.16M, Peak:584.41M | Scene, ViewLayer | Finished
+Fra:1 Mem:522.58M (Peak 1334.91M) | Time:02:08.80 | Mem:180.01M, Peak:584.41M | Scene | Reading full buffer from disk
+Fra:1 Mem:584.38M (Peak 1334.91M) | Time:02:10.68 | Mem:180.01M, Peak:584.41M | Scene | ViewLayer | Finishing
+Saved: '/home/hatch/workspace/proactivity/yujin-characters/F301-绑骨成品/.strip-pose-3.png'
+Time: 02:13.27 (Saving: 00:02.50)
+
+STRIP pose 3 done
+RENDER_STRIPS_DONE pose
+
+Blender quit
