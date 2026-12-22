@@ -1,0 +1,42 @@
+{
+  "code": "H-08",
+  "pipeline": "1536_cascade",
+  "steps": 30,
+  "texture_size": 4096,
+  "decimation_target": 2000000,
+  "seed": 42,
+  "attempt": 0,
+  "input_size": [
+    2400,
+    4272
+  ],
+  "preprocessed_size": [
+    956,
+    956
+  ],
+  "raw_verts": 5440181,
+  "raw_faces": 11197830,
+  "seconds": 308.3,
+  "glb_bytes": 99154924,
+  "glb_sha256": "4f6609059d27eb33e464bca38f7715989dd6b6e7bb98c5cae74a331bb5cc41e0",
+  "status": "ok",
+  "verts": 1609197,
+  "faces": 1997311,
+  "texture": [
+    4096,
+    4096
+  ],
+  "bounds": [
+    [
+      -0.20482558012008667,
+      -0.5003865957260132,
+      -0.14332810044288635
+    ],
+    [
+      0.20740173757076263,
+      0.5001236200332642,
+      0.14378274977207184
+    ]
+  ],
+  "silhouette_iou": 0.843
+}
