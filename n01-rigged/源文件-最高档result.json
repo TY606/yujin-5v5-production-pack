@@ -1,0 +1,42 @@
+{
+  "code": "N-01",
+  "pipeline": "1536_cascade",
+  "steps": 30,
+  "texture_size": 4096,
+  "decimation_target": 2000000,
+  "seed": 42,
+  "attempt": 0,
+  "input_size": [
+    2400,
+    4272
+  ],
+  "preprocessed_size": [
+    972,
+    972
+  ],
+  "raw_verts": 4218186,
+  "raw_faces": 8537634,
+  "seconds": 391.1,
+  "glb_bytes": 100212796,
+  "glb_sha256": "5d743fbe025cfe8d997c42199cdbf943fea922a922700dd073c853bbb6a4ee73",
+  "status": "ok",
+  "verts": 1473090,
+  "faces": 1855455,
+  "texture": [
+    4096,
+    4096
+  ],
+  "bounds": [
+    [
+      -0.22382444143295288,
+      -0.5005854368209839,
+      -0.11631332337856293
+    ],
+    [
+      0.22545823454856873,
+      0.49958956241607666,
+      0.11768758296966553
+    ]
+  ],
+  "silhouette_iou": 0.845
+}

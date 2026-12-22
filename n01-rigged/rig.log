@@ -1,0 +1,49 @@
+01:26:59 | INFO: Data are loaded, start creating Blender stuff
+01:26:59 | INFO: Blender create Mesh node geometry_0
+01:27:11 | INFO: glTF import finished in 12.01s
+MESH scaled bbox [-0.41102172 -0.21407337  0.        ] [0.41102172 0.21407337 1.83      ] verts 1473090 polys 1855267
+01:27:12 | INFO: Data are loaded, start creating Blender stuff
+01:27:13 | INFO: Blender create Mesh node base.001
+01:27:14 | INFO: Blender create Mesh node Sphere
+01:27:14 | INFO: Blender create Mesh node Sphere.001
+01:27:14 | INFO: glTF import finished in 1.51s
+BONES 53
+SPECIAL wrench 16225
+SPECIAL tools_l 38241
+SPECIAL glove_tuck 38400
+SPECIAL pouch 70704
+SPECIAL vest 27667
+WEIGHTS bones used {'pelvis': 577484, 'spine_01': 420967, 'spine_02': 329209, 'spine_03': 394368, 'neck_01': 157744, 'head': 101184, 'clavicle_l': 72793, 'clavicle_r': 81495, 'upperarm_l': 43150, 'lowerarm_l': 66048, 'hand_l': 29394, 'middle_01_l': 10382, 'ring_01_l': 2506, 'upperarm_r': 38846, 'lowerarm_r': 66300, 'hand_r': 38015, 'middle_01_r': 15632, 'ring_01_r': 10295, 'thigh_l': 222557, 'calf_l': 122753, 'foot_l': 90522, 'ball_l': 21120, 'thigh_r': 213337, 'calf_r': 118122, 'foot_r': 91109, 'ball_r': 19441}
+GROUP pelvis 580595
+GROUP spine_01 423570
+GROUP spine_02 332612
+GROUP spine_03 395725
+GROUP neck_01 158545
+GROUP head 102115
+GROUP clavicle_l 73504
+GROUP clavicle_r 82181
+GROUP upperarm_l 43358
+GROUP lowerarm_l 67173
+GROUP hand_l 30976
+GROUP middle_01_l 11524
+GROUP ring_01_l 2905
+GROUP upperarm_r 39010
+GROUP lowerarm_r 67418
+GROUP hand_r 39154
+GROUP middle_01_r 16017
+GROUP ring_01_r 10589
+GROUP thigh_l 223667
+GROUP calf_l 123142
+GROUP foot_l 90595
+GROUP ball_l 21228
+GROUP thigh_r 214332
+GROUP calf_r 118546
+GROUP foot_r 91214
+GROUP ball_r 19560
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Info: Total files 0 | Changed 0 | Failed 0
+Info: Saved "N-01-绑骨成品.blend"
+SAVED /home/hatch/workspace/proactivity/yujin-characters/N01-绑骨成品/N-01-绑骨成品.blend 295811201
+RIG_DONE bones 53
+
+Blender quit
