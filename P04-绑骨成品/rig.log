@@ -1,0 +1,18 @@
+05:58:29 | INFO: Data are loaded, start creating Blender stuff
+05:58:29 | INFO: Blender create Mesh node geometry_0
+05:59:29 | INFO: glTF import finished in 59.69s
+MESH bbox [-0.17881151 -0.14979747  1.2       ] [0.17881151 0.14979747 1.72      ] verts 1880718 polys 1896704
+05:59:48 | INFO: Data are loaded, start creating Blender stuff
+05:59:48 | INFO: Blender create Mesh node base.001
+05:59:58 | INFO: Blender create Mesh node Sphere
+05:59:58 | INFO: Blender create Mesh node Sphere.001
+05:59:58 | INFO: glTF import finished in 10.41s
+BONES 53
+WEIGHTS {'head': 1731042, 'neck_01': 479087, 'spine_03': 158513, 'clavicle_l': 55691, 'clavicle_r': 55274, 'spine_02': 101349}
+Blender 4.2.9 LTS (hash a10f621e649a built 2025-04-15 01:46:41)
+Info: Total files 0 | Changed 0 | Failed 0
+Info: Saved "P-04-绑骨成品.blend"
+SAVED /home/hatch/workspace/proactivity/yujin-characters/.work-p04/P-04-绑骨成品.blend 323988309 RIG_DONE bones 53
+
+Blender quit
+exit=0

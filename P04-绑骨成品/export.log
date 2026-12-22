@@ -1,0 +1,13 @@
+INFO Draco mesh compression is available, use library at /home/hatch/workspace/tools/blender-4.2.9-linux-x64/4.2/python/lib/python3.11/site-packages/libextern_draco.so
+06:47:20 | INFO: Starting glTF 2.0 export
+06:47:25 | INFO: Extracting primitive: geometry_0
+06:47:56 | WARNING: glTF specification does not allow this case (multiple materials with different Vertex Color)
+06:48:31 | INFO: Primitives created: 6
+06:48:41 | INFO: Finished glTF 2.0 export in 81.04193258285522 s
+
+EXPORTED /home/hatch/workspace/proactivity/yujin-characters/.work-p04/P-04-绑骨成品.glb 163825560
+Blender 4.2.9 LTS (hash a10f621e649a built 2025-04-15 01:46:41)
+Read blend: "/home/hatch/workspace/proactivity/yujin-characters/.work-p04/P-04-绑骨成品.blend"
+
+Blender quit
+exit=0
