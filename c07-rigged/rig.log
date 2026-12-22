@@ -1,0 +1,45 @@
+19:30:52 | INFO: Data are loaded, start creating Blender stuff
+19:30:52 | INFO: Blender create Mesh node geometry_0
+19:31:06 | INFO: glTF import finished in 14.31s
+MESH scaled bbox [-0.43131637 -0.35096962  0.        ] [0.43131637 0.35096962 1.79      ] verts 1708436 polys 1975951
+19:31:08 | INFO: Data are loaded, start creating Blender stuff
+19:31:08 | INFO: Blender create Mesh node base.001
+19:31:10 | INFO: Blender create Mesh node Sphere
+19:31:10 | INFO: Blender create Mesh node Sphere.001
+19:31:10 | INFO: glTF import finished in 2.29s
+BONES 53
+WEIGHTS bones used {'pelvis': 481425, 'spine_01': 406777, 'spine_02': 515667, 'spine_03': 657437, 'neck_01': 281898, 'head': 153109, 'clavicle_l': 141613, 'clavicle_r': 117387, 'upperarm_l': 88860, 'lowerarm_l': 171877, 'hand_l': 108368, 'middle_01_l': 49568, 'ring_01_l': 42714, 'upperarm_r': 32085, 'lowerarm_r': 57004, 'hand_r': 194245, 'middle_01_r': 7399, 'ring_01_r': 4384, 'thigh_l': 218807, 'calf_l': 67722, 'foot_l': 57594, 'ball_l': 16765, 'thigh_r': 159248, 'calf_r': 110368, 'foot_r': 59111, 'ball_r': 15073}
+SPECIAL gun 143101 pack 170010 canister 9423 tool 68840 holster 418
+GROUP pelvis 486593
+GROUP spine_01 409112
+GROUP spine_02 518969
+GROUP spine_03 660120
+GROUP neck_01 282932
+GROUP head 154665
+GROUP clavicle_l 142640
+GROUP clavicle_r 118591
+GROUP upperarm_l 89941
+GROUP lowerarm_l 174062
+GROUP hand_l 109454
+GROUP middle_01_l 49961
+GROUP ring_01_l 42822
+GROUP upperarm_r 32354
+GROUP lowerarm_r 58379
+GROUP hand_r 195165
+GROUP middle_01_r 7910
+GROUP ring_01_r 5080
+GROUP thigh_l 219859
+GROUP calf_l 67914
+GROUP foot_l 57645
+GROUP ball_l 16836
+GROUP thigh_r 159954
+GROUP calf_r 110608
+GROUP foot_r 59293
+GROUP ball_r 15234
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Info: Total files 0 | Changed 0 | Failed 0
+Info: Saved "C-07-绑骨成品.blend"
+SAVED /home/hatch/workspace/proactivity/yujin-characters/C07-绑骨成品/C-07-绑骨成品.blend 326177037
+RIG_DONE bones 53
+
+Blender quit

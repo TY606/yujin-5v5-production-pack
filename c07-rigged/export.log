@@ -1,0 +1,12 @@
+23:44:06 | INFO: Starting glTF 2.0 export
+23:44:07 | INFO: Extracting primitive: geometry_0
+23:44:27 | WARNING: glTF specification does not allow this case (multiple materials with different Vertex Color)
+23:44:35 | INFO: Primitives created: 13
+23:44:37 | INFO: Finished glTF 2.0 export in 31.620255708694458 s
+INFO Draco mesh compression is available, use library at /home/hatch/workspace/obelisk-camp-doc/blender-4.2.3-linux-x64/4.2/python/lib/python3.11/site-packages/libextern_draco.so
+
+EXPORTED /home/hatch/workspace/proactivity/yujin-characters/C07-绑骨成品/C-07-绑骨成品.glb 260566744
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Read blend: "/home/hatch/workspace/proactivity/yujin-characters/C07-绑骨成品/C-07-绑骨成品.blend"
+
+Blender quit
