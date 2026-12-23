@@ -1,0 +1,57 @@
+<!doctype html><html lang=zh><meta charset=utf-8><title>E066-Dock07停泊星舰 查看版</title>
+<style>body{font-family:sans-serif;background:#14181d;color:#e8edf2;margin:24px} .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:14px} figure{margin:0;background:#1e242c;padding:8px;border-radius:8px} img{width:100%} figcaption{font-size:13px;margin-top:6px;color:#aeb9c4} pre{white-space:pre-wrap;background:#1e242c;padding:16px;border-radius:8px}</style>
+<h1>E066-Dock07停泊星舰 查看版（批次6补全标准）</h1><p>单物件单图 · 拓扑为AI示意非真网格 · 未上传GitHub</p>
+<h2>参数卡</h2><pre># E066-Dock07停泊星舰 参数卡
+
+参考图来源：04-dock07（左侧停泊星舰）。标准同 MG01：单物件单图不拼图、逐张检查；拓扑正/侧/背为 **AI 工程示意，非真实网格导出，禁止照描线**，真拓扑待建模后回填。坐标/尺寸为建议冻结值，灰盒走通后冻结。未上传 GitHub。
+
+## 坐标 / 朝向 / 距离
+(760,0,-500) m，舰首朝西北315°。详见 图/12-坐标朝向距离图.png。
+
+## 尺寸 / 1.8m 尺度 / 净高
+长95×宽38×高16 m；舰腹下净高5.5 m；检修道宽4 m。详见 图/13-尺度净高图.png。
+
+## 子件（单独文件夹，效果+白膜）
+01船首装甲/02主翼/03引擎组/04起落架/05舰桥舱盖（子件/ 下逐件）。
+
+## 室内 / 动态状态
+动态：进近悬停停靠、起落架收起飞行；室内见E064驾驶舱/E065气闸（本元素不重复拆室内）。
+
+## 材质
+深灰装甲 #454A52 Metallic0.85 Rough0.42；光带 Emissive #35C4FF 强度3；引擎 Emissive #2E9BFF 强度5。材质包/：01材质球 + BaseColor/Normal/Roughness/Emissive 四通道（1024，程序化生成非烘焙，正式版按UV重绘/烘焙）。
+
+## 落地规格
+LOD0≤320k面 LOD1 120k LOD2 35k LOD3 8k；碰撞：舰体凸包+起落架圆柱，飞行态关地面碰撞；命名 SM_E066_Ship_*。UE5 导入厘米制（米×100），原点见坐标图，Pivot 置元素中心地面（驾驶舱置舱底中心、星舰置舰体中心地面投影）。
+
+## UE5 灯光
+UE5：引擎/光带 Emissive+Bloom；舰腹检修灯 SpotLight 向下。
+
+## 已知瑕疵（如实标注）
+正面定版偏侧前角度；爆炸图舰体比例与定版有差异；95m舰长与Ø70m坪悬挑关系须灰盒确认。
+</pre>
+<h2>图</h2><div class=g><figure><img src="图/01-效果-正面.webp" loading="lazy"><figcaption>01-效果-正面.webp</figcaption></figure>
+<figure><img src="图/02-效果-侧面.webp" loading="lazy"><figcaption>02-效果-侧面.webp</figcaption></figure>
+<figure><img src="图/03-效果-背面.webp" loading="lazy"><figcaption>03-效果-背面.webp</figcaption></figure>
+<figure><img src="图/04-效果-俯视.webp" loading="lazy"><figcaption>04-效果-俯视.webp</figcaption></figure>
+<figure><img src="图/05-白膜-正面.webp" loading="lazy"><figcaption>05-白膜-正面.webp</figcaption></figure>
+<figure><img src="图/06-白膜-侧面.webp" loading="lazy"><figcaption>06-白膜-侧面.webp</figcaption></figure>
+<figure><img src="图/07-白膜-背面.webp" loading="lazy"><figcaption>07-白膜-背面.webp</figcaption></figure>
+<figure><img src="图/08-拓扑示意-正面.webp" loading="lazy"><figcaption>08-拓扑示意-正面.webp</figcaption></figure>
+<figure><img src="图/09-拓扑示意-侧面.webp" loading="lazy"><figcaption>09-拓扑示意-侧面.webp</figcaption></figure>
+<figure><img src="图/10-拓扑示意-背面.webp" loading="lazy"><figcaption>10-拓扑示意-背面.webp</figcaption></figure>
+<figure><img src="图/11-爆炸拆解.webp" loading="lazy"><figcaption>11-爆炸拆解.webp</figcaption></figure>
+<figure><img src="图/12-坐标朝向距离图.png" loading="lazy"><figcaption>12-坐标朝向距离图.png</figcaption></figure>
+<figure><img src="图/13-尺度净高图.png" loading="lazy"><figcaption>13-尺度净高图.png</figcaption></figure>
+<figure><img src="图/14-动态-进近悬停停靠.webp" loading="lazy"><figcaption>14-动态-进近悬停停靠.webp</figcaption></figure>
+<figure><img src="图/15-动态-起落架收起飞行.webp" loading="lazy"><figcaption>15-动态-起落架收起飞行.webp</figcaption></figure></div>
+<h2>子件</h2><h3>子件 01-船首装甲</h3><div class=g><figure><img src="子件/01-船首装甲/效果.webp" loading="lazy"><figcaption>效果.webp</figcaption></figure>
+<figure><img src="子件/01-船首装甲/白膜.webp" loading="lazy"><figcaption>白膜.webp</figcaption></figure></div><h3>子件 02-主翼</h3><div class=g><figure><img src="子件/02-主翼/效果.webp" loading="lazy"><figcaption>效果.webp</figcaption></figure>
+<figure><img src="子件/02-主翼/白膜.webp" loading="lazy"><figcaption>白膜.webp</figcaption></figure></div><h3>子件 03-引擎组</h3><div class=g><figure><img src="子件/03-引擎组/效果.webp" loading="lazy"><figcaption>效果.webp</figcaption></figure>
+<figure><img src="子件/03-引擎组/白膜.webp" loading="lazy"><figcaption>白膜.webp</figcaption></figure></div><h3>子件 04-起落架</h3><div class=g><figure><img src="子件/04-起落架/效果.webp" loading="lazy"><figcaption>效果.webp</figcaption></figure>
+<figure><img src="子件/04-起落架/白膜.webp" loading="lazy"><figcaption>白膜.webp</figcaption></figure></div><h3>子件 05-舰桥舱盖</h3><div class=g><figure><img src="子件/05-舰桥舱盖/效果.webp" loading="lazy"><figcaption>效果.webp</figcaption></figure>
+<figure><img src="子件/05-舰桥舱盖/白膜.webp" loading="lazy"><figcaption>白膜.webp</figcaption></figure></div>
+<h2>材质包</h2><div class=g><figure><img src="材质包/01-材质球.webp" loading="lazy"><figcaption>01-材质球.webp</figcaption></figure>
+<figure><img src="材质包/02-BaseColor.png" loading="lazy"><figcaption>02-BaseColor.png</figcaption></figure>
+<figure><img src="材质包/03-Normal.png" loading="lazy"><figcaption>03-Normal.png</figcaption></figure>
+<figure><img src="材质包/04-Roughness.png" loading="lazy"><figcaption>04-Roughness.png</figcaption></figure>
+<figure><img src="材质包/05-Emissive.png" loading="lazy"><figcaption>05-Emissive.png</figcaption></figure></div></html>
