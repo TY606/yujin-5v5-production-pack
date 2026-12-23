@@ -1,0 +1,5 @@
+材质,BaseColor,Metallic,Roughness,Emissive,类型,通道
+蓝水晶花瓣,#5AB4FA,0.1,0.12,#28AAFF,crystal,材质球+BaseColor/Normal/Roughness/Metallic+Emissive
+发光绿叶,#28783A,0.0,0.65,#1E8C5A,leaf,材质球+BaseColor/Normal/Roughness/Metallic+Emissive
+苔藓湿石,#343E32,0.0,0.85,—,moss,材质球+BaseColor/Normal/Roughness/Metallic
+深色种植盘,#2C3036,0.7,0.35,—,metal,材质球+BaseColor/Normal/Roughness/Metallic

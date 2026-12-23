@@ -1,0 +1,5 @@
+材质,BaseColor,Metallic,Roughness,Emissive,类型,通道
+深色石材甲板,#34383E,0.0,0.28,—,stone,材质球+BaseColor/Normal/Roughness/Metallic
+银金属栏框,#CDD6DE,0.9,0.3,—,metal,材质球+BaseColor/Normal/Roughness/Metallic
+护栏玻璃,#A5CDE4,0.0,0.06,—,glass,材质球+BaseColor/Normal/Roughness/Metallic
+暖白导光带,#504028,0.1,0.3,#FFD696,glow,材质球+BaseColor/Normal/Roughness/Metallic+Emissive

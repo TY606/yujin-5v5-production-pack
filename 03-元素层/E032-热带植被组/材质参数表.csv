@@ -1,0 +1,5 @@
+材质,BaseColor,Metallic,Roughness,Emissive,类型,通道
+热带大叶,#266E34,0.0,0.75,—,leaf,材质球+BaseColor/Normal/Roughness/Metallic
+蕨类灌木叶,#348C46,0.0,0.8,—,fern,材质球+BaseColor/Normal/Roughness/Metallic
+湿土苔藓,#2E3A26,0.0,0.9,—,moss,材质球+BaseColor/Normal/Roughness/Metallic
+蓝白小花发光点,#78A0C8,0.0,0.6,#5ABEFF,glow,材质球+BaseColor/Normal/Roughness/Metallic+Emissive
