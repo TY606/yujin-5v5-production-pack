@@ -1,0 +1,5 @@
+材质,BaseColor,Roughness,Metallic,Emissive强度,贴图尺寸,通道,性质
+航线光带发光,#40E0FF,0.3,0,1.8,1024×1024,BaseColor、Normal、Roughness、Metallic、Emissive,程序化标注，非烘焙
+导航门环发光,#40E0FF,0.35,0.2,1.8,1024×1024,BaseColor、Normal、Roughness、Metallic、Emissive,程序化标注，非烘焙
+仪表台深灰金属,#1A2230,0.5,0.6,0.4,1024×1024,BaseColor、Normal、Roughness、Metallic、Emissive,程序化标注，非烘焙
+导光环青白发光,#BFF2FF,0.3,0,2.2,1024×1024,BaseColor、Normal、Roughness、Metallic、Emissive,程序化标注，非烘焙

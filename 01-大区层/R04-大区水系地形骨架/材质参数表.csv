@@ -1,0 +1,5 @@
+材质,BaseColor,Roughness,Metallic,Emissive强度,贴图尺寸,通道,性质
+山地植被,#2E6B4F,0.9,0,0,1024×1024,BaseColor、Normal、Roughness、Metallic,程序化标注，非烘焙
+岩壁雪原,#EAF4FF,0.6,0,0,1024×1024,BaseColor、Normal、Roughness、Metallic,程序化标注，非烘焙
+水体青蓝,#1E7FA8,0.15,0,0,1024×1024,BaseColor、Normal、Roughness、Metallic,程序化标注，非烘焙
+瀑布白沫,#F4FBFF,0.4,0,0.2,1024×1024,BaseColor、Normal、Roughness、Metallic、Emissive,程序化标注，非烘焙

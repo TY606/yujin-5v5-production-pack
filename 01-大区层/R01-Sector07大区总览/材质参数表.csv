@@ -1,0 +1,5 @@
+材质,BaseColor,Roughness,Metallic,Emissive强度,贴图尺寸,通道,性质
+地形植被,#3E9B5F,0.9,0,0,1024×1024,BaseColor、Normal、Roughness、Metallic,程序化标注，非烘焙
+海湾水体,#1E7FA8,0.15,0,0,1024×1024,BaseColor、Normal、Roughness、Metallic,程序化标注，非烘焙
+城市银白金属,#D8E2EC,0.35,0.7,0,1024×1024,BaseColor、Normal、Roughness、Metallic,程序化标注，非烘焙
+磁轨青光发光,#40E0FF,0.3,0.2,1.5,1024×1024,BaseColor、Normal、Roughness、Metallic、Emissive,程序化标注，非烘焙
