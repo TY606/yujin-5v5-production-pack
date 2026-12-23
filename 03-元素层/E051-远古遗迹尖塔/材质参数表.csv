@@ -1,0 +1,5 @@
+材质,BaseColor,Metallic,Roughness,Emissive,类型,通道
+远古深灰石材,#464A52,0.0,0.8,—,stone,材质球+BaseColor/Normal/Roughness/Metallic
+风化浅灰石面,#969896,0.0,0.85,—,stone,材质球+BaseColor/Normal/Roughness/Metallic
+蓝发光纹路,#0A2850,0.1,0.25,#28BEFF,glow,材质球+BaseColor/Normal/Roughness/Metallic+Emissive
+冰晶与积雪,#BEE1F5,0.0,0.15,—,glass,材质球+BaseColor/Normal/Roughness/Metallic

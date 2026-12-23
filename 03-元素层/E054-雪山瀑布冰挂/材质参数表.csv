@@ -1,0 +1,4 @@
+材质,BaseColor,Metallic,Roughness,Emissive,类型,通道
+冰帘半透冰,#A5D7F2,0.05,0.16,—,glass,材质球+BaseColor/Normal/Roughness/Metallic
+深蓝冰芯发光,#123A60,0.05,0.28,#28AAFF,glow,材质球+BaseColor/Normal/Roughness/Metallic+Emissive
+雪覆崖壁岩石,#565E6A,0.0,0.78,—,stone,材质球+BaseColor/Normal/Roughness/Metallic

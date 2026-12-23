@@ -1,0 +1,4 @@
+材质,BaseColor,Metallic,Roughness,Emissive,类型,通道
+深灰金属柱体,#2E343C,0.88,0.36,—,armor,材质球+BaseColor/Normal/Roughness/Metallic
+蓝发光光带,#103250,0.1,0.3,#1EB4FF,glow,材质球+BaseColor/Normal/Roughness/Metallic+Emissive
+红警戒顶灯,#461010,0.1,0.25,#FF2C2C,glow,材质球+BaseColor/Normal/Roughness/Metallic+Emissive
