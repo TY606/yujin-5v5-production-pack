@@ -1,0 +1,5617 @@
+{
+ "tot": {
+  "items": 87,
+  "pri": {
+   "P0": 25,
+   "P1": 24,
+   "P2": 38
+  },
+  "imgs": 9106,
+  "main": 3740,
+  "sub": 3543,
+  "mat_imgs": 1823,
+  "mat_kinds": 333,
+  "textures": 1481,
+  "balls": 342,
+  "zips": 258,
+  "zip_ok": 258,
+  "zip_bytes": 447047693,
+  "bytes": 3926588113,
+  "online_items": 73,
+  "viewer_items": 87
+ },
+ "items": [
+  {
+   "code": "P01",
+   "name": "星球单体",
+   "zone": "00星球层",
+   "cat": "地形水系",
+   "pri": "P0",
+   "size_hint": "Ø约12000km(展示)",
+   "mat_hint": "蓝绿海洋+大陆+云层",
+   "layer": "00-星球层",
+   "folder": "00-星球层/P01-星球单体",
+   "imgs": 119,
+   "main": 45,
+   "sub": 48,
+   "mat_imgs": 26,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "海洋",
+    "大陆植被",
+    "沙漠雪原",
+    "紫晶熔岩发光"
+   ],
+   "textures": 21,
+   "balls": 5,
+   "flat_mat_imgs": 5,
+   "zips": [
+    {
+     "path": "00-星球层/P01-星球单体/P01-材质贴图包.zip",
+     "bytes": 2543878,
+     "entries": 23,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "00-星球层/P01-星球单体/材质包/海洋.zip",
+     "bytes": 651209,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "00-星球层/P01-星球单体/材质包/大陆植被.zip",
+     "bytes": 609355,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "00-星球层/P01-星球单体/材质包/沙漠雪原.zip",
+     "bytes": 613732,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "00-星球层/P01-星球单体/材质包/紫晶熔岩发光.zip",
+     "bytes": 668020,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "00-星球层/P01-星球单体/P01-星球单体-查看版.html",
+   "viewers": [
+    "P01-星球单体-查看版.html",
+    "P01-星球单体-批次A查看版.html"
+   ],
+   "bytes": 44432705,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/3335026050026932/46ey3dcn7d7u4p3ngjy0fzzx/P01-____-__A___.html",
+     "src": "P0-总索引.html"
+    }
+   ]
+  },
+  {
+   "code": "P02",
+   "name": "轨道环与空间站环",
+   "zone": "00星球层",
+   "cat": "建筑",
+   "pri": "P1",
+   "size_hint": "环Ø1.3倍星球",
+   "mat_hint": "金属+蓝光",
+   "layer": "00-星球层",
+   "folder": "00-星球层/P02-轨道环与空间站环",
+   "imgs": 110,
+   "main": 44,
+   "sub": 45,
+   "mat_imgs": 21,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "01-白银轨道金属",
+    "02-深灰空间站装甲",
+    "03-蓝发光环带",
+    "04-太阳能板深蓝"
+   ],
+   "textures": 17,
+   "balls": 4,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "00-星球层/P02-轨道环与空间站环/P02-材质贴图包.zip",
+     "bytes": 1852916,
+     "entries": 23,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "00-星球层/P02-轨道环与空间站环/P02-轨道环与空间站环-查看版.html",
+   "viewers": [
+    "P02-轨道环与空间站环-查看版.html"
+   ],
+   "bytes": 56738798,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1048494360905756/uddw8dr3a6dp1nlavfdk8toj/P02-________-___.html",
+     "src": "批次H-P02-E011-E012-E014-索引.html"
+    }
+   ]
+  },
+  {
+   "code": "P03",
+   "name": "星球区域划分图",
+   "zone": "00星球层",
+   "cat": "HUD系统",
+   "pri": "P0",
+   "size_hint": "全球面",
+   "mat_hint": "全息标注",
+   "layer": "00-星球层",
+   "folder": "00-星球层/P03-星球区域划分图",
+   "imgs": 129,
+   "main": 46,
+   "sub": 60,
+   "mat_imgs": 23,
+   "mat_kinds": 3,
+   "mat_kind_names": [
+    "全息青发光",
+    "选中橙发光",
+    "灰线未激活"
+   ],
+   "textures": 19,
+   "balls": 4,
+   "flat_mat_imgs": 5,
+   "zips": [
+    {
+     "path": "00-星球层/P03-星球区域划分图/P03-材质贴图包.zip",
+     "bytes": 1890264,
+     "entries": 20,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "00-星球层/P03-星球区域划分图/材质包/全息青发光.zip",
+     "bytes": 628156,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "00-星球层/P03-星球区域划分图/材质包/选中橙发光.zip",
+     "bytes": 629518,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "00-星球层/P03-星球区域划分图/材质包/灰线未激活.zip",
+     "bytes": 631024,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "00-星球层/P03-星球区域划分图/P03-星球区域划分图-查看版.html",
+   "viewers": [
+    "P03-星球区域划分图-查看版.html",
+    "P03-星球区域划分图-批次A查看版.html"
+   ],
+   "bytes": 36906064,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/3057046167978524/vj8fg7xdxp3g1yis62igzzwn/P03-_______-__A___.html",
+     "src": "P0-总索引.html"
+    }
+   ]
+  },
+  {
+   "code": "P04",
+   "name": "进入路线-驾驶舱降落航线",
+   "zone": "00星球层",
+   "cat": "交通",
+   "pri": "P0",
+   "size_hint": "航线长约8km(场景内)",
+   "mat_hint": "全息航线",
+   "layer": "00-星球层",
+   "folder": "00-星球层/P04-进入路线驾驶舱降落航线",
+   "imgs": 122,
+   "main": 45,
+   "sub": 48,
+   "mat_imgs": 29,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "航线光带发光",
+    "导航门环发光",
+    "仪表台深灰金属",
+    "导光环青白发光"
+   ],
+   "textures": 24,
+   "balls": 5,
+   "flat_mat_imgs": 5,
+   "zips": [
+    {
+     "path": "00-星球层/P04-进入路线驾驶舱降落航线/P04-材质贴图包.zip",
+     "bytes": 2511021,
+     "entries": 26,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "00-星球层/P04-进入路线驾驶舱降落航线/材质包/航线光带发光.zip",
+     "bytes": 628308,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "00-星球层/P04-进入路线驾驶舱降落航线/材质包/导航门环发光.zip",
+     "bytes": 648659,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "00-星球层/P04-进入路线驾驶舱降落航线/材质包/仪表台深灰金属.zip",
+     "bytes": 600022,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "00-星球层/P04-进入路线驾驶舱降落航线/材质包/导光环青白发光.zip",
+     "bytes": 632011,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "00-星球层/P04-进入路线驾驶舱降落航线/P04-进入路线驾驶舱降落航线-查看版.html",
+   "viewers": [
+    "P04-进入路线驾驶舱降落航线-查看版.html",
+    "P04-进入路线驾驶舱降落航线-批次A查看版.html"
+   ],
+   "bytes": 46789489,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/3656890177812295/tr6xwikdoowz2q2l4ll9lghq/P04-___________-__A___.html",
+     "src": "P0-总索引.html"
+    }
+   ]
+  },
+  {
+   "code": "R01",
+   "name": "Sector07大区总览",
+   "zone": "01大区层",
+   "cat": "地形水系",
+   "pri": "P0",
+   "size_hint": "约6×4.5km",
+   "mat_hint": "地形+水系+城市",
+   "layer": "01-大区层",
+   "folder": "01-大区层/R01-Sector07大区总览",
+   "imgs": 120,
+   "main": 46,
+   "sub": 48,
+   "mat_imgs": 26,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "地形植被",
+    "海湾水体",
+    "城市银白金属",
+    "磁轨青光发光"
+   ],
+   "textures": 21,
+   "balls": 5,
+   "flat_mat_imgs": 5,
+   "zips": [
+    {
+     "path": "01-大区层/R01-Sector07大区总览/R01-材质贴图包.zip",
+     "bytes": 2553993,
+     "entries": 23,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "01-大区层/R01-Sector07大区总览/材质包/地形植被.zip",
+     "bytes": 611649,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "01-大区层/R01-Sector07大区总览/材质包/海湾水体.zip",
+     "bytes": 654189,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "01-大区层/R01-Sector07大区总览/材质包/城市银白金属.zip",
+     "bytes": 638871,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "01-大区层/R01-Sector07大区总览/材质包/磁轨青光发光.zip",
+     "bytes": 647557,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "01-大区层/R01-Sector07大区总览/R01-Sector07大区总览-查看版.html",
+   "viewers": [
+    "R01-Sector07大区总览-查看版.html",
+    "R01-Sector07大区总览-批次A查看版.html"
+   ],
+   "bytes": 54653119,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1465774265546384/da7hvnlw3gxp2eky58jjttdi/R01-Sector07____-__A___.html",
+     "src": "P0-总索引.html"
+    }
+   ]
+  },
+  {
+   "code": "R02",
+   "name": "大区平面布局图",
+   "zone": "01大区层",
+   "cat": "HUD系统",
+   "pri": "P0",
+   "size_hint": "6×4.5km",
+   "mat_hint": "平面标注",
+   "layer": "01-大区层",
+   "folder": "01-大区层/R02-大区平面布局图",
+   "imgs": 123,
+   "main": 46,
+   "sub": 48,
+   "mat_imgs": 29,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "沙盘台深灰金属",
+    "全息投影发光",
+    "分区色块",
+    "坐标网格线发光"
+   ],
+   "textures": 24,
+   "balls": 5,
+   "flat_mat_imgs": 5,
+   "zips": [
+    {
+     "path": "01-大区层/R02-大区平面布局图/R02-材质贴图包.zip",
+     "bytes": 2533216,
+     "entries": 26,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "01-大区层/R02-大区平面布局图/材质包/沙盘台深灰金属.zip",
+     "bytes": 618514,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "01-大区层/R02-大区平面布局图/材质包/全息投影发光.zip",
+     "bytes": 635799,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "01-大区层/R02-大区平面布局图/材质包/分区色块.zip",
+     "bytes": 624490,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "01-大区层/R02-大区平面布局图/材质包/坐标网格线发光.zip",
+     "bytes": 652464,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "01-大区层/R02-大区平面布局图/R02-大区平面布局图-查看版.html",
+   "viewers": [
+    "R02-大区平面布局图-查看版.html",
+    "R02-大区平面布局图-批次A查看版.html"
+   ],
+   "bytes": 39431563,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1861365008535060/qoj66sa0dzubot0qce7gqctv/R02-_______-__A___.html",
+     "src": "P0-总索引.html"
+    }
+   ]
+  },
+  {
+   "code": "R03",
+   "name": "大区交通环线网",
+   "zone": "01大区层",
+   "cat": "交通",
+   "pri": "P0",
+   "size_hint": "环线+支线",
+   "mat_hint": "磁轨+道路",
+   "layer": "01-大区层",
+   "folder": "01-大区层/R03-大区交通环线网",
+   "imgs": 120,
+   "main": 45,
+   "sub": 48,
+   "mat_imgs": 27,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "轨道梁银灰金属",
+    "导向光带发光",
+    "列车白银",
+    "站台深灰"
+   ],
+   "textures": 22,
+   "balls": 5,
+   "flat_mat_imgs": 5,
+   "zips": [
+    {
+     "path": "01-大区层/R03-大区交通环线网/R03-材质贴图包.zip",
+     "bytes": 2520020,
+     "entries": 24,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "01-大区层/R03-大区交通环线网/材质包/轨道梁银灰金属.zip",
+     "bytes": 653104,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "01-大区层/R03-大区交通环线网/材质包/导向光带发光.zip",
+     "bytes": 623360,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "01-大区层/R03-大区交通环线网/材质包/列车白银.zip",
+     "bytes": 644997,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "01-大区层/R03-大区交通环线网/材质包/站台深灰.zip",
+     "bytes": 596778,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "01-大区层/R03-大区交通环线网/R03-大区交通环线网-查看版.html",
+   "viewers": [
+    "R03-大区交通环线网-查看版.html",
+    "R03-大区交通环线网-批次A查看版.html"
+   ],
+   "bytes": 46942993,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1505399058228022/81hcxh28jsyn2ikxa2z9v3e4/R03-_______-__A___.html",
+     "src": "P0-总索引.html"
+    }
+   ]
+  },
+  {
+   "code": "R04",
+   "name": "大区水系地形骨架",
+   "zone": "01大区层",
+   "cat": "地形水系",
+   "pri": "P0",
+   "size_hint": "6×4.5km",
+   "mat_hint": "山地+海湾+河流",
+   "layer": "01-大区层",
+   "folder": "01-大区层/R04-大区水系地形骨架",
+   "imgs": 120,
+   "main": 46,
+   "sub": 48,
+   "mat_imgs": 26,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "山地植被",
+    "岩壁雪原",
+    "水体青蓝",
+    "瀑布白沫"
+   ],
+   "textures": 21,
+   "balls": 5,
+   "flat_mat_imgs": 5,
+   "zips": [
+    {
+     "path": "01-大区层/R04-大区水系地形骨架/R04-材质贴图包.zip",
+     "bytes": 2465073,
+     "entries": 23,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "01-大区层/R04-大区水系地形骨架/材质包/山地植被.zip",
+     "bytes": 596953,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "01-大区层/R04-大区水系地形骨架/材质包/岩壁雪原.zip",
+     "bytes": 601886,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "01-大区层/R04-大区水系地形骨架/材质包/水体青蓝.zip",
+     "bytes": 652643,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "01-大区层/R04-大区水系地形骨架/材质包/瀑布白沫.zip",
+     "bytes": 612037,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "01-大区层/R04-大区水系地形骨架/R04-大区水系地形骨架-查看版.html",
+   "viewers": [
+    "R04-大区水系地形骨架-查看版.html",
+    "R04-大区水系地形骨架-批次A查看版.html"
+   ],
+   "bytes": 50419220,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/3816525598497446/rdwyq2m7z650fhh7xgp3m3c9/R04-________-__A___.html",
+     "src": "P0-总索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E001",
+   "name": "中央尖塔",
+   "zone": "D01 中央核心区",
+   "cat": "建筑",
+   "pri": "P0",
+   "size_hint": "高420m 基座Ø180m",
+   "mat_hint": "白银金属+玻璃+蓝发光芯",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E001-中央尖塔",
+   "imgs": 140,
+   "main": 50,
+   "sub": 72,
+   "mat_imgs": 18,
+   "mat_kinds": 3,
+   "mat_kind_names": [
+    "玻璃幕墙",
+    "白银金属",
+    "蓝发光芯"
+   ],
+   "textures": 17,
+   "balls": 1,
+   "flat_mat_imgs": 5,
+   "zips": [
+    {
+     "path": "03-元素层/E001-中央尖塔/E001-材质包.zip",
+     "bytes": 6169937,
+     "entries": 22,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E001-中央尖塔/E001-中央尖塔-查看版.html",
+   "viewers": [
+    "E001-中央尖塔-查看版.html"
+   ],
+   "bytes": 86253682,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/2616830708783874/3ok98o11ce0u2stndzgxbeh5/E001-____-_____.html",
+     "src": "P0-总索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E002",
+   "name": "副翼塔群",
+   "zone": "D01 中央核心区",
+   "cat": "建筑",
+   "pri": "P1",
+   "size_hint": "高180-260m×2-4",
+   "mat_hint": "白银金属+玻璃",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E002-副翼塔群",
+   "imgs": 124,
+   "main": 44,
+   "sub": 54,
+   "mat_imgs": 26,
+   "mat_kinds": 5,
+   "mat_kind_names": [
+    "白银金属",
+    "玻璃幕墙",
+    "蓝发光芯带",
+    "深灰结构金属",
+    "屋顶绿化"
+   ],
+   "textures": 21,
+   "balls": 5,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E002-副翼塔群/E002-材质贴图包.zip",
+     "bytes": 2729163,
+     "entries": 27,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E002-副翼塔群/材质包/下载/E002-白银金属.zip",
+     "bytes": 511093,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E002-副翼塔群/材质包/下载/E002-玻璃幕墙.zip",
+     "bytes": 509332,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E002-副翼塔群/材质包/下载/E002-蓝发光芯带.zip",
+     "bytes": 505700,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E002-副翼塔群/材质包/下载/E002-深灰结构金属.zip",
+     "bytes": 514676,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E002-副翼塔群/材质包/下载/E002-屋顶绿化.zip",
+     "bytes": 688077,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E002-副翼塔群/查看版.html",
+   "viewers": [
+    "查看版.html",
+    "E002-副翼塔群-查看版.html"
+   ],
+   "bytes": 50031880,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1952487296175242/bxz3h1jb02wwbbpk2s34vdll/E002-____-___.html",
+     "src": "批次G-E002-E005-E006-E007索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E003",
+   "name": "尖塔广场",
+   "zone": "D01 中央核心区",
+   "cat": "建筑",
+   "pri": "P0",
+   "size_hint": "Ø160m",
+   "mat_hint": "镜面石材+蓝光带",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E003-尖塔广场",
+   "imgs": 145,
+   "main": 47,
+   "sub": 72,
+   "mat_imgs": 26,
+   "mat_kinds": 5,
+   "mat_kind_names": [
+    "镜面石材",
+    "蓝光带",
+    "白银金属",
+    "绿化植被",
+    "浅水水面"
+   ],
+   "textures": 21,
+   "balls": 5,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E003-尖塔广场/E003-材质包.zip",
+     "bytes": 3240171,
+     "entries": 27,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E003-尖塔广场/材质包/E003-镜面石材-材质包.zip",
+     "bytes": 1086098,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E003-尖塔广场/材质包/E003-蓝光带-材质包.zip",
+     "bytes": 369052,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E003-尖塔广场/材质包/E003-白银金属-材质包.zip",
+     "bytes": 163218,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E003-尖塔广场/材质包/E003-绿化植被-材质包.zip",
+     "bytes": 930451,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E003-尖塔广场/材质包/E003-浅水水面-材质包.zip",
+     "bytes": 690272,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E003-尖塔广场/查看版.html",
+   "viewers": [
+    "查看版.html",
+    "E003-尖塔广场-查看版.html"
+   ],
+   "bytes": 68691868,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1956761205684069/p96hixg9c3jd1tev0itkqbtn/E003-____-___.html",
+     "src": "P0-总索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E004",
+   "name": "全息城市沙盘台",
+   "zone": "D01 中央核心区",
+   "cat": "道具",
+   "pri": "P0",
+   "size_hint": "Ø6m 高1.1m",
+   "mat_hint": "金属+全息投影",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E004-全息城市沙盘台",
+   "imgs": 139,
+   "main": 46,
+   "sub": 72,
+   "mat_imgs": 21,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "白银金属",
+    "暗色玻璃",
+    "蓝全息",
+    "深色格栅金属"
+   ],
+   "textures": 17,
+   "balls": 4,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E004-全息城市沙盘台/E004-材质包.zip",
+     "bytes": 657829,
+     "entries": 22,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E004-全息城市沙盘台/材质包/E004-白银金属-材质包.zip",
+     "bytes": 162749,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E004-全息城市沙盘台/材质包/E004-暗色玻璃-材质包.zip",
+     "bytes": 97801,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E004-全息城市沙盘台/材质包/E004-蓝全息-材质包.zip",
+     "bytes": 326703,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E004-全息城市沙盘台/材质包/E004-深色格栅金属-材质包.zip",
+     "bytes": 69623,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E004-全息城市沙盘台/查看版.html",
+   "viewers": [
+    "查看版.html",
+    "E004-全息城市沙盘台-查看版.html"
+   ],
+   "bytes": 40532661,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1010369138432872/uh6o6735xspi1e85fy272uht/E004-_______-___.html",
+     "src": "P0-总索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E005",
+   "name": "核心区高层住宅群",
+   "zone": "D01 中央核心区",
+   "cat": "建筑",
+   "pri": "P1",
+   "size_hint": "高60-140m",
+   "mat_hint": "白银+玻璃幕墙",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E005-核心区高层住宅群",
+   "imgs": 130,
+   "main": 44,
+   "sub": 54,
+   "mat_imgs": 32,
+   "mat_kinds": 6,
+   "mat_kind_names": [
+    "白银金属",
+    "玻璃幕墙",
+    "暖光窗",
+    "蓝发光带",
+    "绿化",
+    "石材基座"
+   ],
+   "textures": 26,
+   "balls": 6,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E005-核心区高层住宅群/E005-材质贴图包.zip",
+     "bytes": 3239987,
+     "entries": 33,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E005-核心区高层住宅群/材质包/下载/E005-白银金属.zip",
+     "bytes": 511093,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E005-核心区高层住宅群/材质包/下载/E005-玻璃幕墙.zip",
+     "bytes": 509427,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E005-核心区高层住宅群/材质包/下载/E005-暖光窗.zip",
+     "bytes": 506127,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E005-核心区高层住宅群/材质包/下载/E005-蓝发光带.zip",
+     "bytes": 509552,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E005-核心区高层住宅群/材质包/下载/E005-绿化.zip",
+     "bytes": 688017,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E005-核心区高层住宅群/材质包/下载/E005-石材基座.zip",
+     "bytes": 515495,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E005-核心区高层住宅群/查看版.html",
+   "viewers": [
+    "查看版.html",
+    "E005-核心区高层住宅群-查看版.html"
+   ],
+   "bytes": 67693482,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/3311057855752055/8dud8u0d3nbqpz4dwgy2qmke/E005-________-___.html",
+     "src": "批次G-E002-E005-E006-E007索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E006",
+   "name": "环形空中连廊",
+   "zone": "D01 中央核心区",
+   "cat": "交通",
+   "pri": "P1",
+   "size_hint": "宽8m 环Ø300m",
+   "mat_hint": "金属+玻璃",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E006-环形空中连廊",
+   "imgs": 124,
+   "main": 44,
+   "sub": 54,
+   "mat_imgs": 26,
+   "mat_kinds": 5,
+   "mat_kind_names": [
+    "银白金属",
+    "玻璃",
+    "蓝发光导向带",
+    "桥面石材",
+    "绿化种植槽"
+   ],
+   "textures": 21,
+   "balls": 5,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E006-环形空中连廊/E006-材质贴图包.zip",
+     "bytes": 2727950,
+     "entries": 27,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E006-环形空中连廊/材质包/下载/E006-银白金属.zip",
+     "bytes": 511117,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E006-环形空中连廊/材质包/下载/E006-玻璃.zip",
+     "bytes": 507358,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E006-环形空中连廊/材质包/下载/E006-蓝发光导向带.zip",
+     "bytes": 505736,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E006-环形空中连廊/材质包/下载/E006-桥面石材.zip",
+     "bytes": 515349,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E006-环形空中连廊/材质包/下载/E006-绿化种植槽.zip",
+     "bytes": 688107,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E006-环形空中连廊/查看版.html",
+   "viewers": [
+    "查看版.html",
+    "E006-环形空中连廊-查看版.html"
+   ],
+   "bytes": 58443049,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1234618195667717/6j2x3m22ab4gmxp5ooa3p7tu/E006-______-___.html",
+     "src": "批次G-E002-E005-E006-E007索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E007",
+   "name": "能量光柱发射器",
+   "zone": "D01 中央核心区",
+   "cat": "道具",
+   "pri": "P1",
+   "size_hint": "Ø12m",
+   "mat_hint": "金属+蓝发光",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E007-能量光柱发射器",
+   "imgs": 106,
+   "main": 44,
+   "sub": 36,
+   "mat_imgs": 26,
+   "mat_kinds": 5,
+   "mat_kind_names": [
+    "深灰金属",
+    "银白金属",
+    "蓝发光晶体",
+    "铜线圈",
+    "警戒黄黑"
+   ],
+   "textures": 21,
+   "balls": 5,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E007-能量光柱发射器/E007-材质贴图包.zip",
+     "bytes": 2434543,
+     "entries": 27,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E007-能量光柱发射器/材质包/下载/E007-深灰金属.zip",
+     "bytes": 508057,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E007-能量光柱发射器/材质包/下载/E007-银白金属.zip",
+     "bytes": 507732,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E007-能量光柱发射器/材质包/下载/E007-蓝发光晶体.zip",
+     "bytes": 508152,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E007-能量光柱发射器/材质包/下载/E007-铜线圈.zip",
+     "bytes": 518215,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E007-能量光柱发射器/材质包/下载/E007-警戒黄黑.zip",
+     "bytes": 392116,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E007-能量光柱发射器/查看版.html",
+   "viewers": [
+    "查看版.html",
+    "E007-能量光柱发射器-查看版.html"
+   ],
+   "bytes": 45861502,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1720467243168900/s5ke5ux2waes78chdkihagbd/E007-_______-___.html",
+     "src": "批次G-E002-E005-E006-E007索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E008",
+   "name": "广场绿化带与水景",
+   "zone": "D01 中央核心区",
+   "cat": "植被",
+   "pri": "P2",
+   "size_hint": "条带宽4-10m",
+   "mat_hint": "植被+浅水",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E008-广场绿化带与水景",
+   "imgs": 79,
+   "main": 36,
+   "sub": 27,
+   "mat_imgs": 16,
+   "mat_kinds": 3,
+   "mat_kind_names": [
+    "草坪灌木植被",
+    "浅水水景与蓝光边",
+    "白石收边步道"
+   ],
+   "textures": 13,
+   "balls": 3,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E008-广场绿化带与水景/E008-材质包.zip",
+     "bytes": 4689677,
+     "entries": 17,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E008-广场绿化带与水景/E008-广场绿化带与水景-查看版.html",
+   "viewers": [
+    "E008-广场绿化带与水景-查看版.html"
+   ],
+   "bytes": 28008847,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/3080450505627176/50lcalkb3k08lch6zi5efhkv/E008-________-___.html",
+     "src": "批次M-查看版链接.json"
+    }
+   ]
+  },
+  {
+   "code": "E009",
+   "name": "路灯与导向柱",
+   "zone": "D01 中央核心区",
+   "cat": "道具",
+   "pri": "P2",
+   "size_hint": "高4.5m",
+   "mat_hint": "金属+蓝光",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E009-路灯与导向柱",
+   "imgs": 79,
+   "main": 36,
+   "sub": 27,
+   "mat_imgs": 16,
+   "mat_kinds": 3,
+   "mat_kind_names": [
+    "白银金属杆体",
+    "蓝发光灯带全息屏",
+    "深灰基座石材"
+   ],
+   "textures": 13,
+   "balls": 3,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E009-路灯与导向柱/E009-材质包.zip",
+     "bytes": 1480051,
+     "entries": 17,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E009-路灯与导向柱/E009-路灯与导向柱-查看版.html",
+   "viewers": [
+    "E009-路灯与导向柱-查看版.html"
+   ],
+   "bytes": 12521179,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1693748982532666/w6u2785s73akfl8b2f4ddr0l/E009-______-___.html",
+     "src": "批次M-查看版链接.json"
+    }
+   ]
+  },
+  {
+   "code": "E011",
+   "name": "浮空港环形平台",
+   "zone": "D02 浮空港区",
+   "cat": "建筑",
+   "pri": "P1",
+   "size_hint": "Ø220m",
+   "mat_hint": "金属甲板+蓝光带",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E011-浮空港环形平台",
+   "imgs": 110,
+   "main": 44,
+   "sub": 45,
+   "mat_imgs": 21,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "01-甲板金属",
+    "02-白银结构",
+    "03-蓝导光带",
+    "04-玻璃候机廊"
+   ],
+   "textures": 17,
+   "balls": 4,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E011-浮空港环形平台/E011-材质贴图包.zip",
+     "bytes": 1887734,
+     "entries": 23,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E011-浮空港环形平台/E011-浮空港环形平台-查看版.html",
+   "viewers": [
+    "E011-浮空港环形平台-查看版.html"
+   ],
+   "bytes": 63043754,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1854293845723149/72q1p3f5spwi7wh01tn43ca0/E011-_______-___.html",
+     "src": "批次H-P02-E011-E012-E014-索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E012",
+   "name": "悬浮舰艇-大型",
+   "zone": "D02 浮空港区",
+   "cat": "载具",
+   "pri": "P1",
+   "size_hint": "长180m",
+   "mat_hint": "装甲金属+蓝引擎光",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E012-悬浮舰艇大型",
+   "imgs": 110,
+   "main": 44,
+   "sub": 45,
+   "mat_imgs": 21,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "01-装甲银灰",
+    "02-深灰腹舱",
+    "03-蓝引擎光",
+    "04-玻璃舰桥"
+   ],
+   "textures": 17,
+   "balls": 4,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E012-悬浮舰艇大型/E012-材质贴图包.zip",
+     "bytes": 1867573,
+     "entries": 23,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E012-悬浮舰艇大型/E012-悬浮舰艇大型-查看版.html",
+   "viewers": [
+    "E012-悬浮舰艇大型-查看版.html"
+   ],
+   "bytes": 52556023,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1898009604979500/r3f354ol05yk4quuvmauau1l/E012-______-___.html",
+     "src": "批次H-P02-E011-E012-E014-索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E013",
+   "name": "悬浮舰艇-中型",
+   "zone": "D02 浮空港区",
+   "cat": "载具",
+   "pri": "P2",
+   "size_hint": "长80m",
+   "mat_hint": "装甲金属",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E013-悬浮舰艇中型",
+   "imgs": 103,
+   "main": 46,
+   "sub": 36,
+   "mat_imgs": 21,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "白银装甲金属",
+    "深色驾驶舱玻璃",
+    "深灰结构与散热",
+    "蓝引擎发光"
+   ],
+   "textures": 17,
+   "balls": 4,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E013-悬浮舰艇中型/E013-材质包.zip",
+     "bytes": 578716,
+     "entries": 22,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E013-悬浮舰艇中型/E013-悬浮舰艇-中型-查看版.html",
+   "viewers": [
+    "E013-悬浮舰艇-中型-查看版.html"
+   ],
+   "bytes": 13780131,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1666593368555073/8ee1snus9onfhgzvr1c5y2e2/E013-____-__-___.html",
+     "src": "批次M-查看版链接.json"
+    }
+   ]
+  },
+  {
+   "code": "E014",
+   "name": "升降枢纽塔",
+   "zone": "D02 浮空港区",
+   "cat": "建筑",
+   "pri": "P1",
+   "size_hint": "高120m",
+   "mat_hint": "金属+玻璃",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E014-升降枢纽塔浮空港",
+   "imgs": 110,
+   "main": 44,
+   "sub": 45,
+   "mat_imgs": 21,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "01-白银塔身",
+    "02-玻璃幕墙",
+    "03-蓝光环",
+    "04-甲板金属"
+   ],
+   "textures": 17,
+   "balls": 4,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E014-升降枢纽塔浮空港/E014-材质贴图包.zip",
+     "bytes": 1886750,
+     "entries": 23,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E014-升降枢纽塔浮空港/E014-升降枢纽塔浮空港-查看版.html",
+   "viewers": [
+    "E014-升降枢纽塔浮空港-查看版.html"
+   ],
+   "bytes": 50944098,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1484398083818366/z2f5fmpfp0sa08sgm0ocsbka/E014-________-___.html",
+     "src": "批次H-P02-E011-E012-E014-索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E015",
+   "name": "停靠环与对接臂",
+   "zone": "D02 浮空港区",
+   "cat": "道具",
+   "pri": "P2",
+   "size_hint": "环Ø30m",
+   "mat_hint": "金属+发光环",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E015-停靠环与对接臂",
+   "imgs": 79,
+   "main": 36,
+   "sub": 27,
+   "mat_imgs": 16,
+   "mat_kinds": 3,
+   "mat_kind_names": [
+    "白银环体金属",
+    "深灰关节机械",
+    "蓝发光内环"
+   ],
+   "textures": 13,
+   "balls": 3,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E015-停靠环与对接臂/E015-材质包.zip",
+     "bytes": 755411,
+     "entries": 17,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E015-停靠环与对接臂/E015-停靠环与对接臂-查看版.html",
+   "viewers": [
+    "E015-停靠环与对接臂-查看版.html"
+   ],
+   "bytes": 10915095,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1503465391746102/th7o6qsw84xoj8134wwmu8le/E015-_______-___.html",
+     "src": "批次M-查看版链接.json"
+    }
+   ]
+  },
+  {
+   "code": "E016",
+   "name": "货运吊舱组",
+   "zone": "D02 浮空港区",
+   "cat": "道具",
+   "pri": "P2",
+   "size_hint": "6×3×3m",
+   "mat_hint": "金属箱体",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E016-货运吊舱组",
+   "imgs": 80,
+   "main": 37,
+   "sub": 27,
+   "mat_imgs": 16,
+   "mat_kinds": 3,
+   "mat_kind_names": [
+    "白银箱体",
+    "橙标识涂装",
+    "蓝发光边带"
+   ],
+   "textures": 13,
+   "balls": 3,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E016-货运吊舱组/E016-材质包.zip",
+     "bytes": 290218,
+     "entries": 18,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E016-货运吊舱组/E016-货运吊舱组-查看版.html",
+   "viewers": [
+    "E016-货运吊舱组-查看版.html"
+   ],
+   "bytes": 9063929,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/3914806138687245/zjc9d7yqqfpt937njlph4uj8/E016-_____-___.html",
+     "src": "批次N-E016-E017-E018-E022索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E017",
+   "name": "港区导航灯塔",
+   "zone": "D02 浮空港区",
+   "cat": "道具",
+   "pri": "P2",
+   "size_hint": "高35m",
+   "mat_hint": "金属+蓝光",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E017-港区导航灯塔",
+   "imgs": 80,
+   "main": 37,
+   "sub": 27,
+   "mat_imgs": 16,
+   "mat_kinds": 3,
+   "mat_kind_names": [
+    "白银金属",
+    "蓝玻璃带",
+    "蓝信标发光"
+   ],
+   "textures": 13,
+   "balls": 3,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E017-港区导航灯塔/E017-材质包.zip",
+     "bytes": 278179,
+     "entries": 18,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E017-港区导航灯塔/E017-港区导航灯塔-查看版.html",
+   "viewers": [
+    "E017-港区导航灯塔-查看版.html"
+   ],
+   "bytes": 8677155,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1675479106773342/4bhyl2qowfyd9m1fvc95ztll/E017-______-___.html",
+     "src": "批次N-E016-E017-E018-E022索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E018",
+   "name": "空中航线光带",
+   "zone": "D02 浮空港区",
+   "cat": "交通",
+   "pri": "P2",
+   "size_hint": "航线宽20m",
+   "mat_hint": "全息光带",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E018-空中航线光带",
+   "imgs": 80,
+   "main": 37,
+   "sub": 27,
+   "mat_imgs": 16,
+   "mat_kinds": 3,
+   "mat_kind_names": [
+    "全息光带面",
+    "流光箭标",
+    "引导环金属"
+   ],
+   "textures": 13,
+   "balls": 3,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E018-空中航线光带/E018-材质包.zip",
+     "bytes": 288889,
+     "entries": 18,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E018-空中航线光带/E018-空中航线光带-查看版.html",
+   "viewers": [
+    "E018-空中航线光带-查看版.html"
+   ],
+   "bytes": 12451027,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1489904033318156/nm78qqfvlorfl3f3tiqvwetx/E018-______-___.html",
+     "src": "批次N-E016-E017-E018-E022索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E019",
+   "name": "跨海磁轨桥",
+   "zone": "D03 环海新区",
+   "cat": "交通",
+   "pri": "P1",
+   "size_hint": "长900m 宽24m",
+   "mat_hint": "金属+蓝光带",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E019-跨海磁轨桥",
+   "imgs": 128,
+   "main": 48,
+   "sub": 54,
+   "mat_imgs": 26,
+   "mat_kinds": 5,
+   "mat_kind_names": [
+    "分材质/白银金属",
+    "分材质/深灰轨道钢",
+    "分材质/蓝光带",
+    "分材质/混凝土桥墩",
+    "分材质/玻璃护栏"
+   ],
+   "textures": 21,
+   "balls": 5,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E019-跨海磁轨桥/E019-材质贴图包.zip",
+     "bytes": 4164324,
+     "entries": 27,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E019-跨海磁轨桥/材质包/下载/E019-白银金属.zip",
+     "bytes": 735650,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E019-跨海磁轨桥/材质包/下载/E019-深灰轨道钢.zip",
+     "bytes": 699776,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E019-跨海磁轨桥/材质包/下载/E019-蓝光带.zip",
+     "bytes": 639970,
+     "entries": 7,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E019-跨海磁轨桥/材质包/下载/E019-混凝土桥墩.zip",
+     "bytes": 1375158,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E019-跨海磁轨桥/材质包/下载/E019-玻璃护栏.zip",
+     "bytes": 715746,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E019-跨海磁轨桥/查看版.html",
+   "viewers": [
+    "查看版.html",
+    "E019-跨海磁轨桥-查看版.html"
+   ],
+   "bytes": 81466255,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/2264638201150660/lfv15w9gbjsx6eiwobjecj3x/E019-_____-___.html",
+     "src": "批次I-E019-E020-E026-E028索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E020",
+   "name": "弧形跨海桥",
+   "zone": "D03 环海新区",
+   "cat": "交通",
+   "pri": "P1",
+   "size_hint": "长650m",
+   "mat_hint": "白色钢构+光带",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E020-弧形跨海桥",
+   "imgs": 128,
+   "main": 48,
+   "sub": 54,
+   "mat_imgs": 26,
+   "mat_kinds": 5,
+   "mat_kind_names": [
+    "分材质/白色钢构",
+    "分材质/蓝光带",
+    "分材质/玻璃护栏",
+    "分材质/桥面石材",
+    "分材质/植被绿"
+   ],
+   "textures": 21,
+   "balls": 5,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E020-弧形跨海桥/E020-材质贴图包.zip",
+     "bytes": 4769261,
+     "entries": 27,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E020-弧形跨海桥/材质包/下载/E020-白色钢构.zip",
+     "bytes": 769279,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E020-弧形跨海桥/材质包/下载/E020-蓝光带.zip",
+     "bytes": 637310,
+     "entries": 7,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E020-弧形跨海桥/材质包/下载/E020-玻璃护栏.zip",
+     "bytes": 707521,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E020-弧形跨海桥/材质包/下载/E020-桥面石材.zip",
+     "bytes": 1508597,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E020-弧形跨海桥/材质包/下载/E020-植被绿.zip",
+     "bytes": 1148514,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E020-弧形跨海桥/查看版.html",
+   "viewers": [
+    "查看版.html",
+    "E020-弧形跨海桥-查看版.html"
+   ],
+   "bytes": 86268821,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1713560020205161/3bk1ak4h9b506m5ah773btsl/E020-_____-___.html",
+     "src": "批次I-E019-E020-E026-E028索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E021",
+   "name": "海湾观景台",
+   "zone": "D03 环海新区",
+   "cat": "建筑",
+   "pri": "P0",
+   "size_hint": "平台40×18m",
+   "mat_hint": "石材+玻璃栏杆",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E021-海湾观景台",
+   "imgs": 145,
+   "main": 47,
+   "sub": 72,
+   "mat_imgs": 26,
+   "mat_kinds": 5,
+   "mat_kind_names": [
+    "镜面石材",
+    "玻璃栏杆",
+    "钢桁架",
+    "蓝光带",
+    "绿化植被"
+   ],
+   "textures": 21,
+   "balls": 5,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E021-海湾观景台/E021-材质包.zip",
+     "bytes": 2644764,
+     "entries": 27,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E021-海湾观景台/材质包/E021-镜面石材-材质包.zip",
+     "bytes": 1090550,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E021-海湾观景台/材质包/E021-玻璃栏杆-材质包.zip",
+     "bytes": 102626,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E021-海湾观景台/材质包/E021-钢桁架-材质包.zip",
+     "bytes": 151270,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E021-海湾观景台/材质包/E021-蓝光带-材质包.zip",
+     "bytes": 368927,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E021-海湾观景台/材质包/E021-绿化植被-材质包.zip",
+     "bytes": 930325,
+     "entries": 5,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E021-海湾观景台/查看版.html",
+   "viewers": [
+    "查看版.html",
+    "E021-海湾观景台-查看版.html"
+   ],
+   "bytes": 55218305,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1048695868297682/bhhv7ucml31em66wn4ck6quf/E021-_____-___.html",
+     "src": "P0-总索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E022",
+   "name": "滨海住宅群",
+   "zone": "D03 环海新区",
+   "cat": "建筑",
+   "pri": "P2",
+   "size_hint": "高30-90m",
+   "mat_hint": "白银+玻璃",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E022-滨海住宅群",
+   "imgs": 109,
+   "main": 43,
+   "sub": 45,
+   "mat_imgs": 21,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "白银金属",
+    "蓝玻璃幕墙",
+    "阳台木色与绿化",
+    "蓝发光边带"
+   ],
+   "textures": 17,
+   "balls": 4,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E022-滨海住宅群/E022-材质包.zip",
+     "bytes": 377475,
+     "entries": 23,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E022-滨海住宅群/E022-滨海住宅群-查看版.html",
+   "viewers": [
+    "E022-滨海住宅群-查看版.html"
+   ],
+   "bytes": 13466145,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1617256190421899/um5t2b5mr2n0fbzel3qs5kjm/E022-_____-___.html",
+     "src": "批次N-E016-E017-E018-E022索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E023",
+   "name": "环海步道",
+   "zone": "D03 环海新区",
+   "cat": "交通",
+   "pri": "P2",
+   "size_hint": "宽6m",
+   "mat_hint": "石材+蓝光边",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E023-环海步道",
+   "imgs": 110,
+   "main": 48,
+   "sub": 36,
+   "mat_imgs": 26,
+   "mat_kinds": 5,
+   "mat_kind_names": [
+    "分材质/深色抛光石材",
+    "分材质/蓝光边带",
+    "分材质/玻璃栏杆",
+    "分材质/银色金属",
+    "分材质/植被绿"
+   ],
+   "textures": 21,
+   "balls": 5,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E023-环海步道/E023-材质贴图包.zip",
+     "bytes": 5341784,
+     "entries": 27,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E023-环海步道/材质包/下载/E023-深色抛光石材.zip",
+     "bytes": 2116415,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E023-环海步道/材质包/下载/E023-蓝光边带.zip",
+     "bytes": 633007,
+     "entries": 7,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E023-环海步道/材质包/下载/E023-玻璃栏杆.zip",
+     "bytes": 713998,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E023-环海步道/材质包/下载/E023-银色金属.zip",
+     "bytes": 731129,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E023-环海步道/材质包/下载/E023-植被绿.zip",
+     "bytes": 1149207,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E023-环海步道/查看版.html",
+   "viewers": [
+    "查看版.html",
+    "E023-环海步道-查看版.html"
+   ],
+   "bytes": 89717525,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1492580399006742/pfbe3hqd3tvuumhpgq438eap/E023-____-___.html",
+     "src": "批次O-E023-E024-E025-E027索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E024",
+   "name": "海面浮岛平台",
+   "zone": "D03 环海新区",
+   "cat": "建筑",
+   "pri": "P2",
+   "size_hint": "Ø40-80m",
+   "mat_hint": "金属+植被",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E024-海面浮岛平台",
+   "imgs": 110,
+   "main": 48,
+   "sub": 36,
+   "mat_imgs": 26,
+   "mat_kinds": 5,
+   "mat_kind_names": [
+    "分材质/深灰甲板金属",
+    "分材质/蓝光环",
+    "分材质/玻璃护栏",
+    "分材质/植被绿",
+    "分材质/木纹座椅"
+   ],
+   "textures": 21,
+   "balls": 5,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E024-海面浮岛平台/E024-材质贴图包.zip",
+     "bytes": 4990936,
+     "entries": 27,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E024-海面浮岛平台/材质包/下载/E024-深灰甲板金属.zip",
+     "bytes": 694670,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E024-海面浮岛平台/材质包/下载/E024-蓝光环.zip",
+     "bytes": 635474,
+     "entries": 7,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E024-海面浮岛平台/材质包/下载/E024-玻璃护栏.zip",
+     "bytes": 708520,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E024-海面浮岛平台/材质包/下载/E024-植被绿.zip",
+     "bytes": 1149209,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E024-海面浮岛平台/材质包/下载/E024-木纹座椅.zip",
+     "bytes": 1805043,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E024-海面浮岛平台/查看版.html",
+   "viewers": [
+    "查看版.html",
+    "E024-海面浮岛平台-查看版.html"
+   ],
+   "bytes": 88880790,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/3176749529322674/m88o7t45i6oc2yaz7wamkkya/E024-______-___.html",
+     "src": "批次O-E023-E024-E025-E027索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E025",
+   "name": "观景穹顶亭",
+   "zone": "D03 环海新区",
+   "cat": "建筑",
+   "pri": "P2",
+   "size_hint": "Ø18m",
+   "mat_hint": "玻璃穹顶",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E025-观景穹顶亭",
+   "imgs": 110,
+   "main": 48,
+   "sub": 36,
+   "mat_imgs": 26,
+   "mat_kinds": 5,
+   "mat_kind_names": [
+    "分材质/玻璃穹顶",
+    "分材质/银白骨架金属",
+    "分材质/蓝光环",
+    "分材质/深色石材基座",
+    "分材质/植被绿"
+   ],
+   "textures": 21,
+   "balls": 5,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E025-观景穹顶亭/E025-材质贴图包.zip",
+     "bytes": 5263405,
+     "entries": 27,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E025-观景穹顶亭/材质包/下载/E025-玻璃穹顶.zip",
+     "bytes": 698482,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E025-观景穹顶亭/材质包/下载/E025-银白骨架金属.zip",
+     "bytes": 733365,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E025-观景穹顶亭/材质包/下载/E025-蓝光环.zip",
+     "bytes": 635471,
+     "entries": 7,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E025-观景穹顶亭/材质包/下载/E025-深色石材基座.zip",
+     "bytes": 2048849,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E025-观景穹顶亭/材质包/下载/E025-植被绿.zip",
+     "bytes": 1149206,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E025-观景穹顶亭/查看版.html",
+   "viewers": [
+    "查看版.html",
+    "E025-观景穹顶亭-查看版.html"
+   ],
+   "bytes": 96983077,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1724259562764551/qg9gtue4yhg8pzymp1luxx3x/E025-_____-___.html",
+     "src": "批次O-E023-E024-E025-E027索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E026",
+   "name": "海湾水体与发光潮汐",
+   "zone": "D03 环海新区",
+   "cat": "地形水系",
+   "pri": "P1",
+   "size_hint": "海湾面",
+   "mat_hint": "水+蓝荧光",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E026-海湾水体与发光潮汐",
+   "imgs": 128,
+   "main": 48,
+   "sub": 54,
+   "mat_imgs": 26,
+   "mat_kinds": 5,
+   "mat_kind_names": [
+    "分材质/深水水体",
+    "分材质/浅滩沙地",
+    "分材质/发光潮汐",
+    "分材质/礁石",
+    "分材质/泡沫白"
+   ],
+   "textures": 21,
+   "balls": 5,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E026-海湾水体与发光潮汐/E026-材质贴图包.zip",
+     "bytes": 5920629,
+     "entries": 27,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E026-海湾水体与发光潮汐/材质包/下载/E026-深水水体.zip",
+     "bytes": 960997,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E026-海湾水体与发光潮汐/材质包/下载/E026-浅滩沙地.zip",
+     "bytes": 842896,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E026-海湾水体与发光潮汐/材质包/下载/E026-发光潮汐.zip",
+     "bytes": 1078956,
+     "entries": 7,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E026-海湾水体与发光潮汐/材质包/下载/E026-礁石.zip",
+     "bytes": 1886271,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E026-海湾水体与发光潮汐/材质包/下载/E026-泡沫白.zip",
+     "bytes": 1153421,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E026-海湾水体与发光潮汐/查看版.html",
+   "viewers": [
+    "查看版.html",
+    "E026-海湾水体与发光潮汐-查看版.html"
+   ],
+   "bytes": 113948584,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/2520715175004467/aynfzugevx4moelibx4yf8hq/E026-_________-___.html",
+     "src": "批次I-E019-E020-E026-E028索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E027",
+   "name": "滨海绿化坡地",
+   "zone": "D03 环海新区",
+   "cat": "植被",
+   "pri": "P2",
+   "size_hint": "坡地",
+   "mat_hint": "植被+岩石",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E027-滨海绿化坡地",
+   "imgs": 110,
+   "main": 48,
+   "sub": 36,
+   "mat_imgs": 26,
+   "mat_kinds": 5,
+   "mat_kind_names": [
+    "分材质/草坡植被",
+    "分材质/岩石",
+    "分材质/深色挡墙石材",
+    "分材质/蓝光边带",
+    "分材质/溪沟水体"
+   ],
+   "textures": 21,
+   "balls": 5,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E027-滨海绿化坡地/E027-材质贴图包.zip",
+     "bytes": 6529291,
+     "entries": 27,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E027-滨海绿化坡地/材质包/下载/E027-草坡植被.zip",
+     "bytes": 1144216,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E027-滨海绿化坡地/材质包/下载/E027-岩石.zip",
+     "bytes": 1790182,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E027-滨海绿化坡地/材质包/下载/E027-深色挡墙石材.zip",
+     "bytes": 2032667,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E027-滨海绿化坡地/材质包/下载/E027-蓝光边带.zip",
+     "bytes": 633001,
+     "entries": 7,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E027-滨海绿化坡地/材质包/下载/E027-溪沟水体.zip",
+     "bytes": 931173,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E027-滨海绿化坡地/查看版.html",
+   "viewers": [
+    "查看版.html",
+    "E027-滨海绿化坡地-查看版.html"
+   ],
+   "bytes": 118950457,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1936695510839354/i8n1ayasnetyxg6uc8aztkrx/E027-______-___.html",
+     "src": "批次O-E023-E024-E025-E027索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E028",
+   "name": "生态穹顶主体",
+   "zone": "D04 生态穹顶",
+   "cat": "建筑",
+   "pri": "P1",
+   "size_hint": "Ø160m 高55m",
+   "mat_hint": "玻璃+金属骨架",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E028-生态穹顶主体",
+   "imgs": 128,
+   "main": 48,
+   "sub": 54,
+   "mat_imgs": 26,
+   "mat_kinds": 5,
+   "mat_kind_names": [
+    "分材质/玻璃幕面",
+    "分材质/银白骨架金属",
+    "分材质/蓝光带",
+    "分材质/石材基座",
+    "分材质/植被绿"
+   ],
+   "textures": 21,
+   "balls": 5,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E028-生态穹顶主体/E028-材质贴图包.zip",
+     "bytes": 4787739,
+     "entries": 27,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E028-生态穹顶主体/材质包/下载/E028-玻璃幕面.zip",
+     "bytes": 707562,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E028-生态穹顶主体/材质包/下载/E028-银白骨架金属.zip",
+     "bytes": 742957,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E028-生态穹顶主体/材质包/下载/E028-蓝光带.zip",
+     "bytes": 643861,
+     "entries": 7,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E028-生态穹顶主体/材质包/下载/E028-石材基座.zip",
+     "bytes": 1530113,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E028-生态穹顶主体/材质包/下载/E028-植被绿.zip",
+     "bytes": 1165210,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E028-生态穹顶主体/查看版.html",
+   "viewers": [
+    "查看版.html",
+    "E028-生态穹顶主体-查看版.html"
+   ],
+   "bytes": 94669032,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/2658787497966592/96rjs0f02y37v3wsjcl0ml27/E028-______-___.html",
+     "src": "批次I-E019-E020-E026-E028索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E029",
+   "name": "穹顶内瀑布与溪流",
+   "zone": "D04 生态穹顶",
+   "cat": "地形水系",
+   "pri": "P1",
+   "size_hint": "落差18m",
+   "mat_hint": "水+岩石+苔藓",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E029-穹顶内瀑布与溪流",
+   "imgs": 112,
+   "main": 46,
+   "sub": 45,
+   "mat_imgs": 21,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "分材质/清澈水体",
+    "分材质/苔藓岩石",
+    "分材质/热带植被",
+    "分材质/汀步石材"
+   ],
+   "textures": 17,
+   "balls": 4,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E029-穹顶内瀑布与溪流/E029-材质贴图包.zip",
+     "bytes": 4832360,
+     "entries": 22,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E029-穹顶内瀑布与溪流/材质包/下载/E029-清澈水体.zip",
+     "bytes": 995281,
+     "entries": 7,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E029-穹顶内瀑布与溪流/材质包/下载/E029-苔藓岩石.zip",
+     "bytes": 884825,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E029-穹顶内瀑布与溪流/材质包/下载/E029-热带植被.zip",
+     "bytes": 1151048,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E029-穹顶内瀑布与溪流/材质包/下载/E029-汀步石材.zip",
+     "bytes": 1802796,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E029-穹顶内瀑布与溪流/E029-穹顶内瀑布与溪流-查看版.html",
+   "viewers": [
+    "E029-穹顶内瀑布与溪流-查看版.html"
+   ],
+   "bytes": 84017733,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1753272953093953/bcle85oeqps8umftdtecoh7r/E029-________-___.html",
+     "src": "批次J-E029-E030-E036-E037索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E030",
+   "name": "科研全息植物台",
+   "zone": "D04 生态穹顶",
+   "cat": "道具",
+   "pri": "P1",
+   "size_hint": "Ø3m",
+   "mat_hint": "金属+全息",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E030-科研全息植物台",
+   "imgs": 80,
+   "main": 28,
+   "sub": 36,
+   "mat_imgs": 16,
+   "mat_kinds": 3,
+   "mat_kind_names": [
+    "分材质/深色金属",
+    "分材质/蓝全息发光",
+    "分材质/面板玻璃"
+   ],
+   "textures": 13,
+   "balls": 3,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E030-科研全息植物台/E030-材质贴图包.zip",
+     "bytes": 1897832,
+     "entries": 17,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E030-科研全息植物台/材质包/下载/E030-深色金属.zip",
+     "bytes": 632930,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E030-科研全息植物台/材质包/下载/E030-蓝全息发光.zip",
+     "bytes": 602746,
+     "entries": 7,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E030-科研全息植物台/材质包/下载/E030-面板玻璃.zip",
+     "bytes": 663148,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E030-科研全息植物台/E030-科研全息植物台-查看版.html",
+   "viewers": [
+    "E030-科研全息植物台-查看版.html"
+   ],
+   "bytes": 34083572,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/2473879740036835/n6e8ndcmgqvgsum4rczkcqwq/E030-_______-___.html",
+     "src": "批次J-E029-E030-E036-E037索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E031",
+   "name": "环形观景走廊",
+   "zone": "D04 生态穹顶",
+   "cat": "建筑",
+   "pri": "P2",
+   "size_hint": "环Ø140m 宽5m",
+   "mat_hint": "金属+玻璃",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E031-环形观景走廊",
+   "imgs": 102,
+   "main": 45,
+   "sub": 36,
+   "mat_imgs": 21,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "深色石材甲板",
+    "银金属栏框",
+    "护栏玻璃",
+    "暖白导光带"
+   ],
+   "textures": 17,
+   "balls": 4,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E031-环形观景走廊/E031-材质包.zip",
+     "bytes": 1254116,
+     "entries": 23,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E031-环形观景走廊/E031-环形观景走廊-查看版.html",
+   "viewers": [
+    "E031-环形观景走廊-查看版.html"
+   ],
+   "bytes": 19587144,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1647908966553800/b97nqziprhyeiuenq6cnhem7/E031-______-___.html",
+     "src": "批次P-E031-E034索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E032",
+   "name": "热带植被组",
+   "zone": "D04 生态穹顶",
+   "cat": "植被",
+   "pri": "P2",
+   "size_hint": "组团",
+   "mat_hint": "植被",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E032-热带植被组",
+   "imgs": 102,
+   "main": 45,
+   "sub": 36,
+   "mat_imgs": 21,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "热带大叶",
+    "蕨类灌木叶",
+    "湿土苔藓",
+    "蓝白小花发光点"
+   ],
+   "textures": 17,
+   "balls": 4,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E032-热带植被组/E032-材质包.zip",
+     "bytes": 5255574,
+     "entries": 23,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E032-热带植被组/E032-热带植被组-查看版.html",
+   "viewers": [
+    "E032-热带植被组-查看版.html"
+   ],
+   "bytes": 32994742,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1129717023224315/4xvd1yi5nhbuh3e3z0xrypzo/E032-_____-___.html",
+     "src": "批次P-E031-E034索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E033",
+   "name": "发光植物与水晶花",
+   "zone": "D04 生态穹顶",
+   "cat": "道具",
+   "pri": "P2",
+   "size_hint": "高0.6m",
+   "mat_hint": "发光晶体+植被",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E033-发光植物与水晶花",
+   "imgs": 103,
+   "main": 45,
+   "sub": 36,
+   "mat_imgs": 22,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "蓝水晶花瓣",
+    "发光绿叶",
+    "苔藓湿石",
+    "深色种植盘"
+   ],
+   "textures": 18,
+   "balls": 4,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E033-发光植物与水晶花/E033-材质包.zip",
+     "bytes": 5557216,
+     "entries": 24,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E033-发光植物与水晶花/E033-发光植物与水晶花-查看版.html",
+   "viewers": [
+    "E033-发光植物与水晶花-查看版.html"
+   ],
+   "bytes": 30413141,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/2321386305093169/i1djt2llw84pdfuuposeddfa/E033-________-___.html",
+     "src": "批次P-E031-E034索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E034",
+   "name": "穹顶骨架肋条",
+   "zone": "D04 生态穹顶",
+   "cat": "建筑",
+   "pri": "P2",
+   "size_hint": "肋宽0.8m",
+   "mat_hint": "金属",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E034-穹顶骨架肋条",
+   "imgs": 102,
+   "main": 45,
+   "sub": 36,
+   "mat_imgs": 21,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "银白骨架金属",
+    "肋槽蓝光带",
+    "节点深灰钢",
+    "玻璃幕面"
+   ],
+   "textures": 17,
+   "balls": 4,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E034-穹顶骨架肋条/E034-材质包.zip",
+     "bytes": 849972,
+     "entries": 23,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E034-穹顶骨架肋条/E034-穹顶骨架肋条-查看版.html",
+   "viewers": [
+    "E034-穹顶骨架肋条-查看版.html"
+   ],
+   "bytes": 18920588,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1716308276837656/ksixnaisqheo957dpyfnyozs/E034-______-___.html",
+     "src": "批次P-E031-E034索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E035",
+   "name": "生态池塘与睡莲",
+   "zone": "D04 生态穹顶",
+   "cat": "地形水系",
+   "pri": "P2",
+   "size_hint": "Ø25m",
+   "mat_hint": "水+植被",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E035-生态池塘与睡莲",
+   "imgs": 91,
+   "main": 47,
+   "sub": 27,
+   "mat_imgs": 17,
+   "mat_kinds": 3,
+   "mat_kind_names": [
+    "池水蓝绿",
+    "睡莲叶绿",
+    "池沿浅石与青光带"
+   ],
+   "textures": 14,
+   "balls": 3,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E035-生态池塘与睡莲/E035-材质包.zip",
+     "bytes": 4752749,
+     "entries": 18,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E035-生态池塘与睡莲/E035-生态池塘与睡莲-查看版.html",
+   "viewers": [
+    "E035-生态池塘与睡莲-查看版.html"
+   ],
+   "bytes": 30878401,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/29395775623398907/j4czzn3bgkede9obt6b4b5a3/E035-_______-___.html",
+     "src": "批次Q-查看版链接.json"
+    }
+   ]
+  },
+  {
+   "code": "E036",
+   "name": "瀑布群主瀑",
+   "zone": "D05 瀑布峡谷",
+   "cat": "地形水系",
+   "pri": "P1",
+   "size_hint": "落差220m 宽60m",
+   "mat_hint": "水+雾气",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E036-瀑布群主瀑",
+   "imgs": 112,
+   "main": 46,
+   "sub": 45,
+   "mat_imgs": 21,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "分材质/瀑布水帘泡沫",
+    "分材质/湿润崖岩",
+    "分材质/峡谷森林植被",
+    "分材质/峡谷河流水体"
+   ],
+   "textures": 17,
+   "balls": 4,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E036-瀑布群主瀑/E036-材质贴图包.zip",
+     "bytes": 3911438,
+     "entries": 22,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E036-瀑布群主瀑/材质包/下载/E036-瀑布水帘泡沫.zip",
+     "bytes": 830047,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E036-瀑布群主瀑/材质包/下载/E036-湿润崖岩.zip",
+     "bytes": 874939,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E036-瀑布群主瀑/材质包/下载/E036-峡谷森林植被.zip",
+     "bytes": 1213411,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E036-瀑布群主瀑/材质包/下载/E036-峡谷河流水体.zip",
+     "bytes": 994628,
+     "entries": 7,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E036-瀑布群主瀑/E036-瀑布群主瀑-查看版.html",
+   "viewers": [
+    "E036-瀑布群主瀑-查看版.html"
+   ],
+   "bytes": 77304106,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/2738518499884442/qg6vbstjt5b5t7stl1th5d0i/E036-_____-___.html",
+     "src": "批次J-E029-E030-E036-E037索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E037",
+   "name": "峡谷崖壁",
+   "zone": "D05 瀑布峡谷",
+   "cat": "地形水系",
+   "pri": "P1",
+   "size_hint": "高200m",
+   "mat_hint": "岩石+植被",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E037-峡谷崖壁",
+   "imgs": 111,
+   "main": 46,
+   "sub": 45,
+   "mat_imgs": 20,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "分材质/层理岩石",
+    "分材质/崖面苔藓植被",
+    "分材质/碎石坡岩块",
+    "分材质/渗水湿岩"
+   ],
+   "textures": 16,
+   "balls": 4,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E037-峡谷崖壁/E037-材质贴图包.zip",
+     "bytes": 4791655,
+     "entries": 21,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E037-峡谷崖壁/材质包/下载/E037-层理岩石.zip",
+     "bytes": 946062,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E037-峡谷崖壁/材质包/下载/E037-崖面苔藓植被.zip",
+     "bytes": 1176547,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E037-峡谷崖壁/材质包/下载/E037-碎石坡岩块.zip",
+     "bytes": 1826371,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E037-峡谷崖壁/材质包/下载/E037-渗水湿岩.zip",
+     "bytes": 844228,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E037-峡谷崖壁/E037-峡谷崖壁-查看版.html",
+   "viewers": [
+    "E037-峡谷崖壁-查看版.html"
+   ],
+   "bytes": 79087479,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/4930410710614922/t1bg89lejfiqgkbka01crxfy/E037-____-___.html",
+     "src": "批次J-E029-E030-E036-E037索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E038",
+   "name": "瀑布观景平台",
+   "zone": "D05 瀑布峡谷",
+   "cat": "建筑",
+   "pri": "P1",
+   "size_hint": "30×12m",
+   "mat_hint": "石材+金属栏杆",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E038-瀑布观景平台",
+   "imgs": 111,
+   "main": 45,
+   "sub": 45,
+   "mat_imgs": 21,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "分材质/深灰石材",
+    "分材质/银灰金属",
+    "分材质/观景玻璃",
+    "分材质/蓝发光灯带"
+   ],
+   "textures": 17,
+   "balls": 4,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E038-瀑布观景平台/E038-材质贴图包.zip",
+     "bytes": 3929036,
+     "entries": 22,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E038-瀑布观景平台/材质包/下载/E038-深灰石材.zip",
+     "bytes": 1955948,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E038-瀑布观景平台/材质包/下载/E038-银灰金属.zip",
+     "bytes": 697117,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E038-瀑布观景平台/材质包/下载/E038-观景玻璃.zip",
+     "bytes": 677140,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E038-瀑布观景平台/材质包/下载/E038-蓝发光灯带.zip",
+     "bytes": 600199,
+     "entries": 7,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E038-瀑布观景平台/E038-瀑布观景平台-查看版.html",
+   "viewers": [
+    "E038-瀑布观景平台-查看版.html"
+   ],
+   "bytes": 45220720,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/2006170970357916/y6ner9ppus3tu4qj7qg7hbw8/E038-______-___.html",
+     "src": "批次K-E038-E039-E040-E060索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E039",
+   "name": "峡谷河流",
+   "zone": "D05 瀑布峡谷",
+   "cat": "地形水系",
+   "pri": "P1",
+   "size_hint": "宽25m",
+   "mat_hint": "蓝绿水体",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E039-峡谷河流",
+   "imgs": 111,
+   "main": 45,
+   "sub": 45,
+   "mat_imgs": 21,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "分材质/蓝绿水体",
+    "分材质/泡沫白水",
+    "分材质/湿岩石",
+    "分材质/蓝荧光藻带"
+   ],
+   "textures": 17,
+   "balls": 4,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E039-峡谷河流/E039-材质贴图包.zip",
+     "bytes": 5116938,
+     "entries": 22,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E039-峡谷河流/材质包/下载/E039-蓝绿水体.zip",
+     "bytes": 941026,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E039-峡谷河流/材质包/下载/E039-泡沫白水.zip",
+     "bytes": 1690367,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E039-峡谷河流/材质包/下载/E039-湿岩石.zip",
+     "bytes": 1886538,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E039-峡谷河流/材质包/下载/E039-蓝荧光藻带.zip",
+     "bytes": 600360,
+     "entries": 7,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E039-峡谷河流/E039-峡谷河流-查看版.html",
+   "viewers": [
+    "E039-峡谷河流-查看版.html"
+   ],
+   "bytes": 53898475,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1510804217669312/l7lbyac2bdlmhupbs3h7juer/E039-____-___.html",
+     "src": "批次K-E038-E039-E040-E060索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E040",
+   "name": "跨峡磁轨高架",
+   "zone": "D05 瀑布峡谷",
+   "cat": "交通",
+   "pri": "P1",
+   "size_hint": "长700m 高60m",
+   "mat_hint": "金属+蓝光带",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E040-跨峡磁轨高架",
+   "imgs": 111,
+   "main": 45,
+   "sub": 45,
+   "mat_imgs": 21,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "分材质/银白金属",
+    "分材质/混凝土",
+    "分材质/深灰轨道",
+    "分材质/蓝发光带"
+   ],
+   "textures": 17,
+   "balls": 4,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E040-跨峡磁轨高架/E040-材质贴图包.zip",
+     "bytes": 3191656,
+     "entries": 22,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E040-跨峡磁轨高架/材质包/下载/E040-银白金属.zip",
+     "bytes": 695338,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E040-跨峡磁轨高架/材质包/下载/E040-混凝土.zip",
+     "bytes": 1251205,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E040-跨峡磁轨高架/材质包/下载/E040-深灰轨道.zip",
+     "bytes": 646454,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E040-跨峡磁轨高架/材质包/下载/E040-蓝发光带.zip",
+     "bytes": 600039,
+     "entries": 7,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E040-跨峡磁轨高架/E040-跨峡磁轨高架-查看版.html",
+   "viewers": [
+    "E040-跨峡磁轨高架-查看版.html"
+   ],
+   "bytes": 42099296,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1186201804398025/ljl75xkek1u2p8kd99zbrd92/E040-______-___.html",
+     "src": "批次K-E038-E039-E040-E060索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E041",
+   "name": "山地森林",
+   "zone": "D05 瀑布峡谷",
+   "cat": "植被",
+   "pri": "P2",
+   "size_hint": "山坡面",
+   "mat_hint": "针叶/阔叶植被",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E041-山地森林",
+   "imgs": 90,
+   "main": 47,
+   "sub": 27,
+   "mat_imgs": 16,
+   "mat_kinds": 3,
+   "mat_kind_names": [
+    "针叶深绿",
+    "阔叶鲜绿与树皮",
+    "苔藓岩石与青光植物"
+   ],
+   "textures": 13,
+   "balls": 3,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E041-山地森林/E041-材质包.zip",
+     "bytes": 4263008,
+     "entries": 17,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E041-山地森林/E041-山地森林-查看版.html",
+   "viewers": [
+    "E041-山地森林-查看版.html"
+   ],
+   "bytes": 30513163,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/2227153004541473/sa8vgdim4z1h9k2aklhkhm8i/E041-____-___.html",
+     "src": "批次Q-查看版链接.json"
+    }
+   ]
+  },
+  {
+   "code": "E042",
+   "name": "云雾层",
+   "zone": "D05 瀑布峡谷",
+   "cat": "地形水系",
+   "pri": "P2",
+   "size_hint": "峡谷上空",
+   "mat_hint": "体积雾",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E042-云雾层",
+   "imgs": 90,
+   "main": 47,
+   "sub": 27,
+   "mat_imgs": 16,
+   "mat_kinds": 3,
+   "mat_kind_names": [
+    "雾海白",
+    "雾影青灰",
+    "青光雾芯"
+   ],
+   "textures": 13,
+   "balls": 3,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E042-云雾层/E042-材质包.zip",
+     "bytes": 2163957,
+     "entries": 17,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E042-云雾层/E042-云雾层-查看版.html",
+   "viewers": [
+    "E042-云雾层-查看版.html"
+   ],
+   "bytes": 21090469,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1718261289679744/uf7hnqddsotc8t0z8x517dur/E042-___-___.html",
+     "src": "批次Q-查看版链接.json"
+    }
+   ]
+  },
+  {
+   "code": "E043",
+   "name": "探索步道与索桥",
+   "zone": "D05 瀑布峡谷",
+   "cat": "交通",
+   "pri": "P2",
+   "size_hint": "宽2.5m",
+   "mat_hint": "木石+金属",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E043-探索步道与索桥",
+   "imgs": 90,
+   "main": 47,
+   "sub": 27,
+   "mat_imgs": 16,
+   "mat_kinds": 3,
+   "mat_kind_names": [
+    "步道浅石",
+    "桥面木板与钢索",
+    "锚碇石塔与青光"
+   ],
+   "textures": 13,
+   "balls": 3,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E043-探索步道与索桥/E043-材质包.zip",
+     "bytes": 3643817,
+     "entries": 17,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E043-探索步道与索桥/E043-探索步道与索桥-查看版.html",
+   "viewers": [
+    "E043-探索步道与索桥-查看版.html"
+   ],
+   "bytes": 26577648,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1867098327747054/ms5s4hdl689olnbziunc42lv/E043-_______-___.html",
+     "src": "批次Q-查看版链接.json"
+    }
+   ]
+  },
+  {
+   "code": "E044",
+   "name": "临崖聚落建筑群",
+   "zone": "D06 临崖聚落",
+   "cat": "建筑",
+   "pri": "P2",
+   "size_hint": "高8-25m",
+   "mat_hint": "石材+金属屋顶",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E044-临崖聚落建筑群",
+   "imgs": 104,
+   "main": 47,
+   "sub": 36,
+   "mat_imgs": 21,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "暖灰石材墙",
+    "深灰金属屋顶",
+    "玻璃窗面",
+    "蓝发光光带"
+   ],
+   "textures": 17,
+   "balls": 4,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E044-临崖聚落建筑群/E044-材质包.zip",
+     "bytes": 1606012,
+     "entries": 22,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E044-临崖聚落建筑群/E044-临崖聚落建筑群-查看版.html",
+   "viewers": [
+    "E044-临崖聚落建筑群-查看版.html"
+   ],
+   "bytes": 16488051,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1870288594303535/tei6926gohjhfxlziw246rml/E044-_______-___.html",
+     "src": "批次R-查看版链接.json"
+    }
+   ]
+  },
+  {
+   "code": "E045",
+   "name": "前哨补给站",
+   "zone": "D06 临崖聚落",
+   "cat": "建筑",
+   "pri": "P2",
+   "size_hint": "24×16m",
+   "mat_hint": "金属+光带",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E045-前哨补给站",
+   "imgs": 104,
+   "main": 47,
+   "sub": 36,
+   "mat_imgs": 21,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "白银金属壳",
+    "深灰结构钢",
+    "货箱与储罐涂装",
+    "蓝发光光带"
+   ],
+   "textures": 17,
+   "balls": 4,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E045-前哨补给站/E045-材质包.zip",
+     "bytes": 833036,
+     "entries": 22,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E045-前哨补给站/E045-前哨补给站-查看版.html",
+   "viewers": [
+    "E045-前哨补给站-查看版.html"
+   ],
+   "bytes": 13767987,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1927934761547663/h8iglxnmr2sbphgvij5vqocx/E045-_____-___.html",
+     "src": "批次R-查看版链接.json"
+    }
+   ]
+  },
+  {
+   "code": "E046",
+   "name": "崖边升降梯",
+   "zone": "D06 临崖聚落",
+   "cat": "交通",
+   "pri": "P2",
+   "size_hint": "高80m",
+   "mat_hint": "金属+玻璃舱",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E046-崖边升降梯",
+   "imgs": 79,
+   "main": 36,
+   "sub": 27,
+   "mat_imgs": 16,
+   "mat_kinds": 3,
+   "mat_kind_names": [
+    "白银金属桁架",
+    "舱体玻璃",
+    "蓝发光导轨光带"
+   ],
+   "textures": 13,
+   "balls": 3,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E046-崖边升降梯/E046-材质包.zip",
+     "bytes": 472724,
+     "entries": 17,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E046-崖边升降梯/E046-崖边升降梯-查看版.html",
+   "viewers": [
+    "E046-崖边升降梯-查看版.html"
+   ],
+   "bytes": 10819387,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/2096579027670831/y0mox78y0wyo6wnp1wsis763/E046-_____-___.html",
+     "src": "批次R-查看版链接.json"
+    }
+   ]
+  },
+  {
+   "code": "E047",
+   "name": "聚落广场与市集摊位",
+   "zone": "D06 临崖聚落",
+   "cat": "道具",
+   "pri": "P2",
+   "size_hint": "广场Ø30m",
+   "mat_hint": "石材+织物棚",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E047-聚落广场与市集摊位",
+   "imgs": 79,
+   "main": 36,
+   "sub": 27,
+   "mat_imgs": 16,
+   "mat_kinds": 3,
+   "mat_kind_names": [
+    "广场石材铺装",
+    "摊位织物棚",
+    "水晶柱与蓝光环"
+   ],
+   "textures": 13,
+   "balls": 3,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E047-聚落广场与市集摊位/E047-材质包.zip",
+     "bytes": 1552317,
+     "entries": 17,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E047-聚落广场与市集摊位/E047-聚落广场与市集摊位-查看版.html",
+   "viewers": [
+    "E047-聚落广场与市集摊位-查看版.html"
+   ],
+   "bytes": 14331778,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1720679356074529/mbe4glgwe7d5eg7fbslk12it/E047-_________-___.html",
+     "src": "批次R-查看版链接.json"
+    }
+   ]
+  },
+  {
+   "code": "E048",
+   "name": "山道与石阶",
+   "zone": "D06 临崖聚落",
+   "cat": "交通",
+   "pri": "P2",
+   "size_hint": "宽3m",
+   "mat_hint": "石材",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E048-山道与石阶",
+   "imgs": 104,
+   "main": 47,
+   "sub": 36,
+   "mat_imgs": 21,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "山道石板",
+    "石砌挡墙",
+    "银色扶手金属",
+    "蓝发光扶手光带与导向灯"
+   ],
+   "textures": 17,
+   "balls": 4,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E048-山道与石阶/E048-材质包.zip",
+     "bytes": 2615444,
+     "entries": 22,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E048-山道与石阶/E048-山道与石阶-查看版.html",
+   "viewers": [
+    "E048-山道与石阶-查看版.html"
+   ],
+   "bytes": 22930061,
+   "online": []
+  },
+  {
+   "code": "E049",
+   "name": "瞭望塔",
+   "zone": "D06 临崖聚落",
+   "cat": "建筑",
+   "pri": "P2",
+   "size_hint": "高28m",
+   "mat_hint": "金属+玻璃",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E049-瞭望塔",
+   "imgs": 104,
+   "main": 47,
+   "sub": 36,
+   "mat_imgs": 21,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "银色桁架金属",
+    "瞭望舱蓝玻璃",
+    "深灰甲板与楼梯",
+    "蓝信标与舱内光带"
+   ],
+   "textures": 17,
+   "balls": 4,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E049-瞭望塔/E049-材质包.zip",
+     "bytes": 834969,
+     "entries": 22,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E049-瞭望塔/E049-瞭望塔-查看版.html",
+   "viewers": [
+    "E049-瞭望塔-查看版.html"
+   ],
+   "bytes": 14471667,
+   "online": []
+  },
+  {
+   "code": "E050",
+   "name": "雪山主峰",
+   "zone": "D07 雪山禁区",
+   "cat": "地形水系",
+   "pri": "P2",
+   "size_hint": "高900m",
+   "mat_hint": "雪+岩石",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E050-雪山主峰",
+   "imgs": 103,
+   "main": 47,
+   "sub": 36,
+   "mat_imgs": 20,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "深灰山岩",
+    "雪原积雪",
+    "冰川蓝冰",
+    "针叶林植被"
+   ],
+   "textures": 16,
+   "balls": 4,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E050-雪山主峰/E050-材质包.zip",
+     "bytes": 2651718,
+     "entries": 21,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E050-雪山主峰/E050-雪山主峰-查看版.html",
+   "viewers": [
+    "E050-雪山主峰-查看版.html"
+   ],
+   "bytes": 20791139,
+   "online": []
+  },
+  {
+   "code": "E051",
+   "name": "远古遗迹尖塔",
+   "zone": "D07 雪山禁区",
+   "cat": "建筑",
+   "pri": "P2",
+   "size_hint": "高70m",
+   "mat_hint": "石材+蓝发光纹",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E051-远古遗迹尖塔",
+   "imgs": 104,
+   "main": 47,
+   "sub": 36,
+   "mat_imgs": 21,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "远古深灰石材",
+    "风化浅灰石面",
+    "蓝发光纹路",
+    "冰晶与积雪"
+   ],
+   "textures": 17,
+   "balls": 4,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E051-远古遗迹尖塔/E051-材质包.zip",
+     "bytes": 2304052,
+     "entries": 22,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E051-远古遗迹尖塔/E051-远古遗迹尖塔-查看版.html",
+   "viewers": [
+    "E051-远古遗迹尖塔-查看版.html"
+   ],
+   "bytes": 19385137,
+   "online": []
+  },
+  {
+   "code": "E052",
+   "name": "雪原与冰湖",
+   "zone": "D07 雪山禁区",
+   "cat": "地形水系",
+   "pri": "P2",
+   "size_hint": "面状",
+   "mat_hint": "雪+冰",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E052-雪原与冰湖",
+   "imgs": 79,
+   "main": 36,
+   "sub": 27,
+   "mat_imgs": 16,
+   "mat_kinds": 3,
+   "mat_kind_names": [
+    "积雪地表",
+    "冰湖冰面",
+    "冰下蓝裂纹发光"
+   ],
+   "textures": 13,
+   "balls": 3,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E052-雪原与冰湖/E052-材质包.zip",
+     "bytes": 1247450,
+     "entries": 17,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E052-雪原与冰湖/E052-雪原与冰湖-查看版.html",
+   "viewers": [
+    "E052-雪原与冰湖-查看版.html"
+   ],
+   "bytes": 15128885,
+   "online": []
+  },
+  {
+   "code": "E053",
+   "name": "禁区警戒柱阵列",
+   "zone": "D07 雪山禁区",
+   "cat": "道具",
+   "pri": "P2",
+   "size_hint": "高6m",
+   "mat_hint": "金属+红蓝光",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E053-禁区警戒柱阵列",
+   "imgs": 80,
+   "main": 36,
+   "sub": 27,
+   "mat_imgs": 17,
+   "mat_kinds": 3,
+   "mat_kind_names": [
+    "深灰金属柱体",
+    "蓝发光光带",
+    "红警戒顶灯"
+   ],
+   "textures": 14,
+   "balls": 3,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E053-禁区警戒柱阵列/E053-材质包.zip",
+     "bytes": 185038,
+     "entries": 18,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E053-禁区警戒柱阵列/E053-禁区警戒柱阵列-查看版.html",
+   "viewers": [
+    "E053-禁区警戒柱阵列-查看版.html"
+   ],
+   "bytes": 10389681,
+   "online": []
+  },
+  {
+   "code": "E054",
+   "name": "雪山瀑布冰挂",
+   "zone": "D07 雪山禁区",
+   "cat": "地形水系",
+   "pri": "P2",
+   "size_hint": "落差120m",
+   "mat_hint": "冰+水",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E054-雪山瀑布冰挂",
+   "imgs": 79,
+   "main": 36,
+   "sub": 27,
+   "mat_imgs": 16,
+   "mat_kinds": 3,
+   "mat_kind_names": [
+    "冰帘半透冰",
+    "深蓝冰芯发光",
+    "雪覆崖壁岩石"
+   ],
+   "textures": 13,
+   "balls": 3,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E054-雪山瀑布冰挂/E054-材质包.zip",
+     "bytes": 1252252,
+     "entries": 17,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E054-雪山瀑布冰挂/E054-雪山瀑布冰挂-查看版.html",
+   "viewers": [
+    "E054-雪山瀑布冰挂-查看版.html"
+   ],
+   "bytes": 16930429,
+   "online": []
+  },
+  {
+   "code": "E055",
+   "name": "高山针叶林带",
+   "zone": "D07 雪山禁区",
+   "cat": "植被",
+   "pri": "P2",
+   "size_hint": "山腰面",
+   "mat_hint": "针叶植被",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E055-高山针叶林带",
+   "imgs": 79,
+   "main": 36,
+   "sub": 27,
+   "mat_imgs": 16,
+   "mat_kinds": 3,
+   "mat_kind_names": [
+    "针叶深绿",
+    "树干与雪覆枝",
+    "标记石蓝发光"
+   ],
+   "textures": 13,
+   "balls": 3,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E055-高山针叶林带/E055-材质包.zip",
+     "bytes": 1575573,
+     "entries": 17,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E055-高山针叶林带/E055-高山针叶林带-查看版.html",
+   "viewers": [
+    "E055-高山针叶林带-查看版.html"
+   ],
+   "bytes": 18255382,
+   "online": []
+  },
+  {
+   "code": "E056",
+   "name": "环形磁轨主线",
+   "zone": "D08 磁轨塔群",
+   "cat": "交通",
+   "pri": "P0",
+   "size_hint": "环Ø1400m 宽14m",
+   "mat_hint": "金属轨道+蓝光带",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E056-环形磁轨主线",
+   "imgs": 128,
+   "main": 35,
+   "sub": 72,
+   "mat_imgs": 21,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "01-轨道梁银灰金属",
+    "02-导轨面深灰金属",
+    "03-轨侧蓝光带",
+    "04-隔音屏玻璃"
+   ],
+   "textures": 17,
+   "balls": 4,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E056-环形磁轨主线/E056-材质贴图包.zip",
+     "bytes": 4572399,
+     "entries": 22,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E056-环形磁轨主线/查看版.html",
+   "viewers": [
+    "查看版.html"
+   ],
+   "bytes": 76628336,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/2084439688931584/aq4iqnjb0h6d7de593dd2zan/___.html",
+     "src": "P0-总索引.html"
+    },
+    {
+     "url": "https://muse.ai/files/1449536708248814/1490454293266885/edimxukwc6ib3me2cyp219tb/E056-_____.zip",
+     "src": "批次C-zip链接.json"
+    }
+   ]
+  },
+  {
+   "code": "E057",
+   "name": "磁轨列车",
+   "zone": "D08 磁轨塔群",
+   "cat": "载具",
+   "pri": "P0",
+   "size_hint": "长120m 6节",
+   "mat_hint": "白银车体+蓝光带",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E057-磁轨列车",
+   "imgs": 129,
+   "main": 36,
+   "sub": 72,
+   "mat_imgs": 21,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "01-白银车体",
+    "02-深蓝车窗玻璃",
+    "03-车体蓝光带",
+    "04-座椅织物"
+   ],
+   "textures": 17,
+   "balls": 4,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E057-磁轨列车/E057-材质贴图包.zip",
+     "bytes": 4838321,
+     "entries": 22,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E057-磁轨列车/查看版.html",
+   "viewers": [
+    "查看版.html"
+   ],
+   "bytes": 90343626,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1482645910025662/2u0xzigncfxos5a9150v12qw/___.html",
+     "src": "P0-总索引.html"
+    },
+    {
+     "url": "https://muse.ai/files/1449536708248814/2445444379587480/iz0hrj7ezu2zu7fbciwbfhkv/E057-_____.zip",
+     "src": "批次C-zip链接.json"
+    }
+   ]
+  },
+  {
+   "code": "E058",
+   "name": "磁轨站台",
+   "zone": "D08 磁轨塔群",
+   "cat": "建筑",
+   "pri": "P0",
+   "size_hint": "长140m 宽18m",
+   "mat_hint": "金属+玻璃顶棚",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E058-磁轨站台",
+   "imgs": 134,
+   "main": 36,
+   "sub": 72,
+   "mat_imgs": 26,
+   "mat_kinds": 5,
+   "mat_kind_names": [
+    "01-顶棚白银金属",
+    "02-挡风屏蔽玻璃",
+    "03-湿石材地面",
+    "04-绿化植被",
+    "05-站台蓝光带"
+   ],
+   "textures": 21,
+   "balls": 5,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E058-磁轨站台/E058-材质贴图包.zip",
+     "bytes": 6578293,
+     "entries": 27,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E058-磁轨站台/查看版.html",
+   "viewers": [
+    "查看版.html"
+   ],
+   "bytes": 88984693,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1729743991881988/3wo6adtx41a4cncyxgdjeo21/___.html",
+     "src": "P0-总索引.html"
+    },
+    {
+     "url": "https://muse.ai/files/1449536708248814/1717476659901823/sw2mncien4zits1m3fo11zcx/E058-_____.zip",
+     "src": "批次C-zip链接.json"
+    }
+   ]
+  },
+  {
+   "code": "E059",
+   "name": "磁轨班次信息牌",
+   "zone": "D08 磁轨塔群",
+   "cat": "道具",
+   "pri": "P0",
+   "size_hint": "3.2×2.2m",
+   "mat_hint": "全息屏+金属框",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E059-磁轨班次信息牌",
+   "imgs": 88,
+   "main": 35,
+   "sub": 36,
+   "mat_imgs": 17,
+   "mat_kinds": 3,
+   "mat_kind_names": [
+    "01-拉丝银框体底座",
+    "02-全息屏面",
+    "03-边框蓝光带"
+   ],
+   "textures": 14,
+   "balls": 3,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E059-磁轨班次信息牌/E059-材质贴图包.zip",
+     "bytes": 2855607,
+     "entries": 18,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E059-磁轨班次信息牌/查看版.html",
+   "viewers": [
+    "查看版.html"
+   ],
+   "bytes": 37543892,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1851783306077666/6f1bfi3eob8d7fujhozvkyp4/___.html",
+     "src": "P0-总索引.html"
+    },
+    {
+     "url": "https://muse.ai/files/1449536708248814/1635252775040009/65xwv8lkh80m30vqgx56x1ej/E059-_____.zip",
+     "src": "批次C-zip链接.json"
+    }
+   ]
+  },
+  {
+   "code": "E060",
+   "name": "磁轨高架桥墩",
+   "zone": "D08 磁轨塔群",
+   "cat": "交通",
+   "pri": "P1",
+   "size_hint": "高25-60m",
+   "mat_hint": "混凝土金属",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E060-磁轨高架桥墩",
+   "imgs": 111,
+   "main": 45,
+   "sub": 45,
+   "mat_imgs": 21,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "分材质/混凝土",
+    "分材质/银灰金属",
+    "分材质/深灰石材承台",
+    "分材质/蓝发光带"
+   ],
+   "textures": 17,
+   "balls": 4,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E060-磁轨高架桥墩/E060-材质贴图包.zip",
+     "bytes": 4446241,
+     "entries": 22,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E060-磁轨高架桥墩/材质包/下载/E060-混凝土.zip",
+     "bytes": 1165666,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E060-磁轨高架桥墩/材质包/下载/E060-银灰金属.zip",
+     "bytes": 696814,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E060-磁轨高架桥墩/材质包/下载/E060-深灰石材承台.zip",
+     "bytes": 1985102,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E060-磁轨高架桥墩/材质包/下载/E060-蓝发光带.zip",
+     "bytes": 600039,
+     "entries": 7,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E060-磁轨高架桥墩/E060-磁轨高架桥墩-查看版.html",
+   "viewers": [
+    "E060-磁轨高架桥墩-查看版.html"
+   ],
+   "bytes": 45202495,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1556905296271722/h9xw9n93i8la6uffqxd49i11/E060-______-___.html",
+     "src": "批次K-E038-E039-E040-E060索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E061",
+   "name": "升降枢纽塔",
+   "zone": "D08 磁轨塔群",
+   "cat": "建筑",
+   "pri": "P1",
+   "size_hint": "高150m",
+   "mat_hint": "金属+玻璃+光环",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E061-升降枢纽塔磁轨",
+   "imgs": 113,
+   "main": 47,
+   "sub": 45,
+   "mat_imgs": 21,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "白银金属",
+    "蓝玻璃幕墙",
+    "深灰结构钢",
+    "蓝发光光环"
+   ],
+   "textures": 17,
+   "balls": 4,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E061-升降枢纽塔磁轨/E061-材质包.zip",
+     "bytes": 844638,
+     "entries": 22,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E061-升降枢纽塔磁轨/E061-升降枢纽塔（磁轨）-查看版.html",
+   "viewers": [
+    "E061-升降枢纽塔（磁轨）-查看版.html"
+   ],
+   "bytes": 12672254,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/2307193193190954/ji3cs3ei0vghfis11q2mylbc/E061-_________-___.html",
+     "src": "批次L-E061-E072-E078-E081索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E062",
+   "name": "磁轨支线与道岔",
+   "zone": "D08 磁轨塔群",
+   "cat": "交通",
+   "pri": "P2",
+   "size_hint": "宽14m",
+   "mat_hint": "金属轨道",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E062-磁轨支线与道岔",
+   "imgs": 94,
+   "main": 42,
+   "sub": 36,
+   "mat_imgs": 16,
+   "mat_kinds": 3,
+   "mat_kind_names": [
+    "白银梁体金属",
+    "深灰导轨钢",
+    "蓝发光导光带"
+   ],
+   "textures": 13,
+   "balls": 3,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E062-磁轨支线与道岔/E062-材质包.zip",
+     "bytes": 627310,
+     "entries": 17,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E062-磁轨支线与道岔/E062-磁轨支线与道岔-查看版.html",
+   "viewers": [
+    "E062-磁轨支线与道岔-查看版.html"
+   ],
+   "bytes": 13881506,
+   "online": []
+  },
+  {
+   "code": "E064",
+   "name": "战舰驾驶舱",
+   "zone": "D09 Dock07港区",
+   "cat": "建筑",
+   "pri": "P0",
+   "size_hint": "舱内宽7m",
+   "mat_hint": "深色金属+蓝屏+玻璃舱盖",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E064-战舰驾驶舱",
+   "imgs": 118,
+   "main": 52,
+   "sub": 45,
+   "mat_imgs": 21,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "深枪灰金属-Gunmetal",
+    "座椅皮革-Leather",
+    "蓝屏发光-ScreenBlue",
+    "舱盖玻璃-CanopyGlass"
+   ],
+   "textures": 17,
+   "balls": 4,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E064-战舰驾驶舱/E064-材质包-整包.zip",
+     "bytes": 17138996,
+     "entries": 27,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E064-战舰驾驶舱/材质包/E064-深枪灰金属材质包.zip",
+     "bytes": 4275114,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E064-战舰驾驶舱/材质包/E064-座椅皮革材质包.zip",
+     "bytes": 4500748,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E064-战舰驾驶舱/材质包/E064-蓝屏发光材质包.zip",
+     "bytes": 3761666,
+     "entries": 7,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E064-战舰驾驶舱/材质包/E064-舱盖玻璃材质包.zip",
+     "bytes": 4599942,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E064-战舰驾驶舱/E064-战舰驾驶舱-查看版.html",
+   "viewers": [
+    "E064-战舰驾驶舱-查看版.html"
+   ],
+   "bytes": 115920268,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/2235506810420898/70uln0ql8lmvkfxieoayosy8/E064-_____-___.html",
+     "src": "P0-总索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E065",
+   "name": "出仓气闸与坡道",
+   "zone": "D09 Dock07港区",
+   "cat": "建筑",
+   "pri": "P0",
+   "size_hint": "宽4m 长18m",
+   "mat_hint": "金属+橙色标识",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E065-出仓气闸与坡道",
+   "imgs": 109,
+   "main": 52,
+   "sub": 36,
+   "mat_imgs": 21,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "深灰金属-DarkMetal",
+    "坡道防滑面-AntiSlip",
+    "橙色警示标识-HazardOrange",
+    "蓝导光条-GuideLight"
+   ],
+   "textures": 17,
+   "balls": 4,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E065-出仓气闸与坡道/E065-材质包-整包.zip",
+     "bytes": 14310811,
+     "entries": 27,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E065-出仓气闸与坡道/材质包/E065-深灰金属材质包.zip",
+     "bytes": 4517439,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E065-出仓气闸与坡道/材质包/E065-坡道防滑面材质包.zip",
+     "bytes": 3923620,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E065-出仓气闸与坡道/材质包/E065-橙色警示标识材质包.zip",
+     "bytes": 2131539,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E065-出仓气闸与坡道/材质包/E065-蓝导光条材质包.zip",
+     "bytes": 3736680,
+     "entries": 7,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E065-出仓气闸与坡道/E065-出仓气闸与坡道-查看版.html",
+   "viewers": [
+    "E065-出仓气闸与坡道-查看版.html"
+   ],
+   "bytes": 96430307,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/2324574828409248/u3oktz1fxbedq07ejl5dooit/E065-_______-___.html",
+     "src": "P0-总索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E066",
+   "name": "Dock07停泊星舰",
+   "zone": "D09 Dock07港区",
+   "cat": "载具",
+   "pri": "P0",
+   "size_hint": "长95m",
+   "mat_hint": "深灰装甲+蓝光",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E066-Dock07停泊星舰",
+   "imgs": 118,
+   "main": 52,
+   "sub": 45,
+   "mat_imgs": 21,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "深灰装甲-HullArmor",
+    "哑光黑结构-MatteBlack",
+    "蓝光带发光-LightStrip",
+    "舰桥玻璃-BridgeGlass"
+   ],
+   "textures": 17,
+   "balls": 4,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E066-Dock07停泊星舰/E066-材质包-整包.zip",
+     "bytes": 16293860,
+     "entries": 27,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E066-Dock07停泊星舰/材质包/E066-深灰装甲材质包.zip",
+     "bytes": 4284029,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E066-Dock07停泊星舰/材质包/E066-哑光黑结构材质包.zip",
+     "bytes": 3649870,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E066-Dock07停泊星舰/材质包/E066-蓝光带发光材质包.zip",
+     "bytes": 3736730,
+     "entries": 7,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E066-Dock07停泊星舰/材质包/E066-舰桥玻璃材质包.zip",
+     "bytes": 4621688,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E066-Dock07停泊星舰/E066-Dock07停泊星舰-查看版.html",
+   "viewers": [
+    "E066-Dock07停泊星舰-查看版.html"
+   ],
+   "bytes": 106684318,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1939798453708407/hn1gklse0bqdpvqdefcyyzia/E066-Dock07____-___.html",
+     "src": "P0-总索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E067",
+   "name": "港区机械臂",
+   "zone": "D09 Dock07港区",
+   "cat": "道具",
+   "pri": "P0",
+   "size_hint": "臂长28m",
+   "mat_hint": "白灰金属+蓝光关节",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E067-港区机械臂",
+   "imgs": 110,
+   "main": 44,
+   "sub": 45,
+   "mat_imgs": 21,
+   "mat_kinds": 3,
+   "mat_kind_names": [
+    "分材质/白灰漆面",
+    "分材质/深灰关节金属",
+    "分材质/蓝发光关节环"
+   ],
+   "textures": 17,
+   "balls": 4,
+   "flat_mat_imgs": 5,
+   "zips": [
+    {
+     "path": "03-元素层/E067-港区机械臂/E067-材质贴图包.zip",
+     "bytes": 1931686,
+     "entries": 17,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E067-港区机械臂/材质包/下载/E067-白灰漆面.zip",
+     "bytes": 689955,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E067-港区机械臂/材质包/下载/E067-深灰关节金属.zip",
+     "bytes": 654122,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E067-港区机械臂/材质包/下载/E067-蓝发光关节环.zip",
+     "bytes": 588447,
+     "entries": 7,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E067-港区机械臂/查看版.html",
+   "viewers": [
+    "查看版.html",
+    "E067-港区机械臂-查看版.html"
+   ],
+   "bytes": 44734991,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1768860194824327/s9re23netc20ybty8gg7svz3/E067-_____-___.html",
+     "src": "P0-总索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E068",
+   "name": "停机坪与导光环",
+   "zone": "D09 Dock07港区",
+   "cat": "建筑",
+   "pri": "P0",
+   "size_hint": "Ø70m",
+   "mat_hint": "湿面甲板+蓝光环",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E068-停机坪与导光环",
+   "imgs": 109,
+   "main": 43,
+   "sub": 45,
+   "mat_imgs": 21,
+   "mat_kinds": 3,
+   "mat_kind_names": [
+    "分材质/湿面甲板",
+    "分材质/黄标识漆",
+    "分材质/蓝导光环"
+   ],
+   "textures": 17,
+   "balls": 4,
+   "flat_mat_imgs": 5,
+   "zips": [
+    {
+     "path": "03-元素层/E068-停机坪与导光环/E068-材质贴图包.zip",
+     "bytes": 1846347,
+     "entries": 17,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E068-停机坪与导光环/材质包/下载/E068-湿面甲板.zip",
+     "bytes": 647985,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E068-停机坪与导光环/材质包/下载/E068-黄标识漆.zip",
+     "bytes": 596990,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E068-停机坪与导光环/材质包/下载/E068-蓝导光环.zip",
+     "bytes": 602194,
+     "entries": 7,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E068-停机坪与导光环/查看版.html",
+   "viewers": [
+    "查看版.html",
+    "E068-停机坪与导光环-查看版.html"
+   ],
+   "bytes": 46102716,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1520310526692938/qwwjjwct2djojw3sfhybgkny/E068-_______-___.html",
+     "src": "P0-总索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E069",
+   "name": "港区地面车辆",
+   "zone": "D09 Dock07港区",
+   "cat": "载具",
+   "pri": "P2",
+   "size_hint": "长6m",
+   "mat_hint": "金属",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E069-港区地面车辆",
+   "imgs": 94,
+   "main": 42,
+   "sub": 36,
+   "mat_imgs": 16,
+   "mat_kinds": 3,
+   "mat_kind_names": [
+    "白灰车身金属",
+    "深色玻璃与轮胎",
+    "蓝发光灯带与橙警示"
+   ],
+   "textures": 13,
+   "balls": 3,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E069-港区地面车辆/E069-材质包.zip",
+     "bytes": 450199,
+     "entries": 17,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E069-港区地面车辆/E069-港区地面车辆-查看版.html",
+   "viewers": [
+    "E069-港区地面车辆-查看版.html"
+   ],
+   "bytes": 10375653,
+   "online": []
+  },
+  {
+   "code": "E070",
+   "name": "货运集装单元",
+   "zone": "D09 Dock07港区",
+   "cat": "道具",
+   "pri": "P2",
+   "size_hint": "6×2.5×2.5m",
+   "mat_hint": "金属箱",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E070-货运集装单元",
+   "imgs": 94,
+   "main": 42,
+   "sub": 36,
+   "mat_imgs": 16,
+   "mat_kinds": 3,
+   "mat_kind_names": [
+    "白灰箱体金属",
+    "深灰角柱钢",
+    "蓝发光状态带"
+   ],
+   "textures": 13,
+   "balls": 3,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E070-货运集装单元/E070-材质包.zip",
+     "bytes": 644246,
+     "entries": 17,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E070-货运集装单元/E070-货运集装单元-查看版.html",
+   "viewers": [
+    "E070-货运集装单元-查看版.html"
+   ],
+   "bytes": 10446575,
+   "online": []
+  },
+  {
+   "code": "E071",
+   "name": "港区塔台与灯杆",
+   "zone": "D09 Dock07港区",
+   "cat": "建筑",
+   "pri": "P2",
+   "size_hint": "高32m",
+   "mat_hint": "金属+玻璃",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E071-港区塔台与灯杆",
+   "imgs": 94,
+   "main": 42,
+   "sub": 36,
+   "mat_imgs": 16,
+   "mat_kinds": 3,
+   "mat_kind_names": [
+    "白银塔身金属",
+    "观察舱蓝玻璃",
+    "蓝发光环带与灯头"
+   ],
+   "textures": 13,
+   "balls": 3,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E071-港区塔台与灯杆/E071-材质包.zip",
+     "bytes": 473126,
+     "entries": 17,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E071-港区塔台与灯杆/E071-港区塔台与灯杆-查看版.html",
+   "viewers": [
+    "E071-港区塔台与灯杆-查看版.html"
+   ],
+   "bytes": 10069217,
+   "online": []
+  },
+  {
+   "code": "E072",
+   "name": "湿地面反光材质",
+   "zone": "D09 Dock07港区",
+   "cat": "地形水系",
+   "pri": "P1",
+   "size_hint": "港区地面",
+   "mat_hint": "湿石材/金属",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E072-湿地面反光材质",
+   "imgs": 79,
+   "main": 36,
+   "sub": 27,
+   "mat_imgs": 16,
+   "mat_kinds": 3,
+   "mat_kind_names": [
+    "湿深灰石材",
+    "湿金属甲板",
+    "积水反光与导光"
+   ],
+   "textures": 13,
+   "balls": 3,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E072-湿地面反光材质/E072-材质包.zip",
+     "bytes": 3736511,
+     "entries": 17,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E072-湿地面反光材质/E072-湿地面反光材质-查看版.html",
+   "viewers": [
+    "E072-湿地面反光材质-查看版.html"
+   ],
+   "bytes": 23621799,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/3599877630180583/3zsu0ybpucw1zwaf3ydb3e7l/E072-_______-___.html",
+     "src": "批次L-E061-E072-E078-E081索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E073",
+   "name": "NovaPlaza街道",
+   "zone": "D10 NovaPlaza商业街",
+   "cat": "交通",
+   "pri": "P0",
+   "size_hint": "长220m 宽28m",
+   "mat_hint": "镜面石材+蓝光带",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E073-NovaPlaza街道",
+   "imgs": 106,
+   "main": 44,
+   "sub": 36,
+   "mat_imgs": 26,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "分材质/镜面石材",
+    "分材质/蓝光导引带",
+    "分材质/银灰金属",
+    "分材质/植被绿"
+   ],
+   "textures": 21,
+   "balls": 5,
+   "flat_mat_imgs": 5,
+   "zips": [
+    {
+     "path": "03-元素层/E073-NovaPlaza街道/E073-材质贴图包.zip",
+     "bytes": 4420250,
+     "entries": 22,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E073-NovaPlaza街道/材质包/下载/E073-镜面石材.zip",
+     "bytes": 2035777,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E073-NovaPlaza街道/材质包/下载/E073-蓝光导引带.zip",
+     "bytes": 605849,
+     "entries": 7,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E073-NovaPlaza街道/材质包/下载/E073-银灰金属.zip",
+     "bytes": 690459,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E073-NovaPlaza街道/材质包/下载/E073-植被绿.zip",
+     "bytes": 1089539,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E073-NovaPlaza街道/查看版.html",
+   "viewers": [
+    "查看版.html",
+    "E073-NovaPlaza街道-查看版.html"
+   ],
+   "bytes": 71902126,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1483086457136564/jv16odwd54ajvx4ebqkhldkm/E073-NovaPlaza__-___.html",
+     "src": "P0-总索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E074",
+   "name": "弧形玻璃商铺楼",
+   "zone": "D10 NovaPlaza商业街",
+   "cat": "建筑",
+   "pri": "P0",
+   "size_hint": "高24m 面宽40m",
+   "mat_hint": "玻璃+白银金属+蓝光带",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E074-弧形玻璃商铺楼",
+   "imgs": 106,
+   "main": 44,
+   "sub": 36,
+   "mat_imgs": 26,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "分材质/弧形玻璃",
+    "分材质/银白金属",
+    "分材质/蓝檐口光带",
+    "分材质/屋顶绿化"
+   ],
+   "textures": 21,
+   "balls": 5,
+   "flat_mat_imgs": 5,
+   "zips": [
+    {
+     "path": "03-元素层/E074-弧形玻璃商铺楼/E074-材质贴图包.zip",
+     "bytes": 3074749,
+     "entries": 22,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E074-弧形玻璃商铺楼/材质包/下载/E074-弧形玻璃.zip",
+     "bytes": 674698,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E074-弧形玻璃商铺楼/材质包/下载/E074-银白金属.zip",
+     "bytes": 697704,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E074-弧形玻璃商铺楼/材质包/下载/E074-蓝檐口光带.zip",
+     "bytes": 599550,
+     "entries": 7,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E074-弧形玻璃商铺楼/材质包/下载/E074-屋顶绿化.zip",
+     "bytes": 1104162,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E074-弧形玻璃商铺楼/查看版.html",
+   "viewers": [
+    "查看版.html",
+    "E074-弧形玻璃商铺楼-查看版.html"
+   ],
+   "bytes": 53994571,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1754717096172060/ge0edfr08rk497mfi5t67pqo/E074-_______-___.html",
+     "src": "P0-总索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E075",
+   "name": "商铺内景-头盔货架",
+   "zone": "D10 NovaPlaza商业街",
+   "cat": "道具",
+   "pri": "P0",
+   "size_hint": "货架高2.6m",
+   "mat_hint": "玻璃+金属+头盔",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E075-商铺内景-头盔货架",
+   "imgs": 89,
+   "main": 36,
+   "sub": 27,
+   "mat_imgs": 26,
+   "mat_kinds": 5,
+   "mat_kind_names": [
+    "01-银框金属",
+    "02-玻璃层板",
+    "03-黑盔壳面罩",
+    "04-白盔壳面罩",
+    "05-LED暖光条"
+   ],
+   "textures": 21,
+   "balls": 5,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E075-商铺内景-头盔货架/E075-材质贴图包.zip",
+     "bytes": 1792296,
+     "entries": 32,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E075-商铺内景-头盔货架/材质包/01-银框金属.zip",
+     "bytes": 366507,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E075-商铺内景-头盔货架/材质包/02-玻璃层板.zip",
+     "bytes": 405414,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E075-商铺内景-头盔货架/材质包/03-黑盔壳面罩.zip",
+     "bytes": 348538,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E075-商铺内景-头盔货架/材质包/04-白盔壳面罩.zip",
+     "bytes": 357912,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E075-商铺内景-头盔货架/材质包/05-LED暖光条.zip",
+     "bytes": 313362,
+     "entries": 7,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E075-商铺内景-头盔货架/查看版.html",
+   "viewers": [
+    "查看版.html"
+   ],
+   "bytes": 59342883,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1645389000138210/4xumj8tspxf68qeywybix2ez/___.html",
+     "src": "P0-总索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E076",
+   "name": "能量水晶",
+   "zone": "D10 NovaPlaza商业街",
+   "cat": "道具",
+   "pri": "P0",
+   "size_hint": "高0.28m",
+   "mat_hint": "蓝发光晶体",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E076-能量水晶",
+   "imgs": 79,
+   "main": 35,
+   "sub": 27,
+   "mat_imgs": 17,
+   "mat_kinds": 3,
+   "mat_kind_names": [
+    "01-蓝发光水晶",
+    "02-银底座",
+    "03-悬浮光环"
+   ],
+   "textures": 14,
+   "balls": 3,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E076-能量水晶/E076-材质贴图包.zip",
+     "bytes": 4324638,
+     "entries": 21,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E076-能量水晶/材质包/01-蓝发光水晶.zip",
+     "bytes": 3583840,
+     "entries": 7,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E076-能量水晶/材质包/02-银底座.zip",
+     "bytes": 365803,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E076-能量水晶/材质包/03-悬浮光环.zip",
+     "bytes": 374474,
+     "entries": 7,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E076-能量水晶/查看版.html",
+   "viewers": [
+    "查看版.html"
+   ],
+   "bytes": 80792024,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/28600549722953982/kpdnlbvln5w0fc3gz78z9m3o/___.html",
+     "src": "P0-总索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E077",
+   "name": "全息人形展示舱",
+   "zone": "D10 NovaPlaza商业街",
+   "cat": "道具",
+   "pri": "P0",
+   "size_hint": "Ø1.6m 高2.4m",
+   "mat_hint": "玻璃舱+全息",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E077-全息人形展示舱",
+   "imgs": 85,
+   "main": 36,
+   "sub": 27,
+   "mat_imgs": 22,
+   "mat_kinds": 4,
+   "mat_kind_names": [
+    "01-玻璃舱体",
+    "02-银底座投影环",
+    "03-全息光形",
+    "04-顶盖深色金属"
+   ],
+   "textures": 18,
+   "balls": 4,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E077-全息人形展示舱/E077-材质贴图包.zip",
+     "bytes": 1385516,
+     "entries": 27,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E077-全息人形展示舱/材质包/01-玻璃舱体.zip",
+     "bytes": 396542,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E077-全息人形展示舱/材质包/02-银底座投影环.zip",
+     "bytes": 371373,
+     "entries": 7,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E077-全息人形展示舱/材质包/03-全息光形.zip",
+     "bytes": 256668,
+     "entries": 7,
+     "ok": true,
+     "err": ""
+    },
+    {
+     "path": "03-元素层/E077-全息人形展示舱/材质包/04-顶盖深色金属.zip",
+     "bytes": 360372,
+     "entries": 6,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E077-全息人形展示舱/查看版.html",
+   "viewers": [
+    "查看版.html"
+   ],
+   "bytes": 63683317,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1492915535567773/7qeurq8v2bx1y0e6bx1wttps/___.html",
+     "src": "P0-总索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E078",
+   "name": "机器人部件展示架",
+   "zone": "D10 NovaPlaza商业街",
+   "cat": "道具",
+   "pri": "P1",
+   "size_hint": "高2.2m",
+   "mat_hint": "金属+机械臂部件",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E078-机器人部件展示架",
+   "imgs": 79,
+   "main": 36,
+   "sub": 27,
+   "mat_imgs": 16,
+   "mat_kinds": 3,
+   "mat_kind_names": [
+    "银灰金属框",
+    "展示玻璃",
+    "部件白黑装甲与蓝光"
+   ],
+   "textures": 13,
+   "balls": 3,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E078-机器人部件展示架/E078-材质包.zip",
+     "bytes": 490628,
+     "entries": 17,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E078-机器人部件展示架/E078-机器人部件展示架-查看版.html",
+   "viewers": [
+    "E078-机器人部件展示架-查看版.html"
+   ],
+   "bytes": 9446487,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/1745263757202031/wacim7asifb80lazkj1asbze/E078-________-___.html",
+     "src": "批次L-E061-E072-E078-E081索引.html"
+    }
+   ]
+  },
+  {
+   "code": "E079",
+   "name": "街道绿化与长椅",
+   "zone": "D10 NovaPlaza商业街",
+   "cat": "植被",
+   "pri": "P2",
+   "size_hint": "长椅3m",
+   "mat_hint": "植被+石材",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E079-街道绿化与长椅",
+   "imgs": 79,
+   "main": 36,
+   "sub": 27,
+   "mat_imgs": 16,
+   "mat_kinds": 3,
+   "mat_kind_names": [
+    "白色石材岛体与长椅",
+    "绿植叶片与花草",
+    "蓝发光基座光带"
+   ],
+   "textures": 13,
+   "balls": 3,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E079-街道绿化与长椅/E079-材质包.zip",
+     "bytes": 2231844,
+     "entries": 17,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E079-街道绿化与长椅/E079-街道绿化与长椅-查看版.html",
+   "viewers": [
+    "E079-街道绿化与长椅-查看版.html"
+   ],
+   "bytes": 19434192,
+   "online": []
+  },
+  {
+   "code": "E080",
+   "name": "悬浮导向标识",
+   "zone": "D10 NovaPlaza商业街",
+   "cat": "道具",
+   "pri": "P2",
+   "size_hint": "高3m",
+   "mat_hint": "全息",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E080-悬浮导向标识",
+   "imgs": 79,
+   "main": 36,
+   "sub": 27,
+   "mat_imgs": 16,
+   "mat_kinds": 3,
+   "mat_kind_names": [
+    "银白金属基座与发射翼",
+    "深灰结构钢内芯",
+    "全息蓝导向面板"
+   ],
+   "textures": 13,
+   "balls": 3,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E080-悬浮导向标识/E080-材质包.zip",
+     "bytes": 760956,
+     "entries": 17,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E080-悬浮导向标识/E080-悬浮导向标识-查看版.html",
+   "viewers": [
+    "E080-悬浮导向标识-查看版.html"
+   ],
+   "bytes": 11841640,
+   "online": []
+  },
+  {
+   "code": "E081",
+   "name": "商铺橱窗与自动门",
+   "zone": "D10 NovaPlaza商业街",
+   "cat": "建筑",
+   "pri": "P1",
+   "size_hint": "门宽3m",
+   "mat_hint": "玻璃+金属",
+   "layer": "03-元素层",
+   "folder": "03-元素层/E081-商铺橱窗与自动门",
+   "imgs": 79,
+   "main": 36,
+   "sub": 27,
+   "mat_imgs": 16,
+   "mat_kinds": 3,
+   "mat_kind_names": [
+    "橱窗玻璃",
+    "银灰金属框",
+    "蓝发光檐带"
+   ],
+   "textures": 13,
+   "balls": 3,
+   "flat_mat_imgs": 0,
+   "zips": [
+    {
+     "path": "03-元素层/E081-商铺橱窗与自动门/E081-材质包.zip",
+     "bytes": 469342,
+     "entries": 17,
+     "ok": true,
+     "err": ""
+    }
+   ],
+   "zip_ok": true,
+   "docs": {
+    "参数卡": true,
+    "照书施工": true,
+    "边角规格": true
+   },
+   "viewer": "03-元素层/E081-商铺橱窗与自动门/E081-商铺橱窗与自动门-查看版.html",
+   "viewers": [
+    "E081-商铺橱窗与自动门-查看版.html"
+   ],
+   "bytes": 10779662,
+   "online": [
+    {
+     "url": "https://muse.ai/files/1449536708248814/29530074413288068/eekgzq9b88ozbslo0yr3kkf5/E081-________-___.html",
+     "src": "批次L-E061-E072-E078-E081索引.html"
+    }
+   ]
+  }
+ ],
+ "missing": []
+}

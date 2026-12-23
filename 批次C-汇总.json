@@ -1,0 +1,58 @@
+{
+ "E056": {
+  "name": "E056-环形磁轨主线",
+  "total": 128,
+  "main": 35,
+  "sub": 72,
+  "mat_imgs": 21,
+  "materials": 4,
+  "textures": 17,
+  "balls": 4,
+  "zip_bytes": 4572399,
+  "zip_path": "/home/hatch/workspace/proactivity/planet-region1-engineering/03-元素层/E056-环形磁轨主线/E056-材质贴图包.zip",
+  "viewer": "/home/hatch/workspace/proactivity/planet-region1-engineering/03-元素层/E056-环形磁轨主线/查看版.html",
+  "viewer_bytes": 2670920
+ },
+ "E057": {
+  "name": "E057-磁轨列车",
+  "total": 129,
+  "main": 36,
+  "sub": 72,
+  "mat_imgs": 21,
+  "materials": 4,
+  "textures": 17,
+  "balls": 4,
+  "zip_bytes": 4838321,
+  "zip_path": "/home/hatch/workspace/proactivity/planet-region1-engineering/03-元素层/E057-磁轨列车/E057-材质贴图包.zip",
+  "viewer": "/home/hatch/workspace/proactivity/planet-region1-engineering/03-元素层/E057-磁轨列车/查看版.html",
+  "viewer_bytes": 2759891
+ },
+ "E058": {
+  "name": "E058-磁轨站台",
+  "total": 134,
+  "main": 36,
+  "sub": 72,
+  "mat_imgs": 26,
+  "materials": 5,
+  "textures": 21,
+  "balls": 5,
+  "zip_bytes": 6578293,
+  "zip_path": "/home/hatch/workspace/proactivity/planet-region1-engineering/03-元素层/E058-磁轨站台/E058-材质贴图包.zip",
+  "viewer": "/home/hatch/workspace/proactivity/planet-region1-engineering/03-元素层/E058-磁轨站台/查看版.html",
+  "viewer_bytes": 2696168
+ },
+ "E059": {
+  "name": "E059-磁轨班次信息牌",
+  "total": 88,
+  "main": 35,
+  "sub": 36,
+  "mat_imgs": 17,
+  "materials": 3,
+  "textures": 14,
+  "balls": 3,
+  "zip_bytes": 2855607,
+  "zip_path": "/home/hatch/workspace/proactivity/planet-region1-engineering/03-元素层/E059-磁轨班次信息牌/E059-材质贴图包.zip",
+  "viewer": "/home/hatch/workspace/proactivity/planet-region1-engineering/03-元素层/E059-磁轨班次信息牌/查看版.html",
+  "viewer_bytes": 1505070
+ }
+}

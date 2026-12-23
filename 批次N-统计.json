@@ -1,0 +1,34 @@
+{
+ "E016": {
+  "count": 80,
+  "viewer": "/home/hatch/workspace/proactivity/planet-region1-engineering/03-元素层/E016-货运吊舱组/E016-货运吊舱组-查看版.html",
+  "dir": "03-元素层/E016-货运吊舱组",
+  "name": "货运吊舱组",
+  "zone": "D02 浮空港区",
+  "dim": "单舱6×3m · 组宽14m"
+ },
+ "E017": {
+  "count": 80,
+  "viewer": "/home/hatch/workspace/proactivity/planet-region1-engineering/03-元素层/E017-港区导航灯塔/E017-港区导航灯塔-查看版.html",
+  "dir": "03-元素层/E017-港区导航灯塔",
+  "name": "港区导航灯塔",
+  "zone": "D02 浮空港区",
+  "dim": "塔高35m · 基座Ø16m"
+ },
+ "E018": {
+  "count": 80,
+  "viewer": "/home/hatch/workspace/proactivity/planet-region1-engineering/03-元素层/E018-空中航线光带/E018-空中航线光带-查看版.html",
+  "dir": "03-元素层/E018-空中航线光带",
+  "name": "空中航线光带",
+  "zone": "D02 浮空港区",
+  "dim": "航线宽20m · 双向间距60m"
+ },
+ "E022": {
+  "count": 109,
+  "viewer": "/home/hatch/workspace/proactivity/planet-region1-engineering/03-元素层/E022-滨海住宅群/E022-滨海住宅群-查看版.html",
+  "dir": "03-元素层/E022-滨海住宅群",
+  "name": "滨海住宅群",
+  "zone": "D03 环海新区",
+  "dim": "主楼高90m · 群宽160m"
+ }
+}
