@@ -1,0 +1,4 @@
+材质,BaseColor,Metallic,Roughness,Emissive,类型,通道
+橱窗玻璃,#A5CDE4,0.0,0.06,—,glass,材质球+BaseColor/Normal/Roughness/Metallic
+银灰金属框,#C8CED4,0.9,0.3,—,metal,材质球+BaseColor/Normal/Roughness/Metallic
+蓝发光檐带,#103250,0.1,0.3,#1EB4FF,glow,材质球+BaseColor/Normal/Roughness/Metallic+Emissive
