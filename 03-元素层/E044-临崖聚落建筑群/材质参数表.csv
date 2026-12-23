@@ -1,0 +1,5 @@
+材质,BaseColor,Metallic,Roughness,Emissive,类型,通道
+暖灰石材墙,#A89E8E,0.0,0.72,—,stone,材质球+BaseColor/Normal/Roughness/Metallic
+深灰金属屋顶,#3E444C,0.85,0.38,—,panel,材质球+BaseColor/Normal/Roughness/Metallic
+玻璃窗面,#8CBEDC,0.1,0.08,—,glass,材质球+BaseColor/Normal/Roughness/Metallic
+蓝发光光带,#103250,0.1,0.3,#1EB4FF,glow,材质球+BaseColor/Normal/Roughness/Metallic+Emissive

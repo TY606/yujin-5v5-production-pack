@@ -1,0 +1,4 @@
+材质,BaseColor,Metallic,Roughness,Emissive,类型,通道
+雾海白,#E8F0F8,0.0,1.0,—,fog,材质球+BaseColor/Normal/Roughness/Metallic
+雾影青灰,#A8BED0,0.0,1.0,—,fog,材质球+BaseColor/Normal/Roughness/Metallic
+青光雾芯,#5AB4D2,0.0,1.0,#28C8EB,fog,材质球+BaseColor/Normal/Roughness/Metallic+Emissive

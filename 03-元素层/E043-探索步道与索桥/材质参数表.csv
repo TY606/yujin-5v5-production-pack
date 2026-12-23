@@ -1,0 +1,4 @@
+材质,BaseColor,Metallic,Roughness,Emissive,类型,通道
+步道浅石,#BCB6A8,0.0,0.6,—,stone,材质球+BaseColor/Normal/Roughness/Metallic
+桥面木板与钢索,#806040,0.6,0.5,—,wood,材质球+BaseColor/Normal/Roughness/Metallic
+锚碇石塔与青光,#96948C,0.1,0.45,#1EC8FF,rock,材质球+BaseColor/Normal/Roughness/Metallic+Emissive
