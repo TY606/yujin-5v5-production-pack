@@ -1,0 +1,55 @@
+<!doctype html><html lang=zh><meta charset=utf-8><title>E068-停机坪与导光环 查看版</title>
+<style>body{font-family:sans-serif;background:#14181d;color:#e8edf2;margin:24px} .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:14px} figure{margin:0;background:#1e242c;padding:8px;border-radius:8px} img{width:100%} figcaption{font-size:13px;margin-top:6px;color:#aeb9c4} pre{white-space:pre-wrap;background:#1e242c;padding:16px;border-radius:8px}</style>
+<h1>E068-停机坪与导光环 查看版（批次6补全标准）</h1><p>单物件单图 · 拓扑为AI示意非真网格 · 未上传GitHub</p>
+<h2>参数卡</h2><pre># E068-停机坪与导光环 参数卡
+
+参考图来源：04-dock07（停机坪导光环）。标准同 MG01：单物件单图不拼图、逐张检查；拓扑正/侧/背为 **AI 工程示意，非真实网格导出，禁止照描线**，真拓扑待建模后回填。坐标/尺寸为建议冻结值，灰盒走通后冻结。未上传 GitHub。
+
+## 坐标 / 朝向 / 距离
+(780,0,-520) m 坪中心，入口朝南。详见 图/12-坐标朝向距离图.png。
+
+## 尺寸 / 1.8m 尺度 / 净高
+Ø70 m；导光环Ø58 m；甲板厚0.8 m；环内净空Ø58 m。详见 图/13-尺度净高图.png。
+
+## 子件（单独文件夹，效果+白膜）
+01甲板板块/02导光环/03地面标识与排水格栅/04边缘灯（子件/ 下逐件）。
+
+## 室内 / 动态状态
+动态：导光环全亮引导（弧段顺序点亮）；无室内（地面构件）。
+
+## 材质
+湿面甲板 #2D3036 Metallic0.6 Rough0.25（湿反光）；黄标识 #D7AF2D；导光 Emissive #35C4FF 强度3.5。材质包/：01材质球 + BaseColor/Normal/Roughness/Emissive 四通道（1024，程序化生成非烘焙，正式版按UV重绘/烘焙）。
+
+## 落地规格
+LOD0≤60k面（板块实例化）LOD1 24k LOD2 8k；碰撞：单圆柱+坪缘斜坡盒；命名 SM_E068_Pad_*，板块用 ISM 实例化。UE5 导入厘米制（米×100），原点见坐标图，Pivot 置元素中心地面（驾驶舱置舱底中心、星舰置舰体中心地面投影）。
+
+## UE5 灯光
+UE5：导光环 Emissive+Bloom，湿面用 SSR/平面反射；边缘灯不逐个放光源。
+
+## 已知瑕疵（如实标注）
+圆盘形体使正/背/白膜多视角相似，侧面已重跑为薄边剖面；背面与正面区分仍弱。
+</pre>
+<h2>图</h2><div class=g><figure><img src="图/01-效果-正面.webp" loading="lazy"><figcaption>01-效果-正面.webp</figcaption></figure>
+<figure><img src="图/02-效果-侧面.webp" loading="lazy"><figcaption>02-效果-侧面.webp</figcaption></figure>
+<figure><img src="图/03-效果-背面.webp" loading="lazy"><figcaption>03-效果-背面.webp</figcaption></figure>
+<figure><img src="图/04-效果-俯视.webp" loading="lazy"><figcaption>04-效果-俯视.webp</figcaption></figure>
+<figure><img src="图/05-白膜-正面.webp" loading="lazy"><figcaption>05-白膜-正面.webp</figcaption></figure>
+<figure><img src="图/06-白膜-侧面.webp" loading="lazy"><figcaption>06-白膜-侧面.webp</figcaption></figure>
+<figure><img src="图/07-白膜-背面.webp" loading="lazy"><figcaption>07-白膜-背面.webp</figcaption></figure>
+<figure><img src="图/08-拓扑示意-正面.webp" loading="lazy"><figcaption>08-拓扑示意-正面.webp</figcaption></figure>
+<figure><img src="图/09-拓扑示意-侧面.webp" loading="lazy"><figcaption>09-拓扑示意-侧面.webp</figcaption></figure>
+<figure><img src="图/10-拓扑示意-背面.webp" loading="lazy"><figcaption>10-拓扑示意-背面.webp</figcaption></figure>
+<figure><img src="图/11-爆炸拆解.webp" loading="lazy"><figcaption>11-爆炸拆解.webp</figcaption></figure>
+<figure><img src="图/12-坐标朝向距离图.png" loading="lazy"><figcaption>12-坐标朝向距离图.png</figcaption></figure>
+<figure><img src="图/13-尺度净高图.png" loading="lazy"><figcaption>13-尺度净高图.png</figcaption></figure>
+<figure><img src="图/14-动态-导光环全亮引导.webp" loading="lazy"><figcaption>14-动态-导光环全亮引导.webp</figcaption></figure></div>
+<h2>子件</h2><h3>子件 01-甲板板块</h3><div class=g><figure><img src="子件/01-甲板板块/效果.webp" loading="lazy"><figcaption>效果.webp</figcaption></figure>
+<figure><img src="子件/01-甲板板块/白膜.webp" loading="lazy"><figcaption>白膜.webp</figcaption></figure></div><h3>子件 02-导光环</h3><div class=g><figure><img src="子件/02-导光环/效果.webp" loading="lazy"><figcaption>效果.webp</figcaption></figure>
+<figure><img src="子件/02-导光环/白膜.webp" loading="lazy"><figcaption>白膜.webp</figcaption></figure></div><h3>子件 03-地面标识与排水格栅</h3><div class=g><figure><img src="子件/03-地面标识与排水格栅/效果.webp" loading="lazy"><figcaption>效果.webp</figcaption></figure>
+<figure><img src="子件/03-地面标识与排水格栅/白膜.webp" loading="lazy"><figcaption>白膜.webp</figcaption></figure></div><h3>子件 04-边缘灯</h3><div class=g><figure><img src="子件/04-边缘灯/效果.webp" loading="lazy"><figcaption>效果.webp</figcaption></figure>
+<figure><img src="子件/04-边缘灯/白膜.webp" loading="lazy"><figcaption>白膜.webp</figcaption></figure></div>
+<h2>材质包</h2><div class=g><figure><img src="材质包/01-材质球.webp" loading="lazy"><figcaption>01-材质球.webp</figcaption></figure>
+<figure><img src="材质包/02-BaseColor.png" loading="lazy"><figcaption>02-BaseColor.png</figcaption></figure>
+<figure><img src="材质包/03-Normal.png" loading="lazy"><figcaption>03-Normal.png</figcaption></figure>
+<figure><img src="材质包/04-Roughness.png" loading="lazy"><figcaption>04-Roughness.png</figcaption></figure>
+<figure><img src="材质包/05-Emissive.png" loading="lazy"><figcaption>05-Emissive.png</figcaption></figure></div></html>

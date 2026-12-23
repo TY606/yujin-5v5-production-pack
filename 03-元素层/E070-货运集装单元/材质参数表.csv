@@ -1,0 +1,4 @@
+材质,BaseColor,Metallic,Roughness,Emissive,类型,通道
+白灰箱体金属,#D0D4D8,0.75,0.38,—,panel,材质球+BaseColor/Normal/Roughness/Metallic
+深灰角柱钢,#34383E,0.85,0.42,—,metal,材质球+BaseColor/Normal/Roughness/Metallic
+蓝发光状态带,#103250,0.1,0.3,#1EB4FF,glow,材质球+BaseColor/Normal/Roughness/Metallic+Emissive
