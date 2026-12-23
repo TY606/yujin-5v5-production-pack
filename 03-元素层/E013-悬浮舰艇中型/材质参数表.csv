@@ -1,0 +1,5 @@
+材质,BaseColor,Metallic,Roughness,Emissive,类型,通道
+白银装甲金属,#C6CED6,0.85,0.34,—,armor,材质球+BaseColor/Normal/Roughness/Metallic
+深色驾驶舱玻璃,#1C3048,0.1,0.08,—,glass,材质球+BaseColor/Normal/Roughness/Metallic
+深灰结构与散热,#343A42,0.8,0.45,—,panel,材质球+BaseColor/Normal/Roughness/Metallic
+蓝引擎发光,#0E2C4C,0.1,0.3,#1EB4FF,glow,材质球+BaseColor/Normal/Roughness/Metallic+Emissive

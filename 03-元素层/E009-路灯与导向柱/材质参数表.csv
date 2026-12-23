@@ -1,0 +1,4 @@
+材质,BaseColor,Metallic,Roughness,Emissive,类型,通道
+白银金属杆体,#CDD6DE,0.9,0.3,—,metal,材质球+BaseColor/Normal/Roughness/Metallic
+蓝发光灯带全息屏,#103250,0.1,0.25,#1EB4FF,glow,材质球+BaseColor/Normal/Roughness/Metallic+Emissive
+深灰基座石材,#40464E,0.2,0.4,—,stone,材质球+BaseColor/Normal/Roughness/Metallic

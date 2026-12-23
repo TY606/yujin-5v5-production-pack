@@ -1,0 +1,4 @@
+材质,BaseColor,Metallic,Roughness,Emissive
+白银金属,#D0D8E0,0.9,0.3,
+蓝玻璃带,#6EAFDC,0.1,0.08,
+蓝信标发光,#103250,0.1,0.25,#28BEFF
