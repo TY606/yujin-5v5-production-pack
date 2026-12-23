@@ -1,0 +1,5 @@
+材质,BaseColor,Metallic,Roughness,Emissive,类型,通道
+银白骨架金属,#D8DEE4,0.9,0.3,—,metal,材质球+BaseColor/Normal/Roughness/Metallic
+肋槽蓝光带,#103454,0.1,0.3,#1EC8FF,glow,材质球+BaseColor/Normal/Roughness/Metallic+Emissive
+节点深灰钢,#3A4048,0.85,0.4,—,panel,材质球+BaseColor/Normal/Roughness/Metallic
+玻璃幕面,#AFD2E1,0.0,0.05,—,glass,材质球+BaseColor/Normal/Roughness/Metallic

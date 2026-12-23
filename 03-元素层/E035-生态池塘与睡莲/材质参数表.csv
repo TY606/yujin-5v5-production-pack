@@ -1,0 +1,4 @@
+材质,BaseColor,Metallic,Roughness,Emissive,类型,通道
+池水蓝绿,#1C8C96,0.0,0.06,#14A0C8,water,材质球+BaseColor/Normal/Roughness/Metallic+Emissive
+睡莲叶绿,#34803E,0.0,0.55,—,leaf,材质球+BaseColor/Normal/Roughness/Metallic
+池沿浅石与青光带,#C4BEB2,0.0,0.4,#1EC8FF,stone,材质球+BaseColor/Normal/Roughness/Metallic+Emissive
