@@ -1,0 +1,4 @@
+材质,BaseColor,Metallic,Roughness,Emissive,类型,通道
+草坪灌木植被,#34803E,0.0,0.9,—,leaf,材质球+BaseColor/Normal/Roughness/Metallic
+浅水水景与蓝光边,#246E96,0.0,0.08,#1EB4FF,water,材质球+BaseColor/Normal/Roughness/Metallic+Emissive
+白石收边步道,#D6DADC,0.05,0.35,—,stone,材质球+BaseColor/Normal/Roughness/Metallic
