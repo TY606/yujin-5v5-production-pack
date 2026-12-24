@@ -1,0 +1,243 @@
+{
+ "bbox": {
+  "1": [
+   0.0,
+   84.03771209716797,
+   -2.4151055812835693,
+   2.4151055812835693,
+   -12.046501159667969,
+   7.5
+  ],
+  "30": [
+   -10.0,
+   118.0,
+   -2.4151055812835693,
+   2.4151055812835693,
+   -12.046501159667969,
+   12.429424285888672
+  ],
+  "60": [
+   0.0,
+   84.03771209716797,
+   -2.4151055812835693,
+   2.4151055812835693,
+   -12.046501159667969,
+   7.5
+  ],
+  "90": [
+   0.0,
+   84.03771209716797,
+   -2.4151055812835693,
+   2.4151055812835693,
+   -12.046501159667969,
+   14.791382789611816
+  ]
+ },
+ "parts": {
+  "H01": {
+   "objects": [
+    "H01_机匣主体"
+   ],
+   "tris": 288,
+   "verts": 146,
+   "nonmanifold_edges": 0
+  },
+  "H02": {
+   "objects": [
+    "H02_握把黑菱"
+   ],
+   "tris": 240,
+   "verts": 122,
+   "nonmanifold_edges": 0
+  },
+  "H03": {
+   "objects": [
+    "H03_扳机"
+   ],
+   "tris": 72,
+   "verts": 38,
+   "nonmanifold_edges": 0
+  },
+  "H04": {
+   "objects": [
+    "H04_扳机护圈"
+   ],
+   "tris": 120,
+   "verts": 62,
+   "nonmanifold_edges": 0
+  },
+  "H05": {
+   "objects": [
+    "H05_上护盖臂"
+   ],
+   "tris": 336,
+   "verts": 170,
+   "nonmanifold_edges": 0
+  },
+  "H06": {
+   "objects": [
+    "H06_下护盖臂"
+   ],
+   "tris": 384,
+   "verts": 194,
+   "nonmanifold_edges": 0
+  },
+  "H07": {
+   "objects": [
+    "H07_深红核心"
+   ],
+   "tris": 288,
+   "verts": 146,
+   "nonmanifold_edges": 0
+  },
+  "H08": {
+   "objects": [
+    "H08_核心后环"
+   ],
+   "tris": 288,
+   "verts": 146,
+   "nonmanifold_edges": 0
+  },
+  "H09": {
+   "objects": [
+    "H09_核心前环"
+   ],
+   "tris": 288,
+   "verts": 146,
+   "nonmanifold_edges": 0
+  },
+  "H10": {
+   "objects": [
+    "H10_枪口环",
+    "H10_枪口内圈",
+    "H10_枪口膛孔"
+   ],
+   "tris": 720,
+   "verts": 366,
+   "nonmanifold_edges": 0
+  },
+  "H11": {
+   "objects": [
+    "H11_上光轨L",
+    "H11_下光轨L",
+    "H11_机匣光轨L",
+    "H11_上光轨R",
+    "H11_下光轨R",
+    "H11_机匣光轨R"
+   ],
+   "tris": 440,
+   "verts": 232,
+   "nonmanifold_edges": 0
+  },
+  "H12": {
+   "objects": [
+    "H12_后托上梁",
+    "H12_后托立柱",
+    "H12_后托下斜臂"
+   ],
+   "tris": 480,
+   "verts": 246,
+   "nonmanifold_edges": 0
+  },
+  "H13": {
+   "objects": [
+    "H13_托底垫",
+    "H13_托底胶垫"
+   ],
+   "tris": 64,
+   "verts": 36,
+   "nonmanifold_edges": 0
+  },
+  "H14": {
+   "objects": [
+    "H14_贴腮板"
+   ],
+   "tris": 48,
+   "verts": 26,
+   "nonmanifold_edges": 0
+  },
+  "H15": {
+   "objects": [
+    "H15_导杆上",
+    "H15_导杆下"
+   ],
+   "tris": 240,
+   "verts": 124,
+   "nonmanifold_edges": 0
+  },
+  "H16": {
+   "objects": [
+    "H16_鳍形瞄具"
+   ],
+   "tris": 40,
+   "verts": 22,
+   "nonmanifold_edges": 0
+  },
+  "H17": {
+   "objects": [
+    "H17_悬浮镜投影环",
+    "H17_投影十字横",
+    "H17_投影十字竖"
+   ],
+   "tris": 1560,
+   "verts": 784,
+   "nonmanifold_edges": 0
+  },
+  "H18": {
+   "objects": [
+    "H18_光块舱盖"
+   ],
+   "tris": 32,
+   "verts": 18,
+   "nonmanifold_edges": 0
+  },
+  "H19": {
+   "objects": [
+    "H19_光块"
+   ],
+   "tris": 300,
+   "verts": 152,
+   "nonmanifold_edges": 0
+  },
+  "H20": {
+   "objects": [
+    "H20_光块舱座",
+    "H20_触点1",
+    "H20_触点2",
+    "H20_触点3"
+   ],
+   "tris": 1200,
+   "verts": 608,
+   "nonmanifold_edges": 0
+  },
+  "H21": {
+   "objects": [
+    "H21_衬套前",
+    "H21_衬套后"
+   ],
+   "tris": 432,
+   "verts": 220,
+   "nonmanifold_edges": 0
+  },
+  "H22": {
+   "objects": [
+    "H22_销钉01",
+    "H22_销钉02",
+    "H22_销钉03",
+    "H22_销钉04",
+    "H22_销钉05",
+    "H22_销钉06",
+    "H22_销钉07",
+    "H22_销钉08",
+    "H22_销钉09",
+    "H22_销钉10",
+    "H22_销钉11",
+    "H22_销钉12"
+   ],
+   "tris": 960,
+   "verts": 504,
+   "nonmanifold_edges": 0
+  }
+ },
+ "total_tris": 8820
+}

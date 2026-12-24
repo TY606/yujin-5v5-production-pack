@@ -1,0 +1,67 @@
+# Blender 4.2.9 LTS MTL File: 'yujin-hot-weapon-v37.blend'
+# www.blender.org
+
+newmtl M01_M01-珍珠白
+Ka 0.050000 0.050000 0.050000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd /home/hatch/workspace/proactivity/yujin-weapons-minimal/engineering-pack-v37-hot-true/05-材质PBR/M01-珍珠白/M01_珍珠白_BaseColor.png
+map_Ns /home/hatch/workspace/proactivity/yujin-weapons-minimal/engineering-pack-v37-hot-true/05-材质PBR/M01-珍珠白/M01_珍珠白_Roughness.png
+map_Bump -bm 0.700000 /home/hatch/workspace/proactivity/yujin-weapons-minimal/engineering-pack-v37-hot-true/05-材质PBR/M01-珍珠白/M01_珍珠白_Normal.png
+
+newmtl M02_M02-深红熔融核心
+Ka 0.100000 0.100000 0.100000
+Ks 0.500000 0.500000 0.500000
+Ke 0.550000 0.044000 0.011000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd /home/hatch/workspace/proactivity/yujin-weapons-minimal/engineering-pack-v37-hot-true/05-材质PBR/M02-深红熔融核心/M02_深红熔融核心_BaseColor.png
+map_Ns /home/hatch/workspace/proactivity/yujin-weapons-minimal/engineering-pack-v37-hot-true/05-材质PBR/M02-深红熔融核心/M02_深红熔融核心_Roughness.png
+map_Bump -bm 0.700000 /home/hatch/workspace/proactivity/yujin-weapons-minimal/engineering-pack-v37-hot-true/05-材质PBR/M02-深红熔融核心/M02_深红熔融核心_Normal.png
+
+newmtl M03_M03-黑菱握把
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd /home/hatch/workspace/proactivity/yujin-weapons-minimal/engineering-pack-v37-hot-true/05-材质PBR/M03-黑菱握把/M03_黑菱握把_BaseColor.png
+map_Ns /home/hatch/workspace/proactivity/yujin-weapons-minimal/engineering-pack-v37-hot-true/05-材质PBR/M03-黑菱握把/M03_黑菱握把_Roughness.png
+map_Bump -bm 0.700000 /home/hatch/workspace/proactivity/yujin-weapons-minimal/engineering-pack-v37-hot-true/05-材质PBR/M03-黑菱握把/M03_黑菱握把_Normal.png
+
+newmtl M04_M04-深色金属
+Ka 0.850000 0.850000 0.850000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd /home/hatch/workspace/proactivity/yujin-weapons-minimal/engineering-pack-v37-hot-true/05-材质PBR/M04-深色金属/M04_深色金属_BaseColor.png
+map_Ns /home/hatch/workspace/proactivity/yujin-weapons-minimal/engineering-pack-v37-hot-true/05-材质PBR/M04-深色金属/M04_深色金属_Roughness.png
+map_Bump -bm 0.700000 /home/hatch/workspace/proactivity/yujin-weapons-minimal/engineering-pack-v37-hot-true/05-材质PBR/M04-深色金属/M04_深色金属_Normal.png
+
+newmtl M05_M05-青蓝发光光块
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.220000 1.650000 2.200000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd /home/hatch/workspace/proactivity/yujin-weapons-minimal/engineering-pack-v37-hot-true/05-材质PBR/M05-青蓝发光光块/M05_青蓝发光光块_BaseColor.png
+map_Ns /home/hatch/workspace/proactivity/yujin-weapons-minimal/engineering-pack-v37-hot-true/05-材质PBR/M05-青蓝发光光块/M05_青蓝发光光块_Roughness.png
+map_Bump -bm 0.700000 /home/hatch/workspace/proactivity/yujin-weapons-minimal/engineering-pack-v37-hot-true/05-材质PBR/M05-青蓝发光光块/M05_青蓝发光光块_Normal.png
+
+newmtl 白膜
+Ns 159.999985
+Ka 1.000000 1.000000 1.000000
+Kd 0.850000 0.860000 0.880000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
