@@ -12,7 +12,8 @@
 │  ├─ C-01完整包   c01-complete
 │  ├─ C-02部件     c02-parts（17/28件，剩11件续跑中）
 │  ├─ MG01–MG11战甲 mg01-single-engineering-387 … mg11-single-engineering-429
-│  └─ 热武器v37    hot-weapon-v37-engineering-pack
+│  ├─ 热武器v37    hot-weapon-v37-engineering-pack
+│  └─ 冷兵器v38    cold-weapon-v38-engineering-pack
 ├─ 个人竞技        personal-arena（总索引）
 │  └─ 5v5爆破      main（核电站）/ map1 / map2 / map3
 └─ 星球            planet（总索引）
@@ -69,6 +70,7 @@
 | MG10战甲 | 432图 | https://github.com/TY606/yujin-production-pack/archive/refs/heads/mg10-single-engineering-432.zip |
 | MG11战甲 | 429图 | https://github.com/TY606/yujin-production-pack/archive/refs/heads/mg11-single-engineering-429.zip |
 | 热武器v37工程包 | 151文件，真网格+骨骼+UV+PBR | https://github.com/TY606/yujin-production-pack/archive/refs/heads/hot-weapon-v37-engineering-pack.zip |
+| 冷兵器v38工程包 | 152文件，四态55/55/85/185真网格+骨骼+UV+PBR | https://github.com/TY606/yujin-production-pack/archive/refs/heads/cold-weapon-v38-engineering-pack.zip |
 
 本总索引分支整包：https://github.com/TY606/yujin-production-pack/archive/refs/heads/characters.zip
 （本分支只放总索引，不重复打包各人物工程文件；工程文件在上表各自整包里。）
